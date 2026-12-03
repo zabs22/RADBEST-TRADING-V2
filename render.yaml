@@ -1,0 +1,26 @@
+# Optional "Blueprint": Render reads this when you choose New > Blueprint.
+services:
+  - type: web
+    name: radbest-trading
+    runtime: docker
+    plan: free            # change to starter to avoid sleeping after inactivity
+    healthCheckPath: /up
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_NAME
+        value: RAD Best Trading
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: SESSION_DRIVER
+        value: file
+      - key: CACHE_STORE
+        value: file
+      - key: QUEUE_CONNECTION
+        value: sync
+      - key: APP_KEY
+        sync: false       # you paste this in the Render dashboard (never commit it)
+      - key: APP_URL
+        sync: false

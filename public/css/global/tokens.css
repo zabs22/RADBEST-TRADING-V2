@@ -1,0 +1,62 @@
+/* =========================================================================
+   RAD Best Trading — design system (draft 2)
+   Palette is unchanged from draft 1: ink, brand teal, deep teal, sky accent,
+   paper + stone neutrals. Motion: CSS 3D transforms driven by small vanilla JS.
+   ========================================================================= */
+
+/* ---------- 1. Tokens ---------- */
+:root {
+  --color-ink: #16191b;
+  --color-ink-soft: #2a2f32;
+  --color-text-muted: #5b574f;
+  --color-text-on-dark: #f4f1ec;
+  --color-text-on-dark-muted: #b9c3c6;
+  --color-surface: #ffffff;
+  --color-surface-paper: #f7f4ef;
+  --color-surface-stone: #ece6dd;
+  --color-surface-deep: #1d3a42;
+  --color-brand: #356a79;
+  --color-brand-strong: #27525e;
+  --color-accent-sky: #a9c6e2;
+  --color-border: #ddd6cb;
+  --color-border-strong: #bab2a6;
+  --color-border-on-dark: rgba(244, 241, 236, 0.18);
+  --color-error: #a8261b;
+  --color-success: #2f6b3f;
+
+  --font-body: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-h4: 1.25rem;
+  --text-h3: clamp(1.375rem, 1.15rem + 0.7vw, 1.875rem);
+  --text-h2: clamp(2rem, 1.35rem + 2.2vw, 3.5rem);
+  --text-display: clamp(2.5rem, 1.4rem + 3.9vw, 5.25rem);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+  --space-7: 56px;
+  --space-8: 80px;
+  --space-section: clamp(80px, 7vw + 40px, 152px);
+  --gutter: clamp(16px, 4vw, 56px);
+  --content-max: 1240px;
+  --wide-max: 1440px;
+
+  --radius-sm: 6px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --shadow-1: 0 1px 2px rgba(22, 25, 27, 0.06);
+  --shadow-2: 0 24px 48px -28px rgba(22, 25, 27, 0.45);
+  --shadow-3: 0 40px 80px -32px rgba(22, 25, 27, 0.55), 0 12px 24px -12px rgba(22, 25, 27, 0.25);
+
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --header-height: 76px;
+}
+

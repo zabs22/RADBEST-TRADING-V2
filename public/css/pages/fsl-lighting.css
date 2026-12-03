@@ -1,0 +1,128 @@
+/* ---------- FSL Lighting (imported brand) ----------
+   FSL's own orange is used for decoration; --fsl-ink is a darker shade that
+   keeps white text and small orange text at AA contrast. */
+:root { --fsl-orange: #f26a21; --fsl-ink: #c2410c; --fsl-tint: #fff3eb; }
+.fsl-mark {
+  display: inline-grid; place-items: center; flex: none; height: 46px; padding: 0 13px; border-radius: 11px;
+  background: linear-gradient(140deg, #ff8a3d, var(--fsl-orange) 55%, #e2560f); color: #fff;
+  font-size: 1.375rem; font-weight: 800; letter-spacing: .02em; line-height: 1;
+  box-shadow: 0 10px 22px -12px rgba(226, 86, 15, .8), inset 0 1px 0 rgba(255,255,255,.35);
+}
+
+/* Page accents */
+.fsl .eyebrow { color: var(--fsl-ink); }
+.fsl .on-dark .eyebrow { color: #ffb385; }
+.fsl .display em, .fsl .h2 em { color: var(--fsl-ink); }
+.fsl .on-dark .h2 em { color: #ffb385; }
+.fsl .channels a .i { color: var(--fsl-ink); }
+.fsl .channels a.is-primary, .fsl .channels a:hover { background: var(--fsl-ink); color: #fff; }
+.fsl .channels a.is-primary .i, .fsl .channels a:hover .i { color: #fff; }
+.fsl .channels a.is-primary:hover { background: #9a3412; }
+.fsl .on-dark .channels a .i { color: #ffb385; }
+.fsl .on-dark .channels a:hover, .fsl .on-dark .channels a.is-primary { background: #fff; color: var(--color-ink); }
+.fsl .on-dark .channels a:hover .i, .fsl .on-dark .channels a.is-primary .i { color: var(--fsl-ink); }
+.fsl .btn--primary { background: var(--fsl-ink); box-shadow: 0 12px 24px -14px rgba(194, 65, 12, .9); }
+.fsl .btn--primary:hover { background: #9a3412; }
+.fsl .chip:hover { border-color: var(--fsl-ink); color: var(--fsl-ink); }
+.fsl .item-actions a.is-primary { background: var(--fsl-ink); border-color: var(--fsl-ink); }
+.fsl .item-actions a.is-primary:hover { background: #9a3412; border-color: #9a3412; }
+.fsl .p-thumbs button[aria-pressed="true"] { border-color: var(--fsl-orange); }
+.fsl .p-thumbs img { object-fit: contain; background: #fff; }
+.fsl .subnav a:hover { background: var(--fsl-tint); }
+.fsl .docs-card .i--lg { background: var(--fsl-tint); color: var(--fsl-ink); }
+
+/* Hero */
+.fsl-hero::after {
+  content: ""; position: absolute; z-index: -1; width: 70vw; height: 70vw; right: -20vw; top: -25vw; border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 106, 33, .16), rgba(242, 106, 33, 0) 62%);
+}
+.fsl-lockup {
+  justify-self: start; display: inline-flex; align-items: center; gap: 14px; padding: 7px 20px 7px 7px;
+  border-radius: 16px; background: #fff; border: 1px solid var(--color-border); box-shadow: var(--shadow-1);
+}
+.fsl-lockup-txt { display: grid; line-height: 1.25; }
+.fsl-lockup-txt strong { font-size: 1rem; letter-spacing: -0.01em; }
+.fsl-lockup-txt small { font-size: var(--text-xs); color: var(--color-text-muted); font-weight: 600; }
+.fsl-tag { background: linear-gradient(140deg, #e2560f, var(--fsl-ink)); }
+.fsl-tag small { color: rgba(255,255,255,.8); }
+
+/* Range cards */
+.fsl-range { display: grid; gap: clamp(14px, 1.6vw, 22px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.fsl-card {
+  display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius-lg);
+  background: var(--color-surface); border: 1px solid var(--color-border);
+  transition: transform .5s var(--ease-expo), box-shadow .4s, border-color .3s;
+}
+.fsl-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-2); border-color: var(--color-border-strong); }
+.fsl-card-media { position: relative; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; background: #fff; border-bottom: 1px solid var(--color-border); }
+.fsl-card-media img { width: 100%; height: 100%; object-fit: contain; padding: 7%; transition: transform 1.2s var(--ease-expo); }
+.fsl-card-media.is-cover img { object-fit: cover; padding: 0; }
+.fsl-card:hover .fsl-card-media img { transform: scale(1.05); }
+.fsl-card-num {
+  position: absolute; left: 14px; top: 14px; padding: 5px 11px; border-radius: var(--radius-pill);
+  background: var(--fsl-ink); color: #fff; font-size: var(--text-xs); font-weight: 800; letter-spacing: .1em;
+}
+.fsl-card-body { flex: 1; display: grid; gap: 12px; align-content: start; padding: clamp(18px, 2vw, 26px); }
+.fsl-card-body h3 { font-size: 1.25rem; font-weight: 750; letter-spacing: -0.015em; }
+.fsl-card-body p { color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.6; }
+.fsl-card-body .item-actions { margin-top: 6px; }
+.fsl-specs { display: flex; flex-wrap: wrap; gap: 6px; }
+.fsl-specs li { padding: 5px 11px; border-radius: var(--radius-pill); background: var(--fsl-tint); color: var(--fsl-ink); font-size: var(--text-xs); font-weight: 700; }
+
+/* Colour temperature */
+.k-grid { display: grid; gap: clamp(14px, 1.6vw, 22px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.k-card {
+  position: relative; overflow: hidden; display: grid; gap: 10px; justify-items: start;
+  padding: clamp(24px, 2.6vw, 36px); border-radius: var(--radius-lg);
+  background: rgba(255,255,255,.035); border: 1px solid var(--color-border-on-dark);
+}
+.k-card::before { /* light spill from the bulb */
+  content: ""; position: absolute; width: 260px; height: 260px; left: -60px; top: -90px; border-radius: 50%;
+  background: radial-gradient(circle, var(--kg), transparent 65%); opacity: .55; transition: opacity .6s var(--ease-out);
+}
+.k-card:hover::before { opacity: 1; }
+.k-bulb {
+  position: relative; width: 72px; height: 72px; margin-bottom: 14px; border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%, #fff 0%, var(--k) 42%, var(--k2) 100%);
+  box-shadow: 0 0 40px 10px var(--kg); transition: box-shadow .6s var(--ease-out), transform .6s var(--ease-expo);
+}
+.k-card:hover .k-bulb { box-shadow: 0 0 70px 22px var(--kg); transform: scale(1.06); }
+.k-card strong { position: relative; font-size: 2.25rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: #fff; }
+.k-card h3, .k-card p { position: relative; }
+.k-card p { color: var(--color-text-on-dark-muted); font-size: 0.9375rem; }
+
+/* Why buy */
+.fsl-why { display: grid; gap: 10px; }
+.fsl-why li {
+  display: flex; gap: 14px; align-items: flex-start; padding: 16px 18px; border-radius: var(--radius);
+  background: var(--color-surface); border: 1px solid var(--color-border);
+}
+.fsl-why .i { width: 38px; height: 38px; padding: 9px; flex: none; border-radius: 10px; background: var(--fsl-tint); color: var(--fsl-ink); }
+.fsl-why div { display: grid; gap: 2px; }
+.fsl-why strong { font-size: 1rem; }
+.fsl-why span { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.5; }
+
+/* Brand banner used on the home and lighting pages */
+.fsl-strip {
+  display: flex; align-items: center; gap: clamp(14px, 2vw, 24px); margin-top: var(--space-5);
+  padding: 12px clamp(14px, 2vw, 22px) 12px 12px; border-radius: var(--radius-lg);
+  background: linear-gradient(100deg, var(--fsl-tint) 0%, #fff 60%); border: 1px solid #f7d2bd;
+  transition: border-color .3s, box-shadow .4s, transform .5s var(--ease-expo);
+}
+.fsl-strip:hover { border-color: var(--fsl-orange); box-shadow: var(--shadow-2); transform: translateY(-3px); }
+.fsl-strip .fsl-mark { height: 56px; padding: 0 16px; font-size: 1.5rem; }
+.fsl-strip-txt { flex: 1; min-width: 0; display: grid; gap: 2px; line-height: 1.3; }
+.fsl-strip-txt small { font-size: var(--text-xs); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--fsl-ink); }
+.fsl-strip-txt strong { font-size: clamp(1rem, .9rem + .4vw, 1.1875rem); letter-spacing: -0.01em; }
+.fsl-strip-imgs { display: flex; gap: 8px; flex: none; }
+.fsl-strip-imgs img { width: 88px; height: 64px; object-fit: contain; padding: 4px; border-radius: 12px; background: #fff; border: 1px solid var(--color-border); }
+.fsl-strip-cta { display: inline-flex; align-items: center; gap: 8px; flex: none; font-size: var(--text-sm); font-weight: 700; color: var(--fsl-ink); }
+.fsl-strip-cta .i { width: 16px; height: 16px; transition: transform .35s var(--ease-expo); }
+.fsl-strip:hover .fsl-strip-cta .i { transform: translateX(4px); }
+@media (max-width: 899px) { .fsl-strip-imgs { display: none; } }
+@media (max-width: 599px) {
+  .fsl-strip { flex-wrap: wrap; }
+  .fsl-strip .fsl-mark { height: 48px; }
+  .fsl-strip-cta { width: 100%; padding-left: 4px; }
+}
+

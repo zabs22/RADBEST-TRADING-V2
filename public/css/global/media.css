@@ -1,0 +1,6 @@
+/* ---------- 7. Media helpers ---------- */
+.frame { position: relative; overflow: hidden; background: var(--color-surface-stone); }
+.frame img { width: 100%; height: 100%; object-fit: cover; }
+.zoom img { transition: transform 1.2s var(--ease-expo); }
+.zoom:hover img, a:hover > .zoom img, a:focus-visible > .zoom img { transform: scale(1.06); }
+

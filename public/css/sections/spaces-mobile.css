@@ -1,0 +1,31 @@
+/* ---------- Solutions by space: phone detail tray under the photo ---------- */
+.hs-tray { display: none; }
+@media (max-width: 639px) {
+  .hotspot { width: 34px; height: 34px; }
+  .hotspot::after { content: ""; position: absolute; inset: -8px; border-radius: 50%; } /* 50px tap target */
+  .hotspot[aria-expanded="true"] { transform: scale(1.18); box-shadow: 0 0 0 6px rgba(53, 106, 121, .3), 0 8px 18px -6px rgba(22, 25, 27, .6); }
+  .hs-tray {
+    display: grid; gap: 12px; margin-top: -6px; padding: 14px 14px 12px; border-radius: var(--radius-lg);
+    background: var(--color-surface); border: 1px solid var(--color-border); box-shadow: var(--shadow-2);
+    touch-action: pan-y; transition: border-color .3s, box-shadow .3s;
+  }
+  .hs-tray.is-active { border-color: var(--color-brand); box-shadow: 0 0 0 3px rgba(53, 106, 121, .12), var(--shadow-2); }
+  .hs-tray-body { min-height: 64px; }
+  .hs-tray-body.is-swap { animation: hs-swap .45s var(--ease-expo); }
+  @keyframes hs-swap { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: none; } }
+  .hs-tray-hint { display: flex; align-items: center; gap: 10px; min-height: 64px; font-size: var(--text-sm); color: var(--color-text-muted); }
+  .hs-tray-hint b { display: inline-grid; place-items: center; vertical-align: -4px; margin: 0 2px; width: 20px; height: 20px; border-radius: 50%; background: var(--color-ink); color: #fff; font-size: 13px; line-height: 1; }
+  .hs-tray-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--color-brand); box-shadow: 0 0 0 0 rgba(53, 106, 121, .5); animation: hs-ping 1.8s var(--ease-out) infinite; }
+  @keyframes hs-ping { to { box-shadow: 0 0 0 10px rgba(53, 106, 121, 0); } }
+  .hs-tray-card { display: grid; gap: 4px; }
+  .hs-tray-card small { font-size: var(--text-xs); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--color-brand); }
+  .hs-tray-card strong { font-size: 1.0625rem; }
+  .hs-tray-card p { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.5; }
+  .hs-tray-card a { margin-top: 6px; justify-self: start; font-size: var(--text-sm); }
+  .hs-tray-nav { display: flex; align-items: center; justify-content: space-between; padding-top: 10px; border-top: 1px solid var(--color-border); }
+  .hs-tray-count { font-size: var(--text-xs); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+  .hs-tray-btn { display: grid; place-items: center; width: 44px; height: 40px; border-radius: 12px; border: 1px solid var(--color-border-strong); background: #fff; color: var(--color-ink); transition: background-color .2s, color .2s, transform .3s var(--ease-expo); }
+  .hs-tray-btn:active { transform: scale(.94); background: var(--color-ink); color: #fff; }
+  .hs-tray-btn .i { width: 18px; height: 18px; }
+}
+

@@ -1,0 +1,112 @@
+/* ---------- 12b. Reviews ---------- */
+.reviews-badge {
+  display: flex; align-items: center; gap: 12px;
+  padding: 14px 20px; border-radius: var(--radius); background: var(--color-surface);
+  border: 1px solid var(--color-border); box-shadow: var(--shadow-1);
+}
+.reviews-g { flex-shrink: 0; }
+.reviews-badge strong {
+  display: block; font-size: 1.25rem; line-height: 1; letter-spacing: -.02em;
+}
+.reviews-badge small {
+  display: block; font-size: var(--text-xs); color: var(--color-text-muted); margin-top: 1px;
+}
+.reviews-stars { color: #FBBC05; font-size: .85rem; letter-spacing: 1px; }
+
+/* Slider wrapper */
+.reviews-slider {
+  position: relative; overflow: hidden;
+  margin: 0 calc(var(--gutter) * -1); /* full bleed on the wrapper for peek */
+  padding: 0 var(--gutter);
+}
+.reviews-track {
+  display: flex; gap: 20px;
+  transition: transform .6s var(--ease-expo);
+  cursor: grab; user-select: none;
+  padding: 10px 0 16px;
+}
+.reviews-track.is-dragging { cursor: grabbing; transition: none; }
+
+/* Card */
+.review-card {
+  flex: 0 0 calc(100% - 20px);
+  display: grid; gap: 14px; align-content: start;
+  padding: 28px 28px 32px; border-radius: var(--radius-lg);
+  background: var(--color-surface); border: 1px solid var(--color-border);
+  box-shadow: 0 8px 32px -8px rgba(22,25,27,.08), 0 2px 6px rgba(22,25,27,.04);
+  transform-style: preserve-3d; perspective: 800px;
+  transition: box-shadow .4s var(--ease-out), transform .55s var(--ease-expo), border-color .3s;
+}
+.review-card:hover {
+  box-shadow: 0 16px 48px -12px rgba(22,25,27,.14), 0 4px 10px rgba(22,25,27,.06);
+  border-color: var(--color-brand);
+}
+@media (min-width: 700px) {
+  .review-card { flex: 0 0 calc(50% - 10px); }
+}
+@media (min-width: 1060px) {
+  .review-card { flex: 0 0 calc(33.333% - 14px); }
+}
+
+/* Header */
+.review-header { display: flex; align-items: center; gap: 12px; }
+.review-avatar {
+  width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 1.1rem; color: #fff;
+  background: var(--color-brand);
+}
+.review-avatar--img { padding: 0; overflow: hidden; }
+.review-avatar--img img { width: 100%; height: 100%; object-fit: cover; }
+.review-name { font-size: 0.9375rem; display: block; }
+.review-meta { font-size: var(--text-xs); color: var(--color-text-muted); }
+
+/* Stars & time */
+.review-rating { display: flex; align-items: center; gap: 10px; }
+.review-stars { color: #FBBC05; font-size: .95rem; letter-spacing: 2px; line-height: 1; }
+.review-time { font-size: var(--text-xs); color: var(--color-text-muted); }
+
+/* Body */
+.review-body {
+  font-size: 0.9375rem; line-height: 1.65; color: var(--color-ink-soft);
+  display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden;
+}
+
+/* Arrows */
+.reviews-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--color-surface); border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-2); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-ink);
+  transition: background .2s, border-color .2s, transform .3s var(--ease-expo), opacity .3s;
+}
+.reviews-arrow:hover { background: var(--color-brand); color: #fff; border-color: var(--color-brand); transform: translateY(-50%) scale(1.1); }
+.reviews-arrow .i { width: 18px; height: 18px; }
+.reviews-arrow--prev { left: 8px; }
+.reviews-arrow--next { right: 8px; }
+.reviews-arrow[disabled] { opacity: 0; pointer-events: none; }
+
+/* Dots */
+.reviews-dots {
+  display: flex; justify-content: center; gap: 8px; margin-top: var(--space-5);
+}
+.reviews-dots button {
+  width: 10px; height: 10px; border-radius: 50%; border: none; cursor: pointer;
+  background: var(--color-border-strong);
+  transition: background .3s, transform .3s var(--ease-expo), width .3s var(--ease-expo);
+}
+.reviews-dots button[aria-pressed="true"] {
+  background: var(--color-brand); width: 28px; border-radius: 5px;
+}
+
+/* CTA */
+.reviews-cta { text-align: center; margin-top: var(--space-6); }
+
+/* Mobile: hide arrows, rely on swipe + dots */
+@media (max-width: 699px) {
+  .reviews-arrow { display: none; }
+  .review-card { padding: 22px 22px 26px; }
+}
+

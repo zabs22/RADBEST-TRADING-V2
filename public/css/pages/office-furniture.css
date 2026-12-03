@@ -1,0 +1,12 @@
+/* ---------- 31. Office furniture: product photos per range ---------- */
+.range-photos { display: grid; gap: clamp(12px, 1.4vw, 18px); margin-bottom: var(--space-6); }
+@media (min-width: 640px) { .range-photos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.range-photo { position: relative; margin: 0; overflow: hidden; border-radius: var(--radius-lg); aspect-ratio: 1 / 1; background: #f4f1ec; }
+.range-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease-expo); }
+.range-photo:hover img { transform: scale(1.05); }
+.range-photo figcaption {
+  position: absolute; left: 12px; bottom: 12px; padding: 7px 13px; border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, .92); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  font-size: var(--text-sm); font-weight: 700; color: var(--color-ink);
+}
+@media (max-width: 639px) { .range-photo { aspect-ratio: 4 / 3; } }

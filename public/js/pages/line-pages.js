@@ -1,0 +1,65 @@
+/* RAD Best Trading: pages/line-pages.js
+   Split from the original radbest.js; needs global/core.js first. */
+(function () {
+  "use strict";
+
+  var RB = window.RadBest,
+      d = RB.d, w = RB.w, $ = RB.$, $$ = RB.$$, reduceMotion = RB.reduceMotion, finePointer = RB.finePointer;
+
+  /* ---------- Line-page gallery: thumbnails swap the main photo ---------- */
+  $$("[data-gallery]").forEach(function (g) {
+    var main = $(".p-stage-main", g);
+    var img = $("img", main);
+    var buttons = $$(".p-thumbs button", g);
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (btn.getAttribute("aria-pressed") === "true") return;
+        buttons.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+        var swap = function () {
+          img.src = btn.getAttribute("data-src");
+          img.srcset = btn.getAttribute("data-srcset") || "";
+          img.alt = btn.getAttribute("data-alt") || "";
+          main.classList.toggle("is-contain", btn.hasAttribute("data-contain"));
+          img.classList.remove("is-swapping");
+        };
+        if (reduceMotion) return swap();
+        img.classList.add("is-swapping");
+        setTimeout(swap, 280);
+      });
+    });
+  });
+
+  /* ---------- Sub-navigation highlight on line pages ---------- */
+  var subLinks = $$(".subnav a[href^='#']");
+  if (subLinks.length && "IntersectionObserver" in w) {
+    var subObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        subLinks.forEach(function (a) {
+          a.classList.toggle("is-active", a.getAttribute("href") === "#" + entry.target.id);
+        });
+      });
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    subLinks.forEach(function (a) {
+      var t = d.getElementById(a.getAttribute("href").slice(1));
+      if (t) subObs.observe(t);
+    });
+  }
+
+  /* ---------- Product hero: light and grid follow the cursor ---------- */
+  if (!reduceMotion && finePointer) {
+    $$(".p-hero").forEach(function (h) {
+      var pending = null;
+      h.addEventListener("pointermove", function (e) {
+        if (pending) return;
+        pending = requestAnimationFrame(function () {
+          var r = h.getBoundingClientRect();
+          h.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+          h.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
+          pending = null;
+        });
+      });
+    });
+  }
+
+})();
