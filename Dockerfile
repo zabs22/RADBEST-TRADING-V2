@@ -21,4 +21,5 @@ RUN composer install --no-dev --no-interaction --prefer-dist --optimize-autoload
     && chown -R www-data:www-data storage bootstrap/cache
 
 # Render tells the container which port to listen on via $PORT (default 10000)
-CMD ["sh", "-c", "sed -ri \"s/Listen 80/Listen ${PORT:-10000}/; \" /etc/apache2/ports.conf && sed -ri \"s/<VirtualHost \*:80>/<VirtualHost *:${PORT:-10000}>/\" /etc/apache2/sites-available/000-default.conf && php artisan config:cache && php artisan view:cache && exec apache2-foreground"]
+RUN sed -i 's/\r$//' docker-start.sh && chmod +x docker-start.sh
+CMD ["/var/www/html/docker-start.sh"]
