@@ -306,7 +306,7 @@
               </div>
               <ol class="why-list">
                 <li class="reveal"><h3 class="h4">Six Lines, One Partner</h3><p>Furniture, Lighting, Blinds, Carpet Tiles, Sealant and Façades from one supplier, with one quotation and one delivery schedule.</p></li>
-                <li class="reveal" style="--d:80ms"><h3 class="h4">Visit our Showroom</h3><p>See, sit on and compare products at our Garad Mall showroom before you commit.</p></li>
+                <li class="reveal" style="--d:80ms"><h3 class="h4">Visit our Showroom</h3><p>See, and compare products at our Garad Mall showroom.</p></li>
                 <li class="reveal" style="--d:160ms"><h3 class="h4">Supply and Installation</h3><p>We coordinate delivery and installation so your space is ready when your team moves in.</p></li>
                 <li class="reveal" style="--d:240ms"><h3 class="h4">After-Sales Support</h3><p>One team to call after handover for adjustments, additions and repeat orders.</p></li>
               </ol>
