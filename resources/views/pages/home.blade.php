@@ -69,7 +69,7 @@
               <span class="hx-num">02</span>
               <figure class="hx-main"><img src="{{ asset('images/web/fsl-track-1.jpg') }}" srcset="{{ asset('images/web/fsl-track-1-800.jpg') }} 800w, {{ asset('images/web/fsl-track-1.jpg') }} 1280w" sizes="(min-width: 1000px) 32vw, 70vw" width="1280" height="1280" alt="" decoding="async" /></figure>
               <figure class="hx-sub"><img src="{{ asset('images/web/fsl-track-2-800.jpg') }}" width="800" height="800" alt="" decoding="async" /></figure>
-              <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Exclusive FSL importer</span>
+              <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Exclusive FSL Importer</span>
             </div>
             <div class="hx-stage">
               <span class="hx-num">03</span>
@@ -81,19 +81,19 @@
               <span class="hx-num">04</span>
               <figure class="hx-main"><img src="{{ asset('images/web/carpet-office-1.jpg') }}" width="727" height="830" alt="" decoding="async" /></figure>
               <figure class="hx-sub"><img src="{{ asset('images/web/carpet-office-2.jpg') }}" width="496" height="643" alt="" decoding="async" /></figure>
-              <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>100% nylon · 500 × 500 mm</span>
+              <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>100% Nylon · 500 × 500 mm</span>
             </div>
             <div class="hx-stage">
               <span class="hx-num">05</span>
               <figure class="hx-main hx-main--pack"><img src="{{ asset('images/web/wacker-gp-plus.jpg') }}" width="385" height="678" alt="" decoding="async" /></figure>
               <figure class="hx-sub hx-sub--contain"><img src="{{ asset('images/web/sealant-1-800.jpg') }}" width="800" height="798" alt="" decoding="async" /></figure>
-              <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Official WACKER® distributor</span>
+              <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Official WACKER® Distributor</span>
             </div>
             <div class="hx-stage">
               <span class="hx-num">06</span>
               <figure class="hx-main"><img src="{{ asset('images/web/facade-1.jpg') }}" width="960" height="720" alt="" decoding="async" /></figure>
               <figure class="hx-sub"><img src="{{ asset('images/web/facade-3.jpg') }}" width="960" height="720" alt="" decoding="async" /></figure>
-              <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Curtain walls · Windows · Doors</span>
+              <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Curtain Walls · Windows · Doors</span>
             </div>
           </div>
         </div>
@@ -142,7 +142,7 @@
               <div class="na-body">
                 <small>Office Furniture</small>
                 <h3><a href="{{ route('office-furniture') }}#office">High-Back Meeting Chairs</a></h3>
-                <p>Black leather high-back chairs on chrome bases for boardrooms and meeting rooms.</p>
+                <p>Black Leather high-back chairs on chrome bases for Boardrooms and Meeting Rooms.</p>
                 <a class="na-enquire" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'm%20interested%20in%20the%20new%20arrival%3A%20High-Back%20Meeting%20Chairs." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
               </div>
             </li>
@@ -151,7 +151,7 @@
               <div class="na-body">
                 <small>FSL Lighting</small>
                 <h3><a href="{{ route('fsl-lighting') }}#smart">FSL Smart RGB Lighting</a></h3>
-                <p>Colour-changing ceiling lights, downlights and garden lights, controlled by remote.</p>
+                <p>Colour-changing Ceiling Lights, Downlights and Garden Lights, controlled by remote.</p>
                 <a class="na-enquire" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'm%20interested%20in%20the%20new%20arrival%3A%20FSL%20Smart%20RGB%20Lighting." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
               </div>
             </li>
@@ -160,7 +160,7 @@
               <div class="na-body">
                 <small>Window Blinds</small>
                 <h3><a href="{{ route('window-blinds') }}#range">Zebra Blinds</a></h3>
-                <p>Day-and-night zebra blinds in grey, beige, white and black fabrics.</p>
+                <p>Day-and-Night Zebra Blinds in grey, beige, white and black fabrics.</p>
                 <a class="na-enquire" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'm%20interested%20in%20the%20new%20arrival%3A%20Zebra%20Blinds." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
               </div>
             </li>
@@ -185,7 +185,7 @@
           <span class="tile-text">
             <span class="tile-num">01 / 06</span>
             <span class="tile-name">Office Furniture</span>
-            <span class="tile-desc">Executive, workstation, boardroom, commercial and made-to-measure furniture.</span>
+            <span class="tile-desc">Executive, Workstation, Boardroom, Commercial and Made-to-Measure Furniture.</span>
             <span class="tile-cta">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a></li>
@@ -195,7 +195,7 @@
           <span class="tile-text">
             <span class="tile-num">02 / 06</span>
             <span class="tile-name">FSL Lighting</span>
-            <span class="tile-desc">Exclusive FSL importer: indoor, commercial, outdoor and smart lighting.</span>
+            <span class="tile-desc">Exclusive FSL Importer: Indoor, Commercial, outdoor and smart lighting.</span>
             <span class="tile-cta">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a></li>
@@ -205,7 +205,7 @@
           <span class="tile-text">
             <span class="tile-num">03 / 06</span>
             <span class="tile-name">Window Blinds</span>
-            <span class="tile-desc">Roller, zebra and venetian blinds for light and privacy.</span>
+            <span class="tile-desc">Roller, Zebra and Venetian Blinds for light and privacy.</span>
             <span class="tile-cta">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a></li>
@@ -225,7 +225,7 @@
           <span class="tile-text">
             <span class="tile-num">05 / 06</span>
             <span class="tile-name">WACKER Sealant</span>
-            <span class="tile-desc">Official WACKER® distributor: GP, GS, WN, hybrid and façade grades.</span>
+            <span class="tile-desc">Official WACKER® Distributor: GP, GS, WN, Hybrid and Façade Grades.</span>
             <span class="tile-cta">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a></li>
@@ -235,7 +235,7 @@
           <span class="tile-text">
             <span class="tile-num">06 / 06</span>
             <span class="tile-name">Façade Systems</span>
-            <span class="tile-desc">Aluminium & glass: curtain walls, windows, doors and shopfronts.</span>
+            <span class="tile-desc">Aluminium & Glass: Curtain Walls, Windows, Doors and Shopfronts.</span>
             <span class="tile-cta">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a></li>
@@ -243,19 +243,19 @@
           <div class="brands">
             <a class="brand-card brand-card--fsl reveal" href="{{ route('fsl-lighting') }}">
               <span class="brand-card-mark" aria-hidden="true">FSL</span>
-              <span class="brand-card-txt"><small>Exclusive importer &amp; distributor</small><strong>FSL Lighting</strong><span>Foshan Electrical and Lighting, making lights since 1958 and exporting to 120+ countries.</span></span>
+              <span class="brand-card-txt"><small>Exclusive Importer &amp; Distributor</small><strong>FSL Lighting</strong><span>Foshan Electrical and Lighting, making lights since 1958 and exporting to 120+ countries.</span></span>
               <img src="{{ asset('images/web/fsl-t-bulb.jpg') }}" width="912" height="432" alt="" loading="lazy" decoding="async" />
               <span class="brand-card-cta" aria-hidden="true"><svg class="i"><use href="#i-arrow"/></svg></span>
             </a>
             <a class="brand-card brand-card--wacker reveal" style="--d:90ms" href="{{ route('silicone-sealant') }}">
               <span class="brand-card-mark" aria-hidden="true">WACKER</span>
-              <span class="brand-card-txt"><small>Official exclusive distributor in Ethiopia</small><strong>WACKER® Sealants</strong><span>Silicone and hybrid sealants for construction, glazing, sanitary and industrial use.</span></span>
+              <span class="brand-card-txt"><small>Official Exclusive Distributor in Ethiopia</small><strong>WACKER® Sealants</strong><span>Silicone and Hybrid Sealants for construction, glazing, sanitary and industrial use.</span></span>
               <img src="{{ asset('images/web/sealant-1-800.jpg') }}" width="800" height="798" alt="" loading="lazy" decoding="async" />
               <span class="brand-card-cta" aria-hidden="true"><svg class="i"><use href="#i-arrow"/></svg></span>
             </a>
           </div>
           <div class="lines-foot reveal">
-            <span>Six business lines for offices, commercial and institutional clients.</span>
+            <span>Six Business Lines for Offices, Commercial and Institutional Clients.</span>
             <a class="link-arrow" href="#solutions">See them together in a space <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -268,7 +268,7 @@
               <p class="eyebrow reveal">Inside the range</p>
               <h2 class="h2 split" id="gallery-title">A Closer Look at <em>What We Supply</em></h2>
             </div>
-            <p class="lead reveal">Drag, swipe or use the arrows to browse. Select a photo to see the full business line.</p>
+            <p class="lead reveal"></p>
           </div>
         </div>
         <div class="wrap wrap--wide">
@@ -305,8 +305,8 @@
                 <h2 class="h2 split">One Partner for the <em>Whole Fit-Out</em></h2>
               </div>
               <ol class="why-list">
-                <li class="reveal"><h3 class="h4">Six Lines, One Partner</h3><p>Furniture, lighting, blinds, carpet tiles, sealant and façades from one supplier, with one quotation and one delivery schedule.</p></li>
-                <li class="reveal" style="--d:80ms"><h3 class="h4">A Showroom You Can Visit</h3><p>See, sit on and compare products at our Garad Mall showroom before you commit.</p></li>
+                <li class="reveal"><h3 class="h4">Six Lines, One Partner</h3><p>Furniture, Lighting, Blinds, Carpet Tiles, Sealant and Façades from one supplier, with one quotation and one delivery schedule.</p></li>
+                <li class="reveal" style="--d:80ms"><h3 class="h4">Visit our Showroom</h3><p>See, sit on and compare products at our Garad Mall showroom before you commit.</p></li>
                 <li class="reveal" style="--d:160ms"><h3 class="h4">Supply and Installation</h3><p>We coordinate delivery and installation so your space is ready when your team moves in.</p></li>
                 <li class="reveal" style="--d:240ms"><h3 class="h4">After-Sales Support</h3><p>One team to call after handover for adjustments, additions and repeat orders.</p></li>
               </ol>
@@ -314,10 +314,10 @@
           </div>
           <!-- Figures below must be confirmed by the client before launch (draft 1 feedback, item 4). -->
           <dl class="stats">
-            <div class="reveal"><dt class="visually-hidden">Years of experience</dt><dd><strong data-count="20">20<sup>+</sup></strong><span>Years of experience</span></dd></div>
-            <div class="reveal" style="--d:80ms"><dt class="visually-hidden">Customers served</dt><dd><strong data-count="1.8">1.8<sup>k</sup></strong><span>Customers served</span></dd></div>
-            <div class="reveal" style="--d:160ms"><dt class="visually-hidden">Commercial projects</dt><dd><strong data-count="46">46</strong><span>Commercial projects</span></dd></div>
-            <div class="reveal" style="--d:240ms"><dt class="visually-hidden">Business lines</dt><dd><strong data-count="6">6</strong><span>Business lines</span></dd></div>
+            <div class="reveal"><dt class="visually-hidden">Years of Experience</dt><dd><strong data-count="20">20<sup>+</sup></strong><span>Years of Experience</span></dd></div>
+            <div class="reveal" style="--d:80ms"><dt class="visually-hidden">Customers Served</dt><dd><strong data-count="1.8">1.8<sup>k</sup></strong><span>Customers Served</span></dd></div>
+            <div class="reveal" style="--d:160ms"><dt class="visually-hidden">Commercial Projects</dt><dd><strong data-count="46">46</strong><span>Commercial Projects</span></dd></div>
+            <div class="reveal" style="--d:240ms"><dt class="visually-hidden">Business Lines</dt><dd><strong data-count="6">6</strong><span>Business Lines</span></dd></div>
           </dl>
         </div>
       </section>
@@ -326,7 +326,7 @@
         <div class="wrap wrap--wide">
           <div class="section-head section-head--split">
             <div>
-              <p class="eyebrow reveal">Solutions by space</p>
+              <p class="eyebrow reveal">Solutions by Space</p>
               <h2 class="h2 split">Complete Spaces, <em>One Supplier</em></h2>
             </div>
             <p class="lead reveal">Most rooms need more than furniture. See how our six lines come together in the spaces our clients fit out most often.</p>
@@ -345,41 +345,41 @@
                 <div class="hotspot-card" id="hs-executive-4" style="--x:40%;--y:9%" data-v="below">
                   <small>FSL Lighting</small>
                   <strong>Ring Pendant Light</strong>
-                  <p>An LED ring pendant that gives the office a striking centrepiece.</p>
-                  <a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore FSL lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>An LED ring pendant that gives the office a striking centerpiece.</p>
+                  <a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore FSL Lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:50%;--y:30%" aria-expanded="false" aria-controls="hs-executive-0"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Executive desk and chair</span></button>
                 <div class="hotspot-card" id="hs-executive-0" style="--x:50%;--y:30%">
                   <small>Office Furniture</small>
                   <strong>Executive Desk and Chair</strong>
-                  <p>Desk, executive chair and storage specified as one suite.</p>
-                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>Desk, Executive Chair and storage specified as one suite.</p>
+                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:17%;--y:64%" aria-expanded="false" aria-controls="hs-executive-1"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Visitor chairs</span></button>
                 <div class="hotspot-card" id="hs-executive-1" style="--x:17%;--y:64%" data-side="left">
                   <small>Office Furniture</small>
                   <strong>Visitor Chairs</strong>
                   <p>Matching visitor seating for meetings at the desk.</p>
-                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:12%;--y:22%" aria-expanded="false" aria-controls="hs-executive-2"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Window blinds</span></button>
                 <div class="hotspot-card" id="hs-executive-2" style="--x:12%;--y:22%" data-side="left">
                   <small>Window Blinds</small>
                   <strong>Window Blinds</strong>
-                  <p>Roller or zebra blinds to control glare on screens.</p>
-                  <a class="link-arrow" href="{{ route('window-blinds') }}">Explore window blinds <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>Roller or Zebra blinds to control glare on screens.</p>
+                  <a class="link-arrow" href="{{ route('window-blinds') }}">Explore Window Blinds <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:44%;--y:86%" aria-expanded="false" aria-controls="hs-executive-3"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Carpet tiles</span></button>
                 <div class="hotspot-card" id="hs-executive-3" style="--x:44%;--y:86%">
                   <small>Carpet Tiles</small>
                   <strong>Carpet Tiles</strong>
                   <p>Define the desk zone and soften acoustics underfoot.</p>
-                  <a class="link-arrow" href="{{ route('carpet-tiles') }}">Explore carpet tiles <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('carpet-tiles') }}">Explore Carpet Tiles <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
             </div>
             <div class="space-aside">
               <h3 class="h3">Executive Office</h3>
-              <p class="muted">A private office that has to impress visitors and work hard all day. Tap the markers to see what we supply for it.</p>
+              <p class="muted">A private office that has to impress visitors and work hard all day.</p>
               <ul class="space-list">
                 <li><a href="{{ route('office-furniture') }}"><img src="{{ asset('images/web/resources-1-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Office Furniture</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                 <li><a href="{{ route('carpet-tiles') }}"><img src="{{ asset('images/web/carpet-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Carpet Tiles</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
@@ -397,40 +397,40 @@
                   <small>Office Furniture</small>
                   <strong>Conference Table</strong>
                   <p>Boardroom tables with integrated power and data access.</p>
-                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:20%;--y:62%" aria-expanded="false" aria-controls="hs-boardroom-1"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Boardroom seating</span></button>
                 <div class="hotspot-card" id="hs-boardroom-1" style="--x:20%;--y:62%" data-side="left">
                   <small>Office Furniture</small>
                   <strong>Boardroom Seating</strong>
                   <p>Upholstered meeting chairs on swivel bases.</p>
-                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:78%;--y:12%" aria-expanded="false" aria-controls="hs-boardroom-2"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Feature lighting</span></button>
                 <div class="hotspot-card" id="hs-boardroom-2" style="--x:78%;--y:12%" data-side="right" data-v="below">
                   <small>FSL Lighting</small>
                   <strong>Feature Lighting</strong>
                   <p>LED strip and decorative lighting for display walls.</p>
-                  <a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore Lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:6%;--y:34%" aria-expanded="false" aria-controls="hs-boardroom-3"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Glazing silicone</span></button>
                 <div class="hotspot-card" id="hs-boardroom-3" style="--x:6%;--y:34%" data-side="left">
                   <small>WACKER Sealant</small>
                   <strong>Glazing Silicone</strong>
                   <p>Neutral-cure silicone for glass partitions and frames.</p>
-                  <a class="link-arrow" href="{{ route('silicone-sealant') }}">Explore WACKER sealants <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('silicone-sealant') }}">Explore WACKER Sealants <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:92%;--y:52%" aria-expanded="false" aria-controls="hs-boardroom-4"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Carpet tiles</span></button>
                 <div class="hotspot-card" id="hs-boardroom-4" style="--x:92%;--y:52%" data-side="right">
                   <small>Carpet Tiles</small>
                   <strong>Carpet Tiles</strong>
                   <p>Zone lounge areas inside large meeting rooms.</p>
-                  <a class="link-arrow" href="{{ route('carpet-tiles') }}">Explore carpet tiles <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('carpet-tiles') }}">Explore Carpet tiles <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
             </div>
             <div class="space-aside">
               <h3 class="h3">Boardroom</h3>
-              <p class="muted">Meeting space where comfort, power access and lighting all matter. Tap the markers to see what we supply for it.</p>
+              <p class="muted">Meeting Space where comfort, power access and lighting all matter.</p>
               <ul class="space-list">
                 <li><a href="{{ route('office-furniture') }}"><img src="{{ asset('images/web/resources-1-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Office Furniture</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                 <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/light-1-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
@@ -448,40 +448,40 @@
                   <small>FSL Lighting</small>
                   <strong>Integrated LED Lighting</strong>
                   <p>Warm LED strips that bring shelving and display walls to life.</p>
-                  <a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore Lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:50%;--y:50%" aria-expanded="false" aria-controls="hs-director-1"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Executive chair</span></button>
                 <div class="hotspot-card" id="hs-director-1" style="--x:50%;--y:50%">
                   <small>Office Furniture</small>
                   <strong>Executive Chair</strong>
-                  <p>Leather executive seating with tilt and height adjustment.</p>
-                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>Leather Executive seating with Tilt and height adjustment.</p>
+                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:76%;--y:84%" aria-expanded="false" aria-controls="hs-director-2"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Executive desk</span></button>
                 <div class="hotspot-card" id="hs-director-2" style="--x:76%;--y:84%" data-side="right">
                   <small>Office Furniture</small>
                   <strong>Executive Desk</strong>
-                  <p>Desks and credenzas in timber and lacquer finishes.</p>
-                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>Desks and Credenzas in Timber and Lacquer finishes.</p>
+                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:8%;--y:22%" aria-expanded="false" aria-controls="hs-director-3"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Window blinds</span></button>
                 <div class="hotspot-card" id="hs-director-3" style="--x:8%;--y:22%" data-side="left">
                   <small>Window Blinds</small>
                   <strong>Window Blinds</strong>
                   <p>Keep the view and lose the glare with roller blinds.</p>
-                  <a class="link-arrow" href="{{ route('window-blinds') }}">Explore window blinds <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a class="link-arrow" href="{{ route('window-blinds') }}">Explore Window Blinds <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:19%;--y:60%" aria-expanded="false" aria-controls="hs-director-4"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Glazing joints</span></button>
                 <div class="hotspot-card" id="hs-director-4" style="--x:19%;--y:60%" data-side="left">
                   <small>WACKER Sealant</small>
                   <strong>Glazing Joints</strong>
-                  <p>Weatherproof silicone for window and façade joints.</p>
-                  <a class="link-arrow" href="{{ route('silicone-sealant') }}">Explore WACKER sealants <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>Weatherproof Silicone for Window and Façade joints.</p>
+                  <a class="link-arrow" href="{{ route('silicone-sealant') }}">Explore WACKER Sealants <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
             </div>
             <div class="space-aside">
               <h3 class="h3">Director's Suite</h3>
-              <p class="muted">Built-in storage, integrated lighting and a desk that anchors the room. Tap the markers to see what we supply for it.</p>
+              <p class="muted">Built-in Storage, Integrated Lighting and a desk that anchors the room.</p>
               <ul class="space-list">
                 <li><a href="{{ route('office-furniture') }}"><img src="{{ asset('images/web/resources-1-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Office Furniture</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                 <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/light-1-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
@@ -498,34 +498,34 @@
                 <div class="hotspot-card" id="hs-lounge-0" style="--x:22%;--y:58%" data-side="left">
                   <small>Office Furniture</small>
                   <strong>Lounge Seating</strong>
-                  <p>Commercial lounge chairs for receptions, lobbies and waiting areas.</p>
-                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>Commercial Lounge Chairs for Receptions, Lobbies and Waiting areas.</p>
+                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:52%;--y:52%" aria-expanded="false" aria-controls="hs-lounge-1"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Occasional tables</span></button>
                 <div class="hotspot-card" id="hs-lounge-1" style="--x:52%;--y:52%">
                   <small>Office Furniture</small>
                   <strong>Occasional Tables</strong>
-                  <p>Side and coffee tables to complete the seating group.</p>
-                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>Side and Coffee tables to complete the seating group.</p>
+                  <a class="link-arrow" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:42%;--y:36%" aria-expanded="false" aria-controls="hs-lounge-2"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Accent lighting</span></button>
                 <div class="hotspot-card" id="hs-lounge-2" style="--x:42%;--y:36%">
                   <small>FSL Lighting</small>
                   <strong>Accent Lighting</strong>
-                  <p>Concealed LED lighting for planters, counters and joinery.</p>
-                  <a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <p>Concealed LED lighting for Planters, Counters and Joinery.</p>
+                  <a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore Lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
                 <button class="hotspot" type="button" style="--x:5%;--y:22%" aria-expanded="false" aria-controls="hs-lounge-3"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span class="visually-hidden">Glass partitions</span></button>
                 <div class="hotspot-card" id="hs-lounge-3" style="--x:5%;--y:22%" data-side="left">
                   <small>WACKER Sealant</small>
                   <strong>Glass Partitions</strong>
-                  <p>Clear silicone for glazed partitions and doors.</p>
+                  <p>Clear Silicone for glazed partitions and doors.</p>
                   <a class="link-arrow" href="{{ route('silicone-sealant') }}">Explore WACKER sealants <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
             </div>
             <div class="space-aside">
               <h3 class="h3">Reception & Lounge</h3>
-              <p class="muted">First impressions for visitors, guests and clients waiting to be seen. Tap the markers to see what we supply for it.</p>
+              <p class="muted">First impressions for visitors, guests and clients waiting to be seen.</p>
               <ul class="space-list">
                 <li><a href="{{ route('office-furniture') }}"><img src="{{ asset('images/web/resources-1-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Office Furniture</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                 <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/light-1-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
@@ -669,7 +669,7 @@
           </div>
 
           <a class="quote-link reveal" href="{{ route('request-quote') }}">
-            <span><span class="eyebrow">Prefer to write?</span><span class="h3">Contact us</span></span>
+            <span><span class="eyebrow">Prefer to write?</span><span class="h3">Contact Us</span></span>
             <span class="plus"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </a>
         </div>
