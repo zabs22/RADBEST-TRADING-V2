@@ -19,38 +19,38 @@
               <div class="hx-text is-active">
                 <p class="hx-label"><span>01</span>Office Furniture</p>
                 <h1 class="display">Complete Office Furniture Solutions for <em>Businesses.</em></h1>
-                <p class="lead">From executive desks and ergonomic chairs to workstations, conference tables and reception seating, we furnish offices, banks, hotels and schools with furniture built for daily use.</p>
-                <a class="hx-link" href="{{ route('office-furniture') }}">Explore office furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <p class="lead">From Executive Offices and Workstations to Meeting Rooms, Boardrooms and Collaborative Spaces, we provide comprehensive office furniture solutions to create functional, comfortable and professionally designed workplaces.</p>
+                <a class="hx-link" href="{{ route('office-furniture') }}">Explore Office Furniture <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
               <div class="hx-text">
                 <p class="hx-label"><span>02</span>FSL Lighting</p>
                 <h2 class="display">Light Fittings from <em>FSL.</em></h2>
-                <p class="lead">Exclusive importer and distributor of FSL: LED bulbs, downlights, linear lights, floodlights and smart lighting.</p>
-                <a class="hx-link" href="{{ route('fsl-lighting') }}">Explore FSL lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <p class="lead">Exclusive Importer and Distributor of FSL: LED bulbs, Downlights, Linear Lights, Floodlights and Smart Lighting.</p>
+                <a class="hx-link" href="{{ route('fsl-lighting') }}">Explore FSL Lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
               <div class="hx-text">
                 <p class="hx-label"><span>03</span>Window Blinds</p>
                 <h2 class="display">Functional Window Blinds. Designed for <em>Modern Spaces.</em></h2>
-                <p class="lead">Discover a versatile range of roller, zebra and Venetian blinds that combine light control, privacy and style. Ideal for offices, banks, hotels and other commercial environments.</p>
-                <a class="hx-link" href="{{ route('window-blinds') }}">Explore window blinds <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <p class="lead">Discover a versatile range of Roller, Zebra and Venetian blinds that combine light control, privacy and style. Ideal for offices, banks, hotels and other commercial environments.</p>
+                <a class="hx-link" href="{{ route('window-blinds') }}">Explore Window Blinds <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
               <div class="hx-text">
                 <p class="hx-label"><span>04</span>Carpet Tiles</p>
                 <h2 class="display">Floors That Look New <em>for Years.</em></h2>
                 <p class="lead">100% nylon 500 × 500 mm tiles with waterproof PVC backing, in nine colourways. Replace one tile, not the whole floor.</p>
-                <a class="hx-link" href="{{ route('carpet-tiles') }}">Explore carpet tiles <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <a class="hx-link" href="{{ route('carpet-tiles') }}">Explore Carpet Tiles <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
               <div class="hx-text">
                 <p class="hx-label"><span>05</span>WACKER® Sealant</p>
                 <h2 class="display">Weatherproof Joints for Every <em>Structure.</em></h2>
-                <p class="lead">Official exclusive distributor of WACKER in Ethiopia: GP, GS, WN, hybrid and façade sealants.</p>
-                <a class="hx-link" href="{{ route('silicone-sealant') }}">Explore WACKER sealants <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <p class="lead">Official Exclusive Distributor of WACKER in Ethiopia: GP, GS, WN, Hybrid and Façade Sealants.</p>
+                <a class="hx-link" href="{{ route('silicone-sealant') }}">Explore WACKER Sealants <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
               <div class="hx-text">
                 <p class="hx-label"><span>06</span>Façade Systems</p>
                 <h2 class="display">Complete Aluminum &amp; Glass Solutions for <em>Modern Buildings.</em></h2>
-                <p class="lead">From architectural curtain walls and aluminum windows to doors, shopfronts and glass partitions, we deliver quality aluminum and glass solutions that combine aesthetics, functionality and durability for commercial buildings.</p>
-                <a class="hx-link" href="{{ route('facade-systems') }}">Explore façade systems <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <p class="lead">From Architectural Curtain Walls and aluminum windows to doors, shopfronts and glass partitions, we deliver quality aluminum and glass solutions that combine aesthetics, functionality and durability for commercial buildings.</p>
+                <a class="hx-link" href="{{ route('facade-systems') }}">Explore Façade Systems <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
 
