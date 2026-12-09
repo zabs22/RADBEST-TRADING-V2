@@ -9,7 +9,7 @@ return [
     'phone_display' => '+251 90 344 4440',
     'phone_tel' => '+251903444440',
     'wa' => '251903444440',
-    'telegram' => 'https://t.me/radbesttradingplc',
+    'telegram' => 'https://t.me/+251903444440',
     'email' => 'info@radbesttrading.com',
     'address' => 'Garad Mall, Wello Sefer, Addis Ababa',
     'map_link' => 'https://maps.app.goo.gl/nDFi3P8b889qCHPE6',

@@ -14,165 +14,383 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 /* WhatsApp business number is still to be confirmed by the client.     */
 /* ------------------------------------------------------------------ */
 const C = {
-  phoneDisplay: "+251 90 344 4440",
-  phoneTel: "+251903444440",
-  wa: "251903444440",
-  telegram: "https://t.me/radbesttradingplc",
-  email: "info@radbesttrading.com",
-  address: "Garad Mall, Wello Sefer, Addis Ababa",
-  mapLink: "https://maps.app.goo.gl/nDFi3P8b889qCHPE6",
-  mapEmbed: "https://www.google.com/maps?q=Garad%20Mall%2C%20Wello%20Sefer%2C%20Addis%20Ababa&output=embed",
-  facebook: "https://www.facebook.com/share/1A5xgWtS7w/",
-  instagram: "https://www.instagram.com/radbesttradingplc/",
-  site: "https://www.radbesttrading.com/",
+    phoneDisplay: "+251 90 344 4440",
+    phoneTel: "+251903444440",
+    wa: "251903444440",
+    telegram: "https://t.me/+251903444440",
+    email: "info@radbesttrading.com",
+    address: "Garad Mall, Wello Sefer, Addis Ababa",
+    mapLink: "https://maps.app.goo.gl/nDFi3P8b889qCHPE6",
+    mapEmbed:
+        "https://www.google.com/maps?q=Garad%20Mall%2C%20Wello%20Sefer%2C%20Addis%20Ababa&output=embed",
+    facebook: "https://www.facebook.com/share/1A5xgWtS7w/",
+    instagram: "https://www.instagram.com/radbesttradingplc/",
+    site: "https://www.radbesttrading.com/",
 };
 
 /* image pixel sizes (images/web/<name>.jpg and <name>-800.jpg) */
 const IMG = {
-  "carpet-1": [750, 928], "carpet-2": [750, 917], "commercial-1": [1600, 905], "commercial-2": [1600, 900],
-  "custom-1": [1600, 900], "custom-2": [1600, 901], "custom-3": [1600, 901], "light-1": [800, 798],
-  "light-2": [951, 1280], "office-1": [1600, 900], "office-2": [1600, 900], "office-3": [1600, 903],
-  "resources-1-1": [1600, 900], "resources-1-2": [1024, 1536], "resources-1-3": [939, 1676], "resources-1-4": [1122, 1402],
-  "sealant-1": [1080, 1078], "sealant-2": [960, 1280], "section-benefit": [1081, 1396], "service-item-3": [1600, 920],
-  "service-item-6": [1600, 898], "shatter-1": [1200, 1200], "shatter-2": [1179, 1203], "shatter-3": [886, 1280],
-  "testimonials-1": [941, 1672], "testimonials-2": [1600, 900], "testimonials-3": [1600, 907],
+    "carpet-1": [750, 928],
+    "carpet-2": [750, 917],
+    "commercial-1": [1600, 905],
+    "commercial-2": [1600, 900],
+    "custom-1": [1600, 900],
+    "custom-2": [1600, 901],
+    "custom-3": [1600, 901],
+    "light-1": [800, 798],
+    "light-2": [951, 1280],
+    "office-1": [1600, 900],
+    "office-2": [1600, 900],
+    "office-3": [1600, 903],
+    "resources-1-1": [1600, 900],
+    "resources-1-2": [1024, 1536],
+    "resources-1-3": [939, 1676],
+    "resources-1-4": [1122, 1402],
+    "sealant-1": [1080, 1078],
+    "sealant-2": [960, 1280],
+    "section-benefit": [1081, 1396],
+    "service-item-3": [1600, 920],
+    "service-item-6": [1600, 898],
+    "shatter-1": [1200, 1200],
+    "shatter-2": [1179, 1203],
+    "shatter-3": [886, 1280],
+    "testimonials-1": [941, 1672],
+    "testimonials-2": [1600, 900],
+    "testimonials-3": [1600, 907],
 };
 
 /* ------------------------------------------------------------------ */
 /* Helpers                                                             */
 /* ------------------------------------------------------------------ */
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const esc = (s) =>
+    String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
 const wa = (text) => `https://wa.me/${C.wa}?text=${encodeURIComponent(text)}`;
 const mail = (subject, body = "") =>
-  `mailto:${C.email}?subject=${encodeURIComponent(subject)}${body ? `&body=${encodeURIComponent(body)}` : ""}`;
-const icon = (name, cls = "") => `<svg class="i${cls ? " " + cls : ""}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+    `mailto:${C.email}?subject=${encodeURIComponent(subject)}${body ? `&body=${encodeURIComponent(body)}` : ""}`;
+const icon = (name, cls = "") =>
+    `<svg class="i${cls ? " " + cls : ""}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
 const waIcon = (cls = "") => icon("whatsapp", ("i--fill " + cls).trim());
 
 function src(name) {
-  const [w] = IMG[name];
-  return w > 800
-    ? { src: `images/web/${name}.jpg`, srcset: `images/web/${name}-800.jpg 800w, images/web/${name}.jpg ${w}w` }
-    : { src: `images/web/${name}.jpg`, srcset: "" };
+    const [w] = IMG[name];
+    return w > 800
+        ? {
+              src: `images/web/${name}.jpg`,
+              srcset: `images/web/${name}-800.jpg 800w, images/web/${name}.jpg ${w}w`,
+          }
+        : { src: `images/web/${name}.jpg`, srcset: "" };
 }
-function img(name, { alt = "", sizes = "100vw", eager = false, priority = eager, cls = "" } = {}) {
-  const [w, h] = IMG[name];
-  const s = src(name);
-  return `<img${cls ? ` class="${cls}"` : ""} src="${s.src}"${s.srcset ? ` srcset="${s.srcset}" sizes="${sizes}"` : ""} width="${w}" height="${h}" alt="${esc(alt)}"${
-    priority ? ' fetchpriority="high"' : eager ? "" : ' loading="lazy"'
-  } decoding="async" />`;
+function img(
+    name,
+    {
+        alt = "",
+        sizes = "100vw",
+        eager = false,
+        priority = eager,
+        cls = "",
+    } = {},
+) {
+    const [w, h] = IMG[name];
+    const s = src(name);
+    return `<img${cls ? ` class="${cls}"` : ""} src="${s.src}"${s.srcset ? ` srcset="${s.srcset}" sizes="${sizes}"` : ""} width="${w}" height="${h}" alt="${esc(alt)}"${
+        priority ? ' fetchpriority="high"' : eager ? "" : ' loading="lazy"'
+    } decoding="async" />`;
 }
 const thumb = (name, alt = "", size = 80) =>
-  `<img src="images/web/${name}-800.jpg" width="${size}" height="${size}" alt="${esc(alt)}" loading="lazy" decoding="async" />`;
+    `<img src="images/web/${name}-800.jpg" width="${size}" height="${size}" alt="${esc(alt)}" loading="lazy" decoding="async" />`;
 
 /* ------------------------------------------------------------------ */
 /* The five business lines, ordered by turnover                         */
 /* ------------------------------------------------------------------ */
 const LINES = [
-  {
-    key: "office", num: "01", file: "office-furniture.html", name: "Office Furniture", short: "Office furniture",
-    tileImg: "resources-1-2", tileAlt: "Executive leather office chair at a desk with lit shelving behind",
-    tileDesc: "Executive, workstation, boardroom, commercial and made-to-measure furniture.",
-    lead: "Ergonomic chairs, desks and storage that keep your team productive and comfortable all day, plus commercial seating and made-to-measure pieces for every kind of workplace.",
-    title: "Office Furniture Supplier in Addis Ababa | RAD Best Trading",
-    desc: "Executive desks, office chairs, workstations, conference tables, commercial seating and custom fit-out furniture for offices, banks, hotels and schools in Addis Ababa.",
-    stage: [
-      { img: "office-1", alt: "White executive desk with black visitor chairs in an open-plan office" },
-      { img: "testimonials-3", alt: "Boardroom table with black leather chairs" },
-      { img: "custom-1", alt: "Executive desk with city views and leather chair" },
-      { img: "commercial-2", alt: "Black leather lounge seating for a waiting area" },
-    ],
-    ratio: "16 / 10.5",
-    groups: [
-      { id: "office", label: "Office", heading: "Office furniture", banner: "office-2", bannerAlt: "L-shaped executive desk with walnut top beside floor-to-ceiling windows",
-        lead: "Ergonomic chairs, desks and storage that keep your team productive and comfortable all day.",
-        items: ["Executive Office Chair", "Executive Desk", "Workstation Desk", "Conference Table", "Filing Cabinet", "Visitor Chair"] },
-      { id: "commercial", label: "Commercial", heading: "Commercial furniture", banner: "commercial-2", bannerAlt: "Black leather sofas and armchair around a timber coffee table",
-        lead: "Durable seating and fittings for hotels, restaurants, schools, waiting areas and public spaces.",
-        items: ["Reception Desk", "Waiting Area Sofa", "Restaurant Table Set", "Hotel Lounge Chair"] },
-      { id: "custom", label: "Custom", heading: "Custom & made-to-measure", banner: "custom-2", bannerAlt: "Made-to-measure executive desk and lit shelving wall",
-        lead: "Made-to-order pieces built to your exact size, material and finish for spaces that need something unique.",
-        items: ["Custom Office Fit-Out", "Made-To-Measure Shelving", "Bespoke Sofa"] },
-    ],
-    apps: ["Corporate offices", "Banks", "Hotels", "Schools", "Developers & contractors", "Waiting areas"],
-  },
-  {
-    key: "lighting", num: "02", file: "led-lights.html", name: "Lighting Solutions", short: "Lighting",
-    tileImg: "light-1", tileAlt: "Gold LED ring pendant against a dark blue wall",
-    tileDesc: "Energy-efficient LED, decorative and smart lighting.",
-    lead: "Quality, energy-efficient LED and smart lighting solutions: pendants, chandeliers and fixtures that set the mood and complete the look of every space.",
-    title: "LED & Smart Lighting Supplier in Addis Ababa | RAD Best Trading",
-    desc: "Energy-efficient LED ceiling lights, pendants, chandeliers and wall lights for offices, hotels, banks and commercial spaces in Addis Ababa.",
-    stage: [
-      { img: "light-2", alt: "Gold layered LED chandelier with three suspended frames" },
-      { img: "light-1", alt: "Gold LED ring pendant against a dark blue wall" },
-    ],
-    ratio: "4 / 5",
-    groups: [
-      { id: "range", label: "The range", heading: "Lighting we supply",
-        lead: "Every item can be quoted on its own or as part of a complete fit-out.",
-        items: ["LED Ceiling Light", "Pendant Light", "Chandelier", "Wall Sconce", "Floor Lamp", "Table Lamp"] },
-    ],
-    apps: ["Offices & boardrooms", "Hotel lobbies", "Banks", "Retail & showrooms", "Residential developments"],
-  },
-  {
-    key: "carpet", num: "03", file: "carpet-tiles.html", name: "Carpet Tiles", short: "Carpet tiles",
-    tileImg: "carpet-2", tileAlt: "Stack of carpet tiles in charcoal, navy, aqua, sand and grey",
-    tileDesc: "Durable, easy-to-install tiles in a wide range of colours.",
-    lead: "Durable, easy-to-install carpet tiles for offices, hotels and commercial floors, in a wide range of colours and textures.",
-    title: "Carpet Tiles Supplier in Addis Ababa | RAD Best Trading",
-    desc: "Office, commercial, patterned and heavy-duty carpet tiles with underlay for offices, hotels, schools and banks in Addis Ababa.",
-    stage: [
-      { img: "carpet-2", alt: "Stack of carpet tiles in charcoal, navy, aqua, sand and grey" },
-      { img: "carpet-1", alt: "Five carpet tile samples fanned out on a timber floor" },
-    ],
-    ratio: "4 / 5",
-    groups: [
-      { id: "range", label: "The range", heading: "Carpet tiles we supply",
-        lead: "Every item can be quoted on its own or as part of a complete fit-out.",
-        items: ["Office Carpet Tiles", "Commercial Carpet Tiles", "Patterned Carpet Tiles", "Plain Carpet Tiles", "Heavy-Duty Carpet Tiles", "Carpet Tile Underlay"] },
-    ],
-    apps: ["Open-plan offices", "Hotels", "Schools", "Conference rooms", "Banks"],
-  },
-  {
-    key: "blinds", num: "04", file: "window-blinds.html", name: "Window Blinds", short: "Window blinds",
-    tileImg: "shatter-3", tileAlt: "Grey roller blind with chain control mounted below a window head",
-    tileDesc: "Roller, zebra and venetian blinds for light and privacy.",
-    lead: "Roller, zebra and venetian blinds that control light and privacy while giving every window a clean, modern finish.",
-    title: "Window Blinds Supplier in Addis Ababa | RAD Best Trading",
-    desc: "Roller, zebra, venetian, vertical, roman and blackout blinds for offices, meeting rooms, hotels and schools in Addis Ababa.",
-    stage: [
-      { img: "shatter-3", alt: "Grey roller blind with chain control mounted below a window head" },
-      { img: "shatter-2", alt: "Zebra blinds in black, sand, grey and white", contain: true },
-      { img: "shatter-1", alt: "Roller blinds in grey, sand, white and charcoal fabrics", contain: true },
-    ],
-    ratio: "4 / 5",
-    groups: [
-      { id: "range", label: "The range", heading: "Window blinds we supply",
-        lead: "Every item can be quoted on its own or as part of a complete fit-out.",
-        items: ["Roller Blinds", "Zebra Blinds", "Venetian Blinds", "Vertical Blinds", "Roman Blinds", "Blackout Blinds"] },
-    ],
-    apps: ["Offices", "Meeting rooms", "Hotels", "Schools", "Banks"],
-  },
-  {
-    key: "sealant", num: "05", file: "silicone-sealant.html", name: "Silicone Sealant", short: "Silicone sealant",
-    tileImg: "sealant-2", tileAlt: "Cartridge of WACKER GP general-purpose silicone sealant on a shelf",
-    tileDesc: "Waterproof, flexible sealants for glazing and construction joints.",
-    lead: "High-performance silicone sealants for glazing, kitchens, bathrooms and construction joints: waterproof, flexible and long-lasting.",
-    title: "Silicone Sealant Supplier in Addis Ababa | RAD Best Trading",
-    desc: "Neutral-cure, general-purpose, sanitary, glazing, structural and fire-rated silicone sealants for contractors and developers in Addis Ababa.",
-    stage: [
-      { img: "sealant-2", alt: "Cartridge of WACKER GP general-purpose silicone sealant on a shelf" },
-      { img: "sealant-1", alt: "WACKER GP general-purpose silicone sealant cartridge, made in Germany", contain: true },
-    ],
-    ratio: "4 / 5",
-    brandNote: "Shown: WACKER GP general-purpose silicone sealant, made in Germany.",
-    groups: [
-      { id: "range", label: "The range", heading: "Silicone sealants we supply",
-        lead: "Every product can be quoted by the cartridge or in bulk for site supply.",
-        items: ["Neutral Cure Silicone", "General Purpose Silicone", "Sanitary Silicone", "Glazing Silicone", "Structural Silicone", "Fire-Rated Sealant"] },
-    ],
-    apps: ["Glazing & curtain walls", "Kitchens", "Bathrooms", "Construction joints", "Contractors & developers"],
-  },
+    {
+        key: "office",
+        num: "01",
+        file: "office-furniture.html",
+        name: "Office Furniture",
+        short: "Office furniture",
+        tileImg: "resources-1-2",
+        tileAlt:
+            "Executive leather office chair at a desk with lit shelving behind",
+        tileDesc:
+            "Executive, workstation, boardroom, commercial and made-to-measure furniture.",
+        lead: "Ergonomic chairs, desks and storage that keep your team productive and comfortable all day, plus commercial seating and made-to-measure pieces for every kind of workplace.",
+        title: "Office Furniture Supplier in Addis Ababa | RAD Best Trading",
+        desc: "Executive desks, office chairs, workstations, conference tables, commercial seating and custom fit-out furniture for offices, banks, hotels and schools in Addis Ababa.",
+        stage: [
+            {
+                img: "office-1",
+                alt: "White executive desk with black visitor chairs in an open-plan office",
+            },
+            {
+                img: "testimonials-3",
+                alt: "Boardroom table with black leather chairs",
+            },
+            {
+                img: "custom-1",
+                alt: "Executive desk with city views and leather chair",
+            },
+            {
+                img: "commercial-2",
+                alt: "Black leather lounge seating for a waiting area",
+            },
+        ],
+        ratio: "16 / 10.5",
+        groups: [
+            {
+                id: "office",
+                label: "Office",
+                heading: "Office furniture",
+                banner: "office-2",
+                bannerAlt:
+                    "L-shaped executive desk with walnut top beside floor-to-ceiling windows",
+                lead: "Ergonomic chairs, desks and storage that keep your team productive and comfortable all day.",
+                items: [
+                    "Executive Office Chair",
+                    "Executive Desk",
+                    "Workstation Desk",
+                    "Conference Table",
+                    "Filing Cabinet",
+                    "Visitor Chair",
+                ],
+            },
+            {
+                id: "commercial",
+                label: "Commercial",
+                heading: "Commercial furniture",
+                banner: "commercial-2",
+                bannerAlt:
+                    "Black leather sofas and armchair around a timber coffee table",
+                lead: "Durable seating and fittings for hotels, restaurants, schools, waiting areas and public spaces.",
+                items: [
+                    "Reception Desk",
+                    "Waiting Area Sofa",
+                    "Restaurant Table Set",
+                    "Hotel Lounge Chair",
+                ],
+            },
+            {
+                id: "custom",
+                label: "Custom",
+                heading: "Custom & made-to-measure",
+                banner: "custom-2",
+                bannerAlt:
+                    "Made-to-measure executive desk and lit shelving wall",
+                lead: "Made-to-order pieces built to your exact size, material and finish for spaces that need something unique.",
+                items: [
+                    "Custom Office Fit-Out",
+                    "Made-To-Measure Shelving",
+                    "Bespoke Sofa",
+                ],
+            },
+        ],
+        apps: [
+            "Corporate offices",
+            "Banks",
+            "Hotels",
+            "Schools",
+            "Developers & contractors",
+            "Waiting areas",
+        ],
+    },
+    {
+        key: "lighting",
+        num: "02",
+        file: "led-lights.html",
+        name: "Lighting Solutions",
+        short: "Lighting",
+        tileImg: "light-1",
+        tileAlt: "Gold LED ring pendant against a dark blue wall",
+        tileDesc: "Energy-efficient LED, decorative and smart lighting.",
+        lead: "Quality, energy-efficient LED and smart lighting solutions: pendants, chandeliers and fixtures that set the mood and complete the look of every space.",
+        title: "LED & Smart Lighting Supplier in Addis Ababa | RAD Best Trading",
+        desc: "Energy-efficient LED ceiling lights, pendants, chandeliers and wall lights for offices, hotels, banks and commercial spaces in Addis Ababa.",
+        stage: [
+            {
+                img: "light-2",
+                alt: "Gold layered LED chandelier with three suspended frames",
+            },
+            {
+                img: "light-1",
+                alt: "Gold LED ring pendant against a dark blue wall",
+            },
+        ],
+        ratio: "4 / 5",
+        groups: [
+            {
+                id: "range",
+                label: "The range",
+                heading: "Lighting we supply",
+                lead: "Every item can be quoted on its own or as part of a complete fit-out.",
+                items: [
+                    "LED Ceiling Light",
+                    "Pendant Light",
+                    "Chandelier",
+                    "Wall Sconce",
+                    "Floor Lamp",
+                    "Table Lamp",
+                ],
+            },
+        ],
+        apps: [
+            "Offices & boardrooms",
+            "Hotel lobbies",
+            "Banks",
+            "Retail & showrooms",
+            "Residential developments",
+        ],
+    },
+    {
+        key: "carpet",
+        num: "03",
+        file: "carpet-tiles.html",
+        name: "Carpet Tiles",
+        short: "Carpet tiles",
+        tileImg: "carpet-2",
+        tileAlt: "Stack of carpet tiles in charcoal, navy, aqua, sand and grey",
+        tileDesc: "Durable, easy-to-install tiles in a wide range of colours.",
+        lead: "Durable, easy-to-install carpet tiles for offices, hotels and commercial floors, in a wide range of colours and textures.",
+        title: "Carpet Tiles Supplier in Addis Ababa | RAD Best Trading",
+        desc: "Office, commercial, patterned and heavy-duty carpet tiles with underlay for offices, hotels, schools and banks in Addis Ababa.",
+        stage: [
+            {
+                img: "carpet-2",
+                alt: "Stack of carpet tiles in charcoal, navy, aqua, sand and grey",
+            },
+            {
+                img: "carpet-1",
+                alt: "Five carpet tile samples fanned out on a timber floor",
+            },
+        ],
+        ratio: "4 / 5",
+        groups: [
+            {
+                id: "range",
+                label: "The range",
+                heading: "Carpet tiles we supply",
+                lead: "Every item can be quoted on its own or as part of a complete fit-out.",
+                items: [
+                    "Office Carpet Tiles",
+                    "Commercial Carpet Tiles",
+                    "Patterned Carpet Tiles",
+                    "Plain Carpet Tiles",
+                    "Heavy-Duty Carpet Tiles",
+                    "Carpet Tile Underlay",
+                ],
+            },
+        ],
+        apps: [
+            "Open-plan offices",
+            "Hotels",
+            "Schools",
+            "Conference rooms",
+            "Banks",
+        ],
+    },
+    {
+        key: "blinds",
+        num: "04",
+        file: "window-blinds.html",
+        name: "Window Blinds",
+        short: "Window blinds",
+        tileImg: "shatter-3",
+        tileAlt:
+            "Grey roller blind with chain control mounted below a window head",
+        tileDesc: "Roller, zebra and venetian blinds for light and privacy.",
+        lead: "Roller, zebra and venetian blinds that control light and privacy while giving every window a clean, modern finish.",
+        title: "Window Blinds Supplier in Addis Ababa | RAD Best Trading",
+        desc: "Roller, zebra, venetian, vertical, roman and blackout blinds for offices, meeting rooms, hotels and schools in Addis Ababa.",
+        stage: [
+            {
+                img: "shatter-3",
+                alt: "Grey roller blind with chain control mounted below a window head",
+            },
+            {
+                img: "shatter-2",
+                alt: "Zebra blinds in black, sand, grey and white",
+                contain: true,
+            },
+            {
+                img: "shatter-1",
+                alt: "Roller blinds in grey, sand, white and charcoal fabrics",
+                contain: true,
+            },
+        ],
+        ratio: "4 / 5",
+        groups: [
+            {
+                id: "range",
+                label: "The range",
+                heading: "Window blinds we supply",
+                lead: "Every item can be quoted on its own or as part of a complete fit-out.",
+                items: [
+                    "Roller Blinds",
+                    "Zebra Blinds",
+                    "Venetian Blinds",
+                    "Vertical Blinds",
+                    "Roman Blinds",
+                    "Blackout Blinds",
+                ],
+            },
+        ],
+        apps: ["Offices", "Meeting rooms", "Hotels", "Schools", "Banks"],
+    },
+    {
+        key: "sealant",
+        num: "05",
+        file: "silicone-sealant.html",
+        name: "Silicone Sealant",
+        short: "Silicone sealant",
+        tileImg: "sealant-2",
+        tileAlt:
+            "Cartridge of WACKER GP general-purpose silicone sealant on a shelf",
+        tileDesc:
+            "Waterproof, flexible sealants for glazing and construction joints.",
+        lead: "High-performance silicone sealants for glazing, kitchens, bathrooms and construction joints: waterproof, flexible and long-lasting.",
+        title: "Silicone Sealant Supplier in Addis Ababa | RAD Best Trading",
+        desc: "Neutral-cure, general-purpose, sanitary, glazing, structural and fire-rated silicone sealants for contractors and developers in Addis Ababa.",
+        stage: [
+            {
+                img: "sealant-2",
+                alt: "Cartridge of WACKER GP general-purpose silicone sealant on a shelf",
+            },
+            {
+                img: "sealant-1",
+                alt: "WACKER GP general-purpose silicone sealant cartridge, made in Germany",
+                contain: true,
+            },
+        ],
+        ratio: "4 / 5",
+        brandNote:
+            "Shown: WACKER GP general-purpose silicone sealant, made in Germany.",
+        groups: [
+            {
+                id: "range",
+                label: "The range",
+                heading: "Silicone sealants we supply",
+                lead: "Every product can be quoted by the cartridge or in bulk for site supply.",
+                items: [
+                    "Neutral Cure Silicone",
+                    "General Purpose Silicone",
+                    "Sanitary Silicone",
+                    "Glazing Silicone",
+                    "Structural Silicone",
+                    "Fire-Rated Sealant",
+                ],
+            },
+        ],
+        apps: [
+            "Glazing & curtain walls",
+            "Kitchens",
+            "Bathrooms",
+            "Construction joints",
+            "Contractors & developers",
+        ],
+    },
 ];
 const LINE = Object.fromEntries(LINES.map((l) => [l.key, l]));
 
@@ -203,7 +421,7 @@ const SPRITE = `<svg width="0" height="0" style="position:absolute" aria-hidden=
 
 /** Call | WhatsApp | Telegram | Email — the primary CTA group on every page */
 function channels(context, { subject = "Enquiry from the website" } = {}) {
-  return `<div class="channels" role="group" aria-label="Contact RAD Best">
+    return `<div class="channels" role="group" aria-label="Contact RAD Best">
   <a href="tel:${C.phoneTel}">${icon("phone")}<span>Call</span></a>
   <a class="is-primary" href="${wa(context)}" target="_blank" rel="noopener">${waIcon()}<span>WhatsApp</span></a>
   <a href="${C.telegram}" target="_blank" rel="noopener">${icon("telegram")}<span>Telegram</span></a>
@@ -218,8 +436,8 @@ const socials = `<ul class="social">
 </ul>`;
 
 function head({ title, desc, file, preload, preloadSizes = "100vw" }) {
-  const canonical = C.site + (file === "index.html" ? "" : file);
-  return `<!doctype html>
+    const canonical = C.site + (file === "index.html" ? "" : file);
+    return `<!doctype html>
 <html lang="en" data-wa="${C.wa}" data-email="${C.email}">
   <head>
     <meta charset="utf-8" />
@@ -237,7 +455,9 @@ function head({ title, desc, file, preload, preloadSizes = "100vw" }) {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
     <link rel="stylesheet" href="css/radbest.css" />${
-      preload ? `\n    <link rel="preload" as="image" href="images/web/${preload}-800.jpg" imagesrcset="${src(preload).srcset || `images/web/${preload}.jpg`}" imagesizes="${preloadSizes}" />` : ""
+        preload
+            ? `\n    <link rel="preload" as="image" href="images/web/${preload}-800.jpg" imagesrcset="${src(preload).srcset || `images/web/${preload}.jpg`}" imagesizes="${preloadSizes}" />`
+            : ""
     }
     <link rel="icon" href="images/logo/favicon.png" />
     <script src="js/radbest.js" defer></script>
@@ -245,21 +465,25 @@ function head({ title, desc, file, preload, preloadSizes = "100vw" }) {
 }
 
 function header(page) {
-  const home = page === "home";
-  const h = (id) => (home ? `#${id}` : `index.html#${id}`);
-  const cur = (key) => (page === key ? ' aria-current="page"' : "");
-  const megaCards = LINES.map((l) => `
+    const home = page === "home";
+    const h = (id) => (home ? `#${id}` : `index.html#${id}`);
+    const cur = (key) => (page === key ? ' aria-current="page"' : "");
+    const megaCards = LINES.map(
+        (l) => `
               <div class="mega-card">
                 <a href="${l.file}"${cur(l.key)}>
                   <span class="frame zoom">${thumb(l.tileImg, "", 400).replace('width="400" height="400"', `width="${IMG[l.tileImg][0]}" height="${IMG[l.tileImg][1]}"`)}</span>
                   <strong>${l.name} ${icon("arrow")}</strong>
                 </a>
-                <small>${l.key === "office"
-                  ? `<a href="office-furniture.html#office">Office</a> · <a href="office-furniture.html#commercial">Commercial</a> · <a href="office-furniture.html#custom">Custom</a>`
-                  : l.tileDesc}</small>
-              </div>`).join("");
+                <small>${
+                    l.key === "office"
+                        ? `<a href="office-furniture.html#office">Office</a> · <a href="office-furniture.html#commercial">Commercial</a> · <a href="office-furniture.html#custom">Custom</a>`
+                        : l.tileDesc
+                }</small>
+              </div>`,
+    ).join("");
 
-  return `
+    return `
     <a class="skip-link" href="#main">Skip to content</a>
     ${SPRITE}
     <header class="site-header">
@@ -290,9 +514,9 @@ function header(page) {
 }
 
 function drawer(page) {
-  const home = page === "home";
-  const h = (id) => (home ? `#${id}` : `index.html#${id}`);
-  return `
+    const home = page === "home";
+    const h = (id) => (home ? `#${id}` : `index.html#${id}`);
+    return `
     <div class="drawer" id="drawer" aria-hidden="true">
       <div class="drawer-backdrop" data-drawer-close></div>
       <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
@@ -304,11 +528,14 @@ function drawer(page) {
           <nav aria-label="Mobile">
             <p class="eyebrow" style="margin-bottom:8px">Business lines</p>
             <ul class="drawer-nav">
-              ${LINES.map((l) => `<li><a href="${l.file}"${page === l.key ? ' aria-current="page"' : ""}>${l.name}<small>${l.num}</small></a>${
-                l.key === "office"
-                  ? `<ul class="drawer-sub"><li><a href="office-furniture.html#office">Office</a></li><li><a href="office-furniture.html#commercial">Commercial</a></li><li><a href="office-furniture.html#custom">Custom &amp; made-to-measure</a></li></ul>`
-                  : ""
-              }</li>`).join("\n              ")}
+              ${LINES.map(
+                  (l) =>
+                      `<li><a href="${l.file}"${page === l.key ? ' aria-current="page"' : ""}>${l.name}<small>${l.num}</small></a>${
+                          l.key === "office"
+                              ? `<ul class="drawer-sub"><li><a href="office-furniture.html#office">Office</a></li><li><a href="office-furniture.html#commercial">Commercial</a></li><li><a href="office-furniture.html#custom">Custom &amp; made-to-measure</a></li></ul>`
+                              : ""
+                      }</li>`,
+              ).join("\n              ")}
             </ul>
             <p class="eyebrow" style="margin:32px 0 8px">Company</p>
             <ul class="drawer-nav">
@@ -332,9 +559,9 @@ function drawer(page) {
 }
 
 function footer(page) {
-  const home = page === "home";
-  const h = (id) => (home ? `#${id}` : `index.html#${id}`);
-  return `
+    const home = page === "home";
+    const h = (id) => (home ? `#${id}` : `index.html#${id}`);
+    return `
     <footer class="site-footer on-dark">
       <div class="wrap wrap--wide">
         <p class="footer-word" aria-hidden="true">RAD Best</p>
@@ -380,7 +607,7 @@ function footer(page) {
 }
 
 function floating(context, subject) {
-  return `
+    return `
     <a class="float-wa" href="${wa(context)}" target="_blank" rel="noopener" aria-label="Chat with RAD Best on WhatsApp">${waIcon()}<span>Chat on WhatsApp</span></a>
     <nav class="mobile-bar" aria-label="Contact RAD Best">
       <a href="tel:${C.phoneTel}">${icon("phone")}Call</a>
@@ -390,8 +617,15 @@ function floating(context, subject) {
     </nav>`;
 }
 
-function lineTile(l, { delay = 0, eager = false, sizes = "(min-width: 1100px) 19vw, (min-width: 700px) 32vw, 50vw" } = {}) {
-  return `<a class="line-tile" href="${l.file}" data-tilt="7">
+function lineTile(
+    l,
+    {
+        delay = 0,
+        eager = false,
+        sizes = "(min-width: 1100px) 19vw, (min-width: 700px) 32vw, 50vw",
+    } = {},
+) {
+    return `<a class="line-tile" href="${l.file}" data-tilt="7">
           <span class="frame">${img(l.tileImg, { alt: l.tileAlt, sizes, eager })}</span>
           <span class="glare" aria-hidden="true"></span>
           <span class="tile-text">
@@ -404,13 +638,25 @@ function lineTile(l, { delay = 0, eager = false, sizes = "(min-width: 1100px) 19
 }
 
 const STEPS = [
-  ["Tell us about the project", "Share your space, quantities and timeline by call, WhatsApp, Telegram or email, or visit the showroom."],
-  ["Recommendation and quotation", "We recommend suitable products across our five lines and prepare one clear quotation."],
-  ["Confirm and supply", "Once you approve, we confirm the order, lead times and a delivery schedule that suits your site."],
-  ["Delivery, installation and support", "We coordinate delivery and installation and stay available for after-sales support and repeat orders."],
+    [
+        "Tell us about the project",
+        "Share your space, quantities and timeline by call, WhatsApp, Telegram or email, or visit the showroom.",
+    ],
+    [
+        "Recommendation and quotation",
+        "We recommend suitable products across our five lines and prepare one clear quotation.",
+    ],
+    [
+        "Confirm and supply",
+        "Once you approve, we confirm the order, lead times and a delivery schedule that suits your site.",
+    ],
+    [
+        "Delivery, installation and support",
+        "We coordinate delivery and installation and stay available for after-sales support and repeat orders.",
+    ],
 ];
 function process(lead) {
-  return `
+    return `
       <section id="process" class="section bg-deep on-dark" data-spotlight>
         <div class="wrap">
           <div class="section-head section-head--split">
@@ -429,78 +675,202 @@ function process(lead) {
 }
 
 function write(file, html) {
-  writeFileSync(join(ROOT, file), html.replace(/[ \t]+\n/g, "\n"), "utf8");
-  console.log("wrote", file);
+    writeFileSync(join(ROOT, file), html.replace(/[ \t]+\n/g, "\n"), "utf8");
+    console.log("wrote", file);
 }
 
 /* ------------------------------------------------------------------ */
 /* Home page                                                           */
 /* ------------------------------------------------------------------ */
 const SPACES = [
-  {
-    id: "executive", name: "Executive office", img: "service-item-6",
-    alt: "Executive office with a dark marble-front desk, white leather chairs, a grey rug and city views",
-    intro: "A private office that has to impress visitors and work hard all day.",
-    spots: [
-      { x: 50, y: 30, line: "office", t: "Executive desk and chair", p: "Desk, executive chair and storage specified as one suite." },
-      { x: 17, y: 64, line: "office", t: "Visitor chairs", p: "Matching visitor seating for meetings at the desk." },
-      { x: 12, y: 22, line: "blinds", t: "Window blinds", p: "Roller or zebra blinds to control glare on screens." },
-      { x: 44, y: 86, line: "carpet", t: "Carpet tiles", p: "Define the desk zone and soften acoustics underfoot." },
-    ],
-  },
-  {
-    id: "boardroom", name: "Boardroom", img: "testimonials-3",
-    alt: "Boardroom table with integrated power points and black leather chairs",
-    intro: "Meeting space where comfort, power access and lighting all matter.",
-    spots: [
-      { x: 50, y: 40, line: "office", t: "Conference table", p: "Boardroom tables with integrated power and data access." },
-      { x: 20, y: 62, line: "office", t: "Boardroom seating", p: "Upholstered meeting chairs on swivel bases." },
-      { x: 78, y: 12, line: "lighting", t: "Feature lighting", p: "LED strip and decorative lighting for display walls.", v: "below" },
-      { x: 6, y: 34, line: "sealant", t: "Glazing silicone", p: "Neutral-cure silicone for glass partitions and frames." },
-      { x: 92, y: 52, line: "carpet", t: "Carpet tiles", p: "Zone lounge areas inside large meeting rooms." },
-    ],
-  },
-  {
-    id: "director", name: "Director's suite", img: "commercial-1",
-    alt: "Director's office with lit timber shelving, a leather executive chair and city views",
-    intro: "Built-in storage, integrated lighting and a desk that anchors the room.",
-    spots: [
-      { x: 62, y: 22, line: "lighting", t: "Integrated LED lighting", p: "Warm LED strips that bring shelving and display walls to life." },
-      { x: 50, y: 50, line: "office", t: "Executive chair", p: "Leather executive seating with tilt and height adjustment." },
-      { x: 76, y: 84, line: "office", t: "Executive desk", p: "Desks and credenzas in timber and lacquer finishes." },
-      { x: 8, y: 22, line: "blinds", t: "Window blinds", p: "Keep the view and lose the glare with roller blinds." },
-      { x: 19, y: 60, line: "sealant", t: "Glazing joints", p: "Weatherproof silicone for window and façade joints." },
-    ],
-  },
-  {
-    id: "lounge", name: "Reception & lounge", img: "resources-1-1",
-    alt: "Reception lounge with two tan leather swivel chairs, a side table and planters",
-    intro: "First impressions for visitors, guests and clients waiting to be seen.",
-    spots: [
-      { x: 22, y: 58, line: "office", t: "Lounge seating", p: "Commercial lounge chairs for receptions, lobbies and waiting areas." },
-      { x: 52, y: 52, line: "office", t: "Occasional tables", p: "Side and coffee tables to complete the seating group." },
-      { x: 42, y: 36, line: "lighting", t: "Accent lighting", p: "Concealed LED lighting for planters, counters and joinery." },
-      { x: 5, y: 22, line: "sealant", t: "Glass partitions", p: "Clear silicone for glazed partitions and doors." },
-    ],
-  },
+    {
+        id: "executive",
+        name: "Executive office",
+        img: "service-item-6",
+        alt: "Executive office with a dark marble-front desk, white leather chairs, a grey rug and city views",
+        intro: "A private office that has to impress visitors and work hard all day.",
+        spots: [
+            {
+                x: 50,
+                y: 30,
+                line: "office",
+                t: "Executive desk and chair",
+                p: "Desk, executive chair and storage specified as one suite.",
+            },
+            {
+                x: 17,
+                y: 64,
+                line: "office",
+                t: "Visitor chairs",
+                p: "Matching visitor seating for meetings at the desk.",
+            },
+            {
+                x: 12,
+                y: 22,
+                line: "blinds",
+                t: "Window blinds",
+                p: "Roller or zebra blinds to control glare on screens.",
+            },
+            {
+                x: 44,
+                y: 86,
+                line: "carpet",
+                t: "Carpet tiles",
+                p: "Define the desk zone and soften acoustics underfoot.",
+            },
+        ],
+    },
+    {
+        id: "boardroom",
+        name: "Boardroom",
+        img: "testimonials-3",
+        alt: "Boardroom table with integrated power points and black leather chairs",
+        intro: "Meeting space where comfort, power access and lighting all matter.",
+        spots: [
+            {
+                x: 50,
+                y: 40,
+                line: "office",
+                t: "Conference table",
+                p: "Boardroom tables with integrated power and data access.",
+            },
+            {
+                x: 20,
+                y: 62,
+                line: "office",
+                t: "Boardroom seating",
+                p: "Upholstered meeting chairs on swivel bases.",
+            },
+            {
+                x: 78,
+                y: 12,
+                line: "lighting",
+                t: "Feature lighting",
+                p: "LED strip and decorative lighting for display walls.",
+                v: "below",
+            },
+            {
+                x: 6,
+                y: 34,
+                line: "sealant",
+                t: "Glazing silicone",
+                p: "Neutral-cure silicone for glass partitions and frames.",
+            },
+            {
+                x: 92,
+                y: 52,
+                line: "carpet",
+                t: "Carpet tiles",
+                p: "Zone lounge areas inside large meeting rooms.",
+            },
+        ],
+    },
+    {
+        id: "director",
+        name: "Director's suite",
+        img: "commercial-1",
+        alt: "Director's office with lit timber shelving, a leather executive chair and city views",
+        intro: "Built-in storage, integrated lighting and a desk that anchors the room.",
+        spots: [
+            {
+                x: 62,
+                y: 22,
+                line: "lighting",
+                t: "Integrated LED lighting",
+                p: "Warm LED strips that bring shelving and display walls to life.",
+            },
+            {
+                x: 50,
+                y: 50,
+                line: "office",
+                t: "Executive chair",
+                p: "Leather executive seating with tilt and height adjustment.",
+            },
+            {
+                x: 76,
+                y: 84,
+                line: "office",
+                t: "Executive desk",
+                p: "Desks and credenzas in timber and lacquer finishes.",
+            },
+            {
+                x: 8,
+                y: 22,
+                line: "blinds",
+                t: "Window blinds",
+                p: "Keep the view and lose the glare with roller blinds.",
+            },
+            {
+                x: 19,
+                y: 60,
+                line: "sealant",
+                t: "Glazing joints",
+                p: "Weatherproof silicone for window and façade joints.",
+            },
+        ],
+    },
+    {
+        id: "lounge",
+        name: "Reception & lounge",
+        img: "resources-1-1",
+        alt: "Reception lounge with two tan leather swivel chairs, a side table and planters",
+        intro: "First impressions for visitors, guests and clients waiting to be seen.",
+        spots: [
+            {
+                x: 22,
+                y: 58,
+                line: "office",
+                t: "Lounge seating",
+                p: "Commercial lounge chairs for receptions, lobbies and waiting areas.",
+            },
+            {
+                x: 52,
+                y: 52,
+                line: "office",
+                t: "Occasional tables",
+                p: "Side and coffee tables to complete the seating group.",
+            },
+            {
+                x: 42,
+                y: 36,
+                line: "lighting",
+                t: "Accent lighting",
+                p: "Concealed LED lighting for planters, counters and joinery.",
+            },
+            {
+                x: 5,
+                y: 22,
+                line: "sealant",
+                t: "Glass partitions",
+                p: "Clear silicone for glazed partitions and doors.",
+            },
+        ],
+    },
 ];
 
 function spacesSection() {
-  const tabs = SPACES.map((s, i) => `<button type="button" role="tab" id="tab-${s.id}" aria-controls="panel-${s.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}"><span>${String(i + 1).padStart(2, "0")}</span>${s.name}</button>`).join("\n            ");
-  const panels = SPACES.map((s, i) => {
-    const used = [...new Set(s.spots.map((p) => p.line))].sort((a, b) => LINES.indexOf(LINE[a]) - LINES.indexOf(LINE[b]));
-    const spots = s.spots.map((p, j) => {
-      const side = p.x > 66 ? "right" : p.x < 30 ? "left" : "center";
-      const id = `hs-${s.id}-${j}`;
-      return `<button class="hotspot" type="button" style="--x:${p.x}%;--y:${p.y}%" aria-expanded="false" aria-controls="${id}">${icon("plus")}<span class="visually-hidden">${p.t}</span></button>
+    const tabs = SPACES.map(
+        (s, i) =>
+            `<button type="button" role="tab" id="tab-${s.id}" aria-controls="panel-${s.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}"><span>${String(i + 1).padStart(2, "0")}</span>${s.name}</button>`,
+    ).join("\n            ");
+    const panels = SPACES.map((s, i) => {
+        const used = [...new Set(s.spots.map((p) => p.line))].sort(
+            (a, b) => LINES.indexOf(LINE[a]) - LINES.indexOf(LINE[b]),
+        );
+        const spots = s.spots
+            .map((p, j) => {
+                const side = p.x > 66 ? "right" : p.x < 30 ? "left" : "center";
+                const id = `hs-${s.id}-${j}`;
+                return `<button class="hotspot" type="button" style="--x:${p.x}%;--y:${p.y}%" aria-expanded="false" aria-controls="${id}">${icon("plus")}<span class="visually-hidden">${p.t}</span></button>
                 <div class="hotspot-card" id="${id}" style="--x:${p.x}%;--y:${p.y}%"${side !== "center" ? ` data-side="${side}"` : ""}${p.v ? ` data-v="${p.v}"` : ""}>
                   <small>${LINE[p.line].name}</small>
                   <strong>${p.t}</strong>
                   <p>${p.p}</p>
                   <a class="link-arrow" href="${LINE[p.line].file}">Explore ${LINE[p.line].short.toLowerCase()} ${icon("arrow")}</a>
                 </div>`;
-    }).join("\n                ");
-    return `
+            })
+            .join("\n                ");
+        return `
           <div class="space-panel" id="panel-${s.id}" role="tabpanel" aria-labelledby="tab-${s.id}"${i === 0 ? "" : " hidden"}>
             <div class="space-figure">
               <div class="frame">${img(s.img, { alt: s.alt, sizes: "(min-width: 1000px) 62vw, 100vw" })}</div>
@@ -515,8 +885,8 @@ function spacesSection() {
               <a class="btn btn--dark" href="${wa(`Hello RAD Best, I'd like help planning a ${s.name.toLowerCase()}.`)}" target="_blank" rel="noopener">${waIcon()} Plan this space with us</a>
             </div>
           </div>`;
-  }).join("");
-  return `
+    }).join("");
+    return `
       <section id="solutions" class="section">
         <div class="wrap wrap--wide">
           <div class="section-head section-head--split">
@@ -536,25 +906,103 @@ function spacesSection() {
 }
 
 const GALLERY = [
-  { img: "custom-2", line: "office", t: "Executive desk", alt: "Executive desk in taupe and timber with a leather chair and lit shelving" },
-  { img: "resources-1-3", line: "office", t: "Visitor chair", alt: "Cream leather cantilever visitor chair beside an executive desk" },
-  { img: "light-1", line: "lighting", t: "LED ring pendant", alt: "Gold LED ring pendant against a dark blue wall" },
-  { img: "resources-1-4", line: "office", t: "Lounge chair", alt: "Rose leather swivel lounge chair in a hotel-style lobby" },
-  { img: "office-3", line: "office", t: "L-shaped executive desk", alt: "L-shaped executive desk with walnut top and a grey executive chair" },
-  { img: "carpet-1", line: "carpet", t: "Carpet tile colourways", alt: "Five carpet tile samples fanned out on a timber floor" },
-  { img: "testimonials-1", line: "office", t: "Desk and storage", alt: "Cream executive desk return with lit shelving behind" },
-  { img: "shatter-2", line: "blinds", t: "Zebra blinds", alt: "Zebra blinds in black, sand, grey and white" },
+    {
+        img: "custom-2",
+        line: "office",
+        t: "Executive desk",
+        alt: "Executive desk in taupe and timber with a leather chair and lit shelving",
+    },
+    {
+        img: "resources-1-3",
+        line: "office",
+        t: "Visitor chair",
+        alt: "Cream leather cantilever visitor chair beside an executive desk",
+    },
+    {
+        img: "light-1",
+        line: "lighting",
+        t: "LED ring pendant",
+        alt: "Gold LED ring pendant against a dark blue wall",
+    },
+    {
+        img: "resources-1-4",
+        line: "office",
+        t: "Lounge chair",
+        alt: "Rose leather swivel lounge chair in a hotel-style lobby",
+    },
+    {
+        img: "office-3",
+        line: "office",
+        t: "L-shaped executive desk",
+        alt: "L-shaped executive desk with walnut top and a grey executive chair",
+    },
+    {
+        img: "carpet-1",
+        line: "carpet",
+        t: "Carpet tile colourways",
+        alt: "Five carpet tile samples fanned out on a timber floor",
+    },
+    {
+        img: "testimonials-1",
+        line: "office",
+        t: "Desk and storage",
+        alt: "Cream executive desk return with lit shelving behind",
+    },
+    {
+        img: "shatter-2",
+        line: "blinds",
+        t: "Zebra blinds",
+        alt: "Zebra blinds in black, sand, grey and white",
+    },
 ];
 
 function home() {
-  const heroCards = [
-    { cls: "main", img: "section-benefit", alt: "Executive office with lit shelving, a cream desk and visitor chairs", label: "Office furniture", short: "Office furniture", eager: true, d: 0 },
-    { cls: "a", img: "light-2", alt: "Gold layered LED chandelier", label: "Lighting", short: "Lighting", d: 180 },
-    { cls: "b", img: "carpet-1", alt: "Carpet tile samples fanned out", label: "Carpet tiles", short: "Carpet", d: 300 },
-    { cls: "c", img: "shatter-2", alt: "Zebra blinds in four colours", label: "Window blinds", short: "Blinds", contain: true, d: 420 },
-    { cls: "d", img: "sealant-1", alt: "Silicone sealant cartridge", label: "Silicone sealant", short: "Sealant", contain: true, d: 540 },
-  ];
-  const body = `
+    const heroCards = [
+        {
+            cls: "main",
+            img: "section-benefit",
+            alt: "Executive office with lit shelving, a cream desk and visitor chairs",
+            label: "Office furniture",
+            short: "Office furniture",
+            eager: true,
+            d: 0,
+        },
+        {
+            cls: "a",
+            img: "light-2",
+            alt: "Gold layered LED chandelier",
+            label: "Lighting",
+            short: "Lighting",
+            d: 180,
+        },
+        {
+            cls: "b",
+            img: "carpet-1",
+            alt: "Carpet tile samples fanned out",
+            label: "Carpet tiles",
+            short: "Carpet",
+            d: 300,
+        },
+        {
+            cls: "c",
+            img: "shatter-2",
+            alt: "Zebra blinds in four colours",
+            label: "Window blinds",
+            short: "Blinds",
+            contain: true,
+            d: 420,
+        },
+        {
+            cls: "d",
+            img: "sealant-1",
+            alt: "Silicone sealant cartridge",
+            label: "Silicone sealant",
+            short: "Sealant",
+            contain: true,
+            d: 540,
+        },
+    ];
+    const body = `
   <body data-page="home">${header("home")}
 
     <main id="main">
@@ -688,20 +1136,22 @@ ${floating("Hello RAD Best, I have an enquiry.", "Enquiry from the website")}
   </body>
 </html>
 `;
-  return head({
-    title: "RAD Best Trading | Office Furniture, Lighting & Fit-Out Supplier in Addis Ababa",
-    desc: "B2B supplier of office furniture, lighting, carpet tiles, window blinds and silicone sealant for offices, banks, hotels, schools, developers and contractors in Addis Ababa.",
-    file: "index.html",
-    preload: "section-benefit",
-    preloadSizes: "(min-width: 1000px) 26vw, 60vw",
-  }) + body;
+    return (
+        head({
+            title: "RAD Best Trading | Office Furniture, Lighting & Fit-Out Supplier in Addis Ababa",
+            desc: "B2B supplier of office furniture, lighting, carpet tiles, window blinds and silicone sealant for offices, banks, hotels, schools, developers and contractors in Addis Ababa.",
+            file: "index.html",
+            preload: "section-benefit",
+            preloadSizes: "(min-width: 1000px) 26vw, 60vw",
+        }) + body
+    );
 }
 
 /* ------------------------------------------------------------------ */
 /* Request a quote (dedicated page)                                    */
 /* ------------------------------------------------------------------ */
 function quoteForm() {
-  return `<form class="quote-form" id="quote-form" action="mailto:${C.email}" method="post" enctype="text/plain" novalidate>
+    return `<form class="quote-form" id="quote-form" action="mailto:${C.email}" method="post" enctype="text/plain" novalidate>
               <div class="field-row">
                 <div class="field"><label for="q-name">Your name <span class="req" aria-hidden="true">*</span></label><input id="q-name" name="name" autocomplete="name" required aria-describedby="q-name-error" /><span class="field-error" id="q-name-error" hidden>Please enter your name.</span></div>
                 <div class="field"><label for="q-company">Company</label><input id="q-company" name="company" autocomplete="organization" /></div>
@@ -730,12 +1180,21 @@ function quoteForm() {
 }
 
 function quotePage() {
-  const next = [
-    ["We review your request", "A member of our sales team reads your brief and calls or messages if anything needs clarifying."],
-    ["Recommendation and quotation", "We recommend suitable products across our five lines and send one clear quotation."],
-    ["Confirm, deliver and install", "Once approved, we agree lead times, delivery and installation for your site."],
-  ];
-  const body = `
+    const next = [
+        [
+            "We review your request",
+            "A member of our sales team reads your brief and calls or messages if anything needs clarifying.",
+        ],
+        [
+            "Recommendation and quotation",
+            "We recommend suitable products across our five lines and send one clear quotation.",
+        ],
+        [
+            "Confirm, deliver and install",
+            "Once approved, we agree lead times, delivery and installation for your site.",
+        ],
+    ];
+    const body = `
   <body data-page="quote">${header("quote")}
 
     <main id="main">
@@ -793,31 +1252,42 @@ ${floating("Hello RAD Best, I'd like a quotation.", "Quote request")}
   </body>
 </html>
 `;
-  return head({
-    title: "Request a Quote | RAD Best Trading, Addis Ababa",
-    desc: "Request a quotation for office furniture, lighting, carpet tiles, window blinds or silicone sealant from RAD Best Trading in Addis Ababa.",
-    file: "request-quote.html",
-  }) + body;
+    return (
+        head({
+            title: "Request a Quote | RAD Best Trading, Addis Ababa",
+            desc: "Request a quotation for office furniture, lighting, carpet tiles, window blinds or silicone sealant from RAD Best Trading in Addis Ababa.",
+            file: "request-quote.html",
+        }) + body
+    );
 }
 
 /* ------------------------------------------------------------------ */
 /* Business-line pages                                                 */
 /* ------------------------------------------------------------------ */
 function linePage(l) {
-  const ctx = `Hello RAD Best, I'd like a quote for ${l.name.toLowerCase()}.`;
-  const subject = `Enquiry: ${l.name}`;
-  const multi = l.groups.length > 1;
-  const subnav = [
-    ...(multi ? l.groups.map((g) => [g.id, g.label]) : [["range", "The range"]]),
-    ["applications", "Where it's used"],
-    ["docs", "Catalogues"],
-    ["process", "How we work"],
-    ["more", "Other lines"],
-  ];
-  const [first, ...rest] = l.stage;
-  const stageImg = (s, eager) => img(s.img, { alt: s.alt, sizes: "(min-width: 1000px) 46vw, 92vw", eager });
+    const ctx = `Hello RAD Best, I'd like a quote for ${l.name.toLowerCase()}.`;
+    const subject = `Enquiry: ${l.name}`;
+    const multi = l.groups.length > 1;
+    const subnav = [
+        ...(multi
+            ? l.groups.map((g) => [g.id, g.label])
+            : [["range", "The range"]]),
+        ["applications", "Where it's used"],
+        ["docs", "Catalogues"],
+        ["process", "How we work"],
+        ["more", "Other lines"],
+    ];
+    const [first, ...rest] = l.stage;
+    const stageImg = (s, eager) =>
+        img(s.img, {
+            alt: s.alt,
+            sizes: "(min-width: 1000px) 46vw, 92vw",
+            eager,
+        });
 
-  const groups = l.groups.map((g) => `
+    const groups = l.groups
+        .map(
+            (g) => `
           <div class="range-group" id="${g.id}">
             ${g.banner ? `<div class="range-banner reveal"><div class="frame reveal-img" data-parallax>${img(g.banner, { alt: g.bannerAlt, sizes: "(min-width: 1240px) 1240px, 100vw" })}</div></div>` : ""}
             <div class="range-head">
@@ -828,21 +1298,25 @@ function linePage(l) {
               <p class="lead reveal">${g.lead} Select an item to enquire about it directly.</p>
             </div>
             <ul class="items">
-              ${g.items.map((it, i) => {
-                const msg = `Hello RAD Best, I'd like a quote for: ${it} (${l.name}).\nQuantity:\nDelivery location:`;
-                return `<li class="item reveal" data-tilt="4" style="--d:${(i % 3) * 70}ms">
+              ${g.items
+                  .map((it, i) => {
+                      const msg = `Hello RAD Best, I'd like a quote for: ${it} (${l.name}).\nQuantity:\nDelivery location:`;
+                      return `<li class="item reveal" data-tilt="4" style="--d:${(i % 3) * 70}ms">
                 <div class="item-top"><small>${String(i + 1).padStart(2, "0")}</small><h3>${it}</h3></div>
                 <div class="item-actions">
                   <a class="is-primary" href="${wa(msg)}" target="_blank" rel="noopener" aria-label="Enquire about ${esc(it)} on WhatsApp">${waIcon()}Enquire</a>
                   <a href="${mail(`Quote request: ${it} (${l.name})`, msg.replace("Hello RAD Best, ", "Hello RAD Best,\n\n"))}" aria-label="Email about ${esc(it)}">${icon("mail")}Email</a>
                 </div>
               </li>`;
-              }).join("\n              ")}
+                  })
+                  .join("\n              ")}
             </ul>
-          </div>`).join("");
+          </div>`,
+        )
+        .join("");
 
-  const others = LINES.filter((o) => o.key !== l.key);
-  const body = `
+    const others = LINES.filter((o) => o.key !== l.key);
+    const body = `
   <body data-page="${l.key}">${header(l.key)}
 
     <main id="main">
@@ -869,10 +1343,12 @@ function linePage(l) {
                 <div class="frame">${stageImg(first, true)}</div>
               </div>
               <div class="p-thumbs" role="group" aria-label="${l.name} photos">
-                ${l.stage.map((s, i) => {
-                  const ss = src(s.img);
-                  return `<button type="button" aria-pressed="${i === 0}" data-src="${ss.src}" data-srcset="${ss.srcset}" data-alt="${esc(s.alt)}"${s.contain ? " data-contain" : ""}>${thumb(s.img, "", 96)}<span class="visually-hidden">Show photo ${i + 1} of ${l.stage.length}</span></button>`;
-                }).join("\n                ")}
+                ${l.stage
+                    .map((s, i) => {
+                        const ss = src(s.img);
+                        return `<button type="button" aria-pressed="${i === 0}" data-src="${ss.src}" data-srcset="${ss.srcset}" data-alt="${esc(s.alt)}"${s.contain ? " data-contain" : ""}>${thumb(s.img, "", 96)}<span class="visually-hidden">Show photo ${i + 1} of ${l.stage.length}</span></button>`;
+                    })
+                    .join("\n                ")}
               </div>
               <div class="p-stage-tag"><small>See it in person</small><strong>Garad Mall showroom</strong></div>
             </div>
@@ -949,14 +1425,22 @@ ${floating(ctx, subject)}
   </body>
 </html>
 `;
-  return head({ title: l.title, desc: l.desc, file: l.file, preload: first.img, preloadSizes: "(min-width: 1000px) 46vw, 92vw" }) + body;
+    return (
+        head({
+            title: l.title,
+            desc: l.desc,
+            file: l.file,
+            preload: first.img,
+            preloadSizes: "(min-width: 1000px) 46vw, 92vw",
+        }) + body
+    );
 }
 
 /* ------------------------------------------------------------------ */
 /* Redirects for draft-1 URLs                                          */
 /* ------------------------------------------------------------------ */
 function redirect(to, label) {
-  return `<!doctype html>
+    return `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -979,6 +1463,21 @@ function redirect(to, label) {
 write("index.html", home());
 write("request-quote.html", quotePage());
 LINES.forEach((l) => write(l.file, linePage(l)));
-write("commercial-furniture.html", redirect("office-furniture.html#commercial", "Commercial furniture is now part of Office Furniture"));
-write("custom-furniture.html", redirect("office-furniture.html#custom", "Custom furniture is now part of Office Furniture"));
-write("silicon-sealant.html", redirect("silicone-sealant.html", "Silicone Sealant"));
+write(
+    "commercial-furniture.html",
+    redirect(
+        "office-furniture.html#commercial",
+        "Commercial furniture is now part of Office Furniture",
+    ),
+);
+write(
+    "custom-furniture.html",
+    redirect(
+        "office-furniture.html#custom",
+        "Custom furniture is now part of Office Furniture",
+    ),
+);
+write(
+    "silicon-sealant.html",
+    redirect("silicone-sealant.html", "Silicone Sealant"),
+);
