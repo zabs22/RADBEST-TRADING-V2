@@ -104,8 +104,8 @@ return [
         'wa_text' => 'Hello RAD Best, I\'d like a quote for window blinds.',
         'mail_subject' => 'Enquiry: Window Blinds',
         'preload' => [
-            'href' => 'images/web/shatter-3-800.jpg',
-            'srcset' => 'images/web/shatter-3-800.jpg 800w, images/web/shatter-3.jpg 886w',
+            'href' => 'images/web/blinds-blackout-1-800.jpg',
+            'srcset' => 'images/web/blinds-blackout-1-800.jpg 800w, images/web/blinds-blackout-1.jpg 995w',
             'sizes' => '(min-width: 1000px) 46vw, 92vw',
         ],
         'key' => 'window-blinds',

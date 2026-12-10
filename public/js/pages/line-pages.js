@@ -29,6 +29,18 @@
     });
   });
 
+  /* ---------- Window blinds: filter the gallery by category ---------- */
+  $$("[data-bcat]").forEach(function (root) {
+    var tabs = $$(".bcat-tab", root), items = $$(".bcat-grid li", root), infos = $$(".bcat-info", root);
+    function show(cat) {
+      tabs.forEach(function (t) { t.setAttribute("aria-selected", t.getAttribute("data-cat") === cat ? "true" : "false"); });
+      infos.forEach(function (i) { i.hidden = i.getAttribute("data-info") !== cat; });
+      items.forEach(function (li) { li.hidden = !(cat === "all" || li.getAttribute("data-cat") === cat); });
+    }
+    tabs.forEach(function (t) { t.addEventListener("click", function () { show(t.getAttribute("data-cat")); }); });
+    $$("[data-bcat-go]").forEach(function (a) { a.addEventListener("click", function () { show(a.getAttribute("data-bcat-go")); }); });
+  });
+
   /* ---------- Sub-navigation highlight on line pages ---------- */
   var subLinks = $$(".subnav a[href^='#']");
   if (subLinks.length && "IntersectionObserver" in w) {

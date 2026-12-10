@@ -173,7 +173,7 @@
           </span>
         </a></li>
             <li class="reveal" style="--d:140ms"><a class="line-tile" href="{{ route('window-blinds') }}" data-tilt="7">
-          <span class="frame"><img src="{{ asset('images/web/shatter-3.jpg') }}" srcset="{{ asset('images/web/shatter-3-800.jpg') }} 800w, {{ asset('images/web/shatter-3.jpg') }} 886w" sizes="(min-width: 900px) 19vw, 50vw" width="886" height="1280" alt="Grey roller blind with chain control mounted below a window head" loading="lazy" decoding="async" /></span>
+          <span class="frame"><img src="{{ asset('images/web/blinds-blackout-1.jpg') }}" srcset="{{ asset('images/web/blinds-blackout-1-800.jpg') }} 800w, {{ asset('images/web/blinds-blackout-1.jpg') }} 995w" sizes="(min-width: 900px) 19vw, 50vw" width="995" height="1280" alt="Grey blackout roller blind fitted over a bedroom window" loading="lazy" decoding="async" /></span>
           <span class="glare" aria-hidden="true"></span>
           <span class="tile-text">
             <span class="tile-num">03 / 06</span>

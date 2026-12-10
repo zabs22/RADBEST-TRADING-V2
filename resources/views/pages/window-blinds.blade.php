@@ -14,12 +14,14 @@
           <div class="p-stage" data-stage data-gallery data-rx="4" data-ry="-9">
             <div class="p-stage-scene" data-scene>
               <div class="p-stage-main" style="--ratio:4 / 5">
-                <div class="frame"><img src="{{ asset('images/web/shatter-3.jpg') }}" srcset="{{ asset('images/web/shatter-3-800.jpg') }} 800w, {{ asset('images/web/shatter-3.jpg') }} 886w" sizes="(min-width: 1000px) 46vw, 92vw" width="886" height="1280" alt="Grey roller blind with chain control mounted below a window head" fetchpriority="high" decoding="async" /></div>
+                <div class="frame"><img src="{{ asset('images/web/blinds-blackout-1.jpg') }}" srcset="{{ asset('images/web/blinds-blackout-1-800.jpg') }} 800w, {{ asset('images/web/blinds-blackout-1.jpg') }} 995w" sizes="(min-width: 1000px) 46vw, 92vw" width="995" height="1280" alt="Grey blackout roller blind fitted over a bedroom window" fetchpriority="high" decoding="async" /></div>
               </div>
               <div class="p-thumbs" role="group" aria-label="Window Blinds photos">
-                <button type="button" aria-pressed="true" data-src="{{ asset('images/web/shatter-3.jpg') }}" data-srcset="{{ asset('images/web/shatter-3-800.jpg') }} 800w, {{ asset('images/web/shatter-3.jpg') }} 886w" data-alt="Grey roller blind with chain control mounted below a window head"><img src="{{ asset('images/web/shatter-3-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 1 of 3</span></button>
-                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/shatter-2.jpg') }}" data-srcset="{{ asset('images/web/shatter-2-800.jpg') }} 800w, {{ asset('images/web/shatter-2.jpg') }} 1179w" data-alt="Zebra blinds in black, sand, grey and white" data-contain><img src="{{ asset('images/web/shatter-2-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 2 of 3</span></button>
-                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/shatter-1.jpg') }}" data-srcset="{{ asset('images/web/shatter-1-800.jpg') }} 800w, {{ asset('images/web/shatter-1.jpg') }} 1200w" data-alt="Roller blinds in grey, sand, white and charcoal fabrics" data-contain><img src="{{ asset('images/web/shatter-1-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 3 of 3</span></button>
+                <button type="button" aria-pressed="true" data-src="{{ asset('images/web/blinds-blackout-1.jpg') }}" data-srcset="{{ asset('images/web/blinds-blackout-1-800.jpg') }} 800w, {{ asset('images/web/blinds-blackout-1.jpg') }} 995w" data-alt="Grey blackout roller blind fitted over a bedroom window"><img src="{{ asset('images/web/blinds-blackout-1-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 1 of 5</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/blinds-zebra-3.jpg') }}" data-srcset="{{ asset('images/web/blinds-zebra-3-800.jpg') }} 800w, {{ asset('images/web/blinds-zebra-3.jpg') }} 969w" data-alt="Sheer zebra blind softening afternoon sunlight at a home desk"><img src="{{ asset('images/web/blinds-zebra-3-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 2 of 5</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/blinds-roller-1.jpg') }}" data-srcset="{{ asset('images/web/blinds-roller-1-800.jpg') }} 800w, {{ asset('images/web/blinds-roller-1.jpg') }} 1280w" data-alt="Light-filtering roller blinds in an open-plan kitchen with timber beams" data-contain><img src="{{ asset('images/web/blinds-roller-1-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 3 of 5</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/blinds-zebra-1.jpg') }}" data-srcset="{{ asset('images/web/blinds-zebra-1-800.jpg') }} 800w, {{ asset('images/web/blinds-zebra-1.jpg') }} 1280w" data-alt="Grey zebra blind on a floor-to-ceiling window in a meeting room" data-contain><img src="{{ asset('images/web/blinds-zebra-1-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 4 of 5</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/blinds-roller-5.jpg') }}" data-srcset="{{ asset('images/web/blinds-roller-5-800.jpg') }} 800w, {{ asset('images/web/blinds-roller-5.jpg') }} 1280w" data-alt="Roller blinds on corner windows in an executive office" data-contain><img src="{{ asset('images/web/blinds-roller-5-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 5 of 5</span></button>
               </div>
               <div class="p-stage-tag"><small>See it in person</small><strong>Garad Mall Showroom</strong></div>
             </div>
@@ -29,7 +31,7 @@
 
       <nav class="subnav" aria-label="On this page">
         <div class="wrap wrap--wide">
-          <ul><li><a href="#range">The range</a></li><li><a href="#applications">Where it's used</a></li><li><a href="#docs">Catalogues</a></li><li><a href="#process">How we work</a></li><li><a href="#more">Other lines</a></li></ul>
+          <ul><li><a href="#range">The range</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#applications">Where it's used</a></li><li><a href="#docs">Catalogues</a></li><li><a href="#process">How we work</a></li><li><a href="#more">Other lines</a></li></ul>
         </div>
       </nav>
 
@@ -46,47 +48,114 @@
             </div>
             <ul class="items">
               <li class="item reveal" data-tilt="4" style="--d:0ms">
-                <div class="item-top"><small>01</small><h3>Roller Blinds</h3></div>
+                <div class="item-top"><small>01</small><h3>Roller Blinds</h3><a class="item-photos" href="#gallery" data-bcat-go="roller">View photos</a></div>
                 <div class="item-actions">
                   <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20Roller%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about Roller Blinds on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
                   <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20Roller%20Blinds%20(Window%20Blinds)&body=Hello%20RAD%20Best%2C%0A%0AI'd%20like%20a%20quote%20for%3A%20Roller%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" aria-label="Email about Roller Blinds"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
                 </div>
               </li>
               <li class="item reveal" data-tilt="4" style="--d:70ms">
-                <div class="item-top"><small>02</small><h3>Zebra Blinds</h3></div>
+                <div class="item-top"><small>02</small><h3>Zebra Blinds</h3><a class="item-photos" href="#gallery" data-bcat-go="zebra">View photos</a></div>
                 <div class="item-actions">
                   <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20Zebra%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about Zebra Blinds on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
                   <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20Zebra%20Blinds%20(Window%20Blinds)&body=Hello%20RAD%20Best%2C%0A%0AI'd%20like%20a%20quote%20for%3A%20Zebra%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" aria-label="Email about Zebra Blinds"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
                 </div>
               </li>
               <li class="item reveal" data-tilt="4" style="--d:140ms">
-                <div class="item-top"><small>03</small><h3>Venetian Blinds</h3></div>
+                <div class="item-top"><small>03</small><h3>Venetian Blinds</h3><a class="item-photos" href="#gallery" data-bcat-go="venetian">View photos</a></div>
                 <div class="item-actions">
                   <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20Venetian%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about Venetian Blinds on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
                   <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20Venetian%20Blinds%20(Window%20Blinds)&body=Hello%20RAD%20Best%2C%0A%0AI'd%20like%20a%20quote%20for%3A%20Venetian%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" aria-label="Email about Venetian Blinds"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
                 </div>
               </li>
               <li class="item reveal" data-tilt="4" style="--d:0ms">
-                <div class="item-top"><small>04</small><h3>Vertical Blinds</h3></div>
+                <div class="item-top"><small>04</small><h3>Vertical Blinds</h3><a class="item-photos" href="#gallery" data-bcat-go="vertical">View photos</a></div>
                 <div class="item-actions">
                   <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20Vertical%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about Vertical Blinds on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
                   <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20Vertical%20Blinds%20(Window%20Blinds)&body=Hello%20RAD%20Best%2C%0A%0AI'd%20like%20a%20quote%20for%3A%20Vertical%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" aria-label="Email about Vertical Blinds"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
                 </div>
               </li>
               <li class="item reveal" data-tilt="4" style="--d:70ms">
-                <div class="item-top"><small>05</small><h3>Roman Blinds</h3></div>
+                <div class="item-top"><small>05</small><h3>Roman Blinds</h3><a class="item-photos" href="#gallery" data-bcat-go="roman">View photos</a></div>
                 <div class="item-actions">
                   <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20Roman%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about Roman Blinds on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
                   <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20Roman%20Blinds%20(Window%20Blinds)&body=Hello%20RAD%20Best%2C%0A%0AI'd%20like%20a%20quote%20for%3A%20Roman%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" aria-label="Email about Roman Blinds"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
                 </div>
               </li>
               <li class="item reveal" data-tilt="4" style="--d:140ms">
-                <div class="item-top"><small>06</small><h3>Blackout Blinds</h3></div>
+                <div class="item-top"><small>06</small><h3>Blackout Blinds</h3><a class="item-photos" href="#gallery" data-bcat-go="blackout">View photos</a></div>
                 <div class="item-actions">
                   <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20Blackout%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about Blackout Blinds on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
                   <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20Blackout%20Blinds%20(Window%20Blinds)&body=Hello%20RAD%20Best%2C%0A%0AI'd%20like%20a%20quote%20for%3A%20Blackout%20Blinds%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" aria-label="Email about Blackout Blinds"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
                 </div>
               </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      @php
+        $blindCats = [
+          'roller' => ['name' => 'Roller Blinds', 'blurb' => 'Clean, simple and easy to operate. Choose light-filtering fabrics to soften glare, or sunscreen weaves that keep the view and cut the heat.', 'photos' => [
+            ['roller-1', 1280, 792, 'Light-filtering roller blinds in an open-plan kitchen with timber beams'],
+            ['roller-2', 1280, 853, 'Patterned roller blinds on patio doors in a living room'],
+            ['roller-3', 1280, 818, 'Tan roller blinds along a boardroom with a timber table'],
+            ['roller-4', 1280, 808, 'Light-filtering roller blinds in a reception lounge'],
+            ['roller-5', 1280, 960, 'Roller blinds on corner windows in an executive office'],
+            ['roller-6', 1280, 960, 'Grey roller blinds along a staff dining room'],
+            ['roller-7', 1280, 960, 'Roller blinds in a curved airport-style lounge'],
+            ['roller-8', 1280, 906, 'Dark sunscreen roller blinds on tall café windows'],
+          ]],
+          'zebra' => ['name' => 'Zebra Blinds', 'blurb' => 'Alternating solid and sheer bands. Line them up for full privacy, or offset them to let in soft, diffused daylight.', 'photos' => [
+            ['zebra-1', 1280, 853, 'Grey zebra blind on a floor-to-ceiling window in a meeting room'],
+            ['zebra-2', 709, 1280, 'Grey day-and-night zebra blinds in a living space'],
+            ['zebra-3', 969, 1280, 'Sheer zebra blind softening afternoon sunlight at a home desk'],
+            ['zebra-4', 1169, 889, 'Sheer horizontal-vane blinds in a minimalist living room'],
+          ]],
+          'blackout' => ['name' => 'Blackout Blinds', 'blurb' => 'Opaque fabrics that shut out daylight for bedrooms, bathrooms, screening rooms and anywhere that needs real privacy.', 'photos' => [
+            ['blackout-1', 995, 1280, 'Grey blackout roller blind fitted over a bedroom window'],
+            ['blackout-2', 1280, 792, 'White opaque roller blind in a bathroom'],
+          ]],
+          'venetian' => ['name' => 'Venetian Blinds', 'blurb' => 'Adjustable horizontal slats for precise control of light and view.', 'photos' => []],
+          'vertical' => ['name' => 'Vertical Blinds', 'blurb' => 'Vertical louvres that suit wide windows, glass doors and partitions.', 'photos' => []],
+          'roman' => ['name' => 'Roman Blinds', 'blurb' => 'Soft fabric folds for a warmer, more residential finish.', 'photos' => []],
+        ];
+        $blindTotal = collect($blindCats)->sum(fn ($c) => count($c['photos']));
+      @endphp
+      <section id="gallery" class="section bg-paper">
+        <div class="wrap wrap--wide">
+          <div class="section-head section-head--split">
+            <div>
+              <p class="eyebrow reveal">By category</p>
+              <h2 class="h2 split">Browse Blinds by <em>Type</em></h2>
+            </div>
+            <p class="lead reveal">Installed examples for each type of blind we supply. Pick a category to see it in real rooms.</p>
+          </div>
+
+          <div class="bcat" data-bcat>
+            <div class="bcat-tabs" role="tablist" aria-label="Blind categories">
+              <button type="button" role="tab" class="bcat-tab" data-cat="all" aria-selected="true"><span>All</span><small>{{ $blindTotal }}</small></button>
+              @foreach ($blindCats as $catKey => $cat)
+              <button type="button" role="tab" class="bcat-tab" data-cat="{{ $catKey }}" aria-selected="false"><span>{{ $cat['name'] }}</span><small>{{ count($cat['photos']) ?: 'On request' }}</small></button>
+              @endforeach
+            </div>
+
+            @foreach ($blindCats as $catKey => $cat)
+            <div class="bcat-info" data-info="{{ $catKey }}" hidden>
+              <div>
+                <h3 class="h3">{{ $cat['name'] }}</h3>
+                <p class="muted">{{ $cat['blurb'] }}@if (! count($cat['photos'])) Photos of this type are not on the site yet, but we supply it. Ask for samples and a quote.@endif</p>
+              </div>
+              <a class="btn btn--primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20{{ rawurlencode($cat['name']) }}%20(Window%20Blinds).%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> Enquire about {{ $cat['name'] }}</a>
+            </div>
+            @endforeach
+
+            <ul class="bcat-grid">
+              @foreach ($blindCats as $catKey => $cat)
+                @foreach ($cat['photos'] as $ph)
+              <li data-cat="{{ $catKey }}"><figure><img src="{{ asset('images/web/blinds-'.$ph[0].'-800.jpg') }}" srcset="{{ asset('images/web/blinds-'.$ph[0].'-800.jpg') }} {{ min(800, $ph[1]) }}w, {{ asset('images/web/blinds-'.$ph[0].'.jpg') }} {{ $ph[1] }}w" sizes="(min-width: 1000px) 31vw, (min-width: 600px) 46vw, 92vw" width="{{ $ph[1] }}" height="{{ $ph[2] }}" alt="{{ $ph[3] }}" loading="lazy" decoding="async" /><figcaption>{{ $cat['name'] }}</figcaption></figure></li>
+                @endforeach
+              @endforeach
             </ul>
           </div>
         </div>

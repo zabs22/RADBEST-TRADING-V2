@@ -24,7 +24,7 @@
               </div>
               <div class="mega-card">
                 <a href="{{ route('window-blinds') }}"@if (($key ?? '') === 'window-blinds') aria-current="page"@endif>
-                  <span class="frame zoom"><img src="{{ asset('images/web/shatter-3-800.jpg') }}" width="886" height="1280" alt="" loading="lazy" decoding="async" /></span>
+                  <span class="frame zoom"><img src="{{ asset('images/web/blinds-blackout-1-800.jpg') }}" width="800" height="1029" alt="" loading="lazy" decoding="async" /></span>
                   <strong>Window Blinds <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></strong>
                 </a>
                 <small>Roller, zebra and venetian blinds for light and privacy.</small>
