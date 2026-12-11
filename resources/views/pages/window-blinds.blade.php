@@ -98,11 +98,7 @@
         $blindCats = [
           'roller' => ['name' => 'Roller Blinds', 'blurb' => 'Clean, simple and easy to operate. Choose light-filtering fabrics to soften glare, or sunscreen weaves that keep the view and cut the heat.', 'photos' => [
             ['roller-1', 1280, 792, 'Light-filtering roller blinds in an open-plan kitchen with timber beams'],
-            ['roller-2', 1280, 853, 'Patterned roller blinds on patio doors in a living room'],
-            ['roller-3', 1280, 818, 'Tan roller blinds along a boardroom with a timber table'],
-            ['roller-4', 1280, 808, 'Light-filtering roller blinds in a reception lounge'],
             ['roller-5', 1280, 960, 'Roller blinds on corner windows in an executive office'],
-            ['roller-6', 1280, 960, 'Grey roller blinds along a staff dining room'],
             ['roller-7', 1280, 960, 'Roller blinds in a curved airport-style lounge'],
             ['roller-8', 1280, 906, 'Dark sunscreen roller blinds on tall café windows'],
           ]],
@@ -110,15 +106,24 @@
             ['zebra-1', 1280, 853, 'Grey zebra blind on a floor-to-ceiling window in a meeting room'],
             ['zebra-2', 709, 1280, 'Grey day-and-night zebra blinds in a living space'],
             ['zebra-3', 969, 1280, 'Sheer zebra blind softening afternoon sunlight at a home desk'],
-            ['zebra-4', 1169, 889, 'Sheer horizontal-vane blinds in a minimalist living room'],
+          ]],
+          'venetian' => ['name' => 'Venetian Blinds', 'blurb' => 'Adjustable horizontal slats for precise control of light and view.', 'photos' => [
+            ['zebra-4', 1169, 889, 'Horizontal-slat blinds filtering daylight in a minimalist living room'],
+            ['venetian-1', 1280, 702, 'Horizontal-line blinds on the glazing of a boardroom'],
+          ]],
+          'vertical' => ['name' => 'Vertical Blinds', 'blurb' => 'Vertical louvres that suit wide windows, glass doors and partitions.', 'photos' => [
+            ['vertical-1', 1280, 850, 'Floor-to-ceiling vertical blind panels lining a boardroom'],
+            ['roller-4', 1280, 808, 'Full-height blinds across a wide glazed reception lounge'],
+          ]],
+          'roman' => ['name' => 'Roman Blinds', 'blurb' => 'Soft fabric folds for a warmer, more residential finish.', 'photos' => [
+            ['roller-2', 1280, 853, 'Patterned fabric blinds across patio doors in a living room'],
+            ['roller-6', 1280, 960, 'Soft grey fabric blinds along a dining room'],
           ]],
           'blackout' => ['name' => 'Blackout Blinds', 'blurb' => 'Opaque fabrics that shut out daylight for bedrooms, bathrooms, screening rooms and anywhere that needs real privacy.', 'photos' => [
             ['blackout-1', 995, 1280, 'Grey blackout roller blind fitted over a bedroom window'],
             ['blackout-2', 1280, 792, 'White opaque roller blind in a bathroom'],
+            ['roller-3', 1280, 818, 'Tan opaque blinds along a boardroom with a timber table'],
           ]],
-          'venetian' => ['name' => 'Venetian Blinds', 'blurb' => 'Adjustable horizontal slats for precise control of light and view.', 'photos' => []],
-          'vertical' => ['name' => 'Vertical Blinds', 'blurb' => 'Vertical louvres that suit wide windows, glass doors and partitions.', 'photos' => []],
-          'roman' => ['name' => 'Roman Blinds', 'blurb' => 'Soft fabric folds for a warmer, more residential finish.', 'photos' => []],
         ];
         $blindTotal = collect($blindCats)->sum(fn ($c) => count($c['photos']));
       @endphp
