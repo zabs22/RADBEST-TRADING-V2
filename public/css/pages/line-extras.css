@@ -268,3 +268,52 @@
 @media (min-width: 1000px) { .bcat-grid { column-count: 3; } }
 @keyframes bcat-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .bcat-grid img { transition: none; } .bcat-info, .bcat-grid li { animation: none; } }
+
+/* Window blinds: mobile experience */
+.bcards, .bcat-count { display: none; }
+@media (max-width: 699px) {
+  /* Range list: compact rows with round icon actions */
+  #range .items { gap: 10px; grid-template-columns: 1fr; }
+  #range .item { grid-template-columns: 1fr auto; align-items: center; align-content: center; min-height: 0; padding: 14px 16px; gap: 10px; transform: none; }
+  #range .item-top { gap: 2px; }
+  #range .item-top h3 { font-size: 1.0625rem; }
+  #range .item-actions { flex-wrap: nowrap; gap: 8px; }
+  #range .item-actions a { width: 44px; height: 44px; min-height: 0; padding: 0; justify-content: center; font-size: 0; gap: 0; }
+  #range .item-actions a .i { width: 19px; height: 19px; }
+
+  /* Category cards: swipe to choose a type */
+  .bcat-tabs { display: none; }
+  .bcards { display: flex; gap: 10px; margin: 0 calc(-1 * var(--gutter, 20px)) var(--space-2, 8px); padding: 14px var(--gutter, 20px) 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter, 20px); scrollbar-width: none; }
+  .bcards::-webkit-scrollbar { display: none; }
+  .bcard {
+    position: relative; flex: none; width: 138px; height: 184px; padding: 14px; scroll-snap-align: start; border: 0; border-radius: 20px; overflow: hidden;
+    display: grid; align-content: end; gap: 2px; text-align: left; color: #fff; font: inherit; cursor: pointer; background: var(--color-ink);
+    box-shadow: 0 16px 28px -20px rgba(22, 25, 27, .7); transition: transform .45s var(--ease-expo), box-shadow .3s;
+  }
+  .bcard img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease-expo); }
+  .bcard::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(22, 25, 27, .82) 8%, rgba(22, 25, 27, .05) 62%); }
+  .bcard > span, .bcard > strong, .bcard > small { position: relative; z-index: 1; }
+  .bc-num { position: absolute !important; top: 12px; left: 14px; font-size: .6875rem; font-weight: 800; letter-spacing: .14em; padding: 4px 9px; border-radius: var(--radius-pill); background: rgba(255, 255, 255, .22); backdrop-filter: blur(6px); }
+  .bcard strong { font-size: 1rem; line-height: 1.15; letter-spacing: -.01em; }
+  .bcard small { font-size: .75rem; opacity: .8; }
+  .bcard--all { background: linear-gradient(160deg, var(--color-brand), var(--color-surface-deep)); }
+  .bcard--all strong { font-size: 1.125rem; }
+  .bcard[aria-pressed="true"] { transform: translateY(-4px); box-shadow: 0 0 0 3px var(--color-surface-paper), 0 0 0 5px var(--color-ink), 0 22px 30px -18px rgba(22, 25, 27, .75); }
+  .bcard[aria-pressed="true"] img { transform: scale(1.08); }
+  .bcard:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+
+  .bcat-info { padding: 18px; border-radius: 20px; gap: 14px; }
+  .bcat-info .btn { width: 100%; justify-content: center; }
+
+  /* Photos: swipeable story-style carousel */
+  .bcat-grid { column-count: auto; display: flex; gap: 12px; margin: 0 calc(-1 * var(--gutter, 20px)); padding: 4px var(--gutter, 20px) 8px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter, 20px); scrollbar-width: none; }
+  .bcat-grid::-webkit-scrollbar { display: none; }
+  .bcat-grid li { flex: none; width: 82%; margin: 0; scroll-snap-align: start; }
+  .bcat-grid li[hidden] { display: none; }
+  .bcat-grid figure { aspect-ratio: 4 / 5; border-radius: 22px; }
+  .bcat-grid img { height: 100%; object-fit: cover; }
+  .bcat-grid figcaption { left: 12px; bottom: 12px; }
+  .bcat-count { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 14px; font-size: .8125rem; font-weight: 700; letter-spacing: .08em; color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+  .bcat-count i { display: block; width: 6px; height: 6px; border-radius: 50%; background: var(--color-border-strong); transition: width .3s var(--ease-out), background .3s; }
+  .bcat-count i.is-on { width: 22px; border-radius: 4px; background: var(--color-ink); }
+}

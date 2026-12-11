@@ -31,14 +31,36 @@
 
   /* ---------- Window blinds: filter the gallery by category ---------- */
   $$("[data-bcat]").forEach(function (root) {
-    var tabs = $$(".bcat-tab", root), items = $$(".bcat-grid li", root), infos = $$(".bcat-info", root);
+    var tabs = $$(".bcat-tab", root), cards = $$(".bcard", root), items = $$(".bcat-grid li", root),
+        infos = $$(".bcat-info", root), track = $(".bcat-grid", root), counter = $(".bcat-count", root);
+    function visible() { return items.filter(function (li) { return !li.hidden; }); }
+    function paintCounter() {
+      if (!counter || !track) return;
+      var vis = visible();
+      if (!vis.length) { counter.innerHTML = ""; return; }
+      var step = vis.length > 1 ? vis[1].offsetLeft - vis[0].offsetLeft : 1;
+      var idx = step > 0 ? Math.min(vis.length - 1, Math.max(0, Math.round(track.scrollLeft / step))) : 0;
+      var dots = "";
+      if (vis.length <= 8) vis.forEach(function (_, i) { dots += '<i class="' + (i === idx ? "is-on" : "") + '"></i>'; });
+      counter.innerHTML = '<span>' + (idx + 1) + " / " + vis.length + "</span>" + dots;
+    }
     function show(cat) {
       tabs.forEach(function (t) { t.setAttribute("aria-selected", t.getAttribute("data-cat") === cat ? "true" : "false"); });
+      cards.forEach(function (c) { c.setAttribute("aria-pressed", c.getAttribute("data-cat") === cat ? "true" : "false"); });
       infos.forEach(function (i) { i.hidden = i.getAttribute("data-info") !== cat; });
       items.forEach(function (li) { li.hidden = !(cat === "all" || li.getAttribute("data-cat") === cat); });
+      if (track) track.scrollLeft = 0;
+      paintCounter();
     }
-    tabs.forEach(function (t) { t.addEventListener("click", function () { show(t.getAttribute("data-cat")); }); });
+    tabs.concat(cards).forEach(function (t) { t.addEventListener("click", function () { show(t.getAttribute("data-cat")); }); });
     $$("[data-bcat-go]").forEach(function (a) { a.addEventListener("click", function () { show(a.getAttribute("data-bcat-go")); }); });
+    var ticking = false;
+    if (track) track.addEventListener("scroll", function () {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function () { ticking = false; paintCounter(); });
+    }, { passive: true });
+    w.addEventListener("resize", paintCounter);
+    paintCounter();
   });
 
   /* ---------- Sub-navigation highlight on line pages ---------- */
