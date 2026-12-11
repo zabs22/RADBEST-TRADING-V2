@@ -31,7 +31,7 @@
 
   /* ---------- Window blinds: filter the gallery by category ---------- */
   $$("[data-bcat]").forEach(function (root) {
-    var tabs = $$(".bcat-tab", root), cards = $$(".bcard", root), items = $$(".bcat-grid li", root),
+    var tabs = $$(".bcat-tab", root), items = $$(".bcat-grid li", root),
         infos = $$(".bcat-info", root), track = $(".bcat-grid", root), counter = $(".bcat-count", root);
     function visible() { return items.filter(function (li) { return !li.hidden; }); }
     function paintCounter() {
@@ -45,14 +45,19 @@
       counter.innerHTML = '<span>' + (idx + 1) + " / " + vis.length + "</span>" + dots;
     }
     function show(cat) {
-      tabs.forEach(function (t) { t.setAttribute("aria-selected", t.getAttribute("data-cat") === cat ? "true" : "false"); });
-      cards.forEach(function (c) { c.setAttribute("aria-pressed", c.getAttribute("data-cat") === cat ? "true" : "false"); });
+      tabs.forEach(function (t) {
+        var on = t.getAttribute("data-cat") === cat;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        if (on && t.parentNode.scrollWidth > t.parentNode.clientWidth) {
+          t.parentNode.scrollTo({ left: t.offsetLeft - (t.parentNode.clientWidth - t.offsetWidth) / 2, behavior: reduceMotion ? "auto" : "smooth" });
+        }
+      });
       infos.forEach(function (i) { i.hidden = i.getAttribute("data-info") !== cat; });
       items.forEach(function (li) { li.hidden = !(cat === "all" || li.getAttribute("data-cat") === cat); });
       if (track) track.scrollLeft = 0;
       paintCounter();
     }
-    tabs.concat(cards).forEach(function (t) { t.addEventListener("click", function () { show(t.getAttribute("data-cat")); }); });
+    tabs.forEach(function (t) { t.addEventListener("click", function () { show(t.getAttribute("data-cat")); }); });
     $$("[data-bcat-go]").forEach(function (a) { a.addEventListener("click", function () { show(a.getAttribute("data-bcat-go")); }); });
     var ticking = false;
     if (track) track.addEventListener("scroll", function () {

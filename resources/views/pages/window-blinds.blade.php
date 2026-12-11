@@ -138,12 +138,6 @@
           </div>
 
           <div class="bcat" data-bcat>
-            <div class="bcards" aria-label="Blind categories">
-              <button type="button" class="bcard bcard--all" data-cat="all" aria-pressed="true"><span class="bc-num">All</span><strong>Every blind</strong><small>{{ $blindTotal }} photos</small></button>
-              @foreach ($blindCats as $catKey => $cat)
-              <button type="button" class="bcard" data-cat="{{ $catKey }}" aria-pressed="false"><img src="{{ asset('images/web/blinds-'.$cat['photos'][0][0].'-800.jpg') }}" alt="" loading="lazy" decoding="async" /><span class="bc-num">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span><strong>{{ $cat['name'] }}</strong><small>{{ count($cat['photos']) }} photos</small></button>
-              @endforeach
-            </div>
             <div class="bcat-tabs" role="tablist" aria-label="Blind categories">
               <button type="button" role="tab" class="bcat-tab" data-cat="all" aria-selected="true"><span>All</span><small>{{ $blindTotal }}</small></button>
               @foreach ($blindCats as $catKey => $cat)
