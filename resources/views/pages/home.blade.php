@@ -5,10 +5,10 @@
         <!-- Ambient glow: a blurred copy of the active product photo tints the whole hero -->
         <div class="hx-ambient" aria-hidden="true"><div class="hx-ambient-in">
           <img class="is-active" src="{{ asset('images/web/section-benefit-800.jpg') }}" alt="" decoding="async" />
-          <img src="{{ asset('images/web/fsl-track-1-800.jpg') }}" alt="" decoding="async" />
+          <img src="{{ asset('images/web/spot-5.jpg') }}" alt="" decoding="async" />
           <img src="{{ asset('images/web/blinds-blackout-1-800.jpg') }}" alt="" decoding="async" />
           <img src="{{ asset('images/web/carpet-office-1.jpg') }}" alt="" decoding="async" />
-          <img src="{{ asset('images/web/wacker-gp-plus.jpg') }}" alt="" decoding="async" />
+          <img src="{{ asset('images/web/wk-bead.jpg') }}" alt="" decoding="async" />
           <img src="{{ asset('images/web/facade-1.jpg') }}" alt="" decoding="async" />
         </div></div>
 
@@ -43,7 +43,7 @@
               <div class="hx-text">
                 <p class="hx-label"><span>05</span>WACKER® Sealant</p>
                 <h2 class="display">Weatherproof Joints for Every <em>Structure.</em></h2>
-                <p class="lead">Official Exclusive Distributor of WACKER in Ethiopia: GP, GS, WN, Hybrid and Façade Sealants.</p>
+                <p class="lead">Official Exclusive Distributor of WACKER in Ethiopia: General Purpose, Sanitary, Weatherseal, Façade, Structural Glazing and Specialty Sealants.</p>
                 <a class="hx-link" href="{{ route('silicone-sealant') }}">Explore WACKER Sealants <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
               <div class="hx-text">
@@ -67,8 +67,8 @@
             </div>
             <div class="hx-stage">
               <span class="hx-num">02</span>
-              <figure class="hx-main"><img src="{{ asset('images/web/fsl-track-1.jpg') }}" srcset="{{ asset('images/web/fsl-track-1-800.jpg') }} 800w, {{ asset('images/web/fsl-track-1.jpg') }} 1280w" sizes="(min-width: 1000px) 32vw, 70vw" width="1280" height="1280" alt="" decoding="async" /></figure>
-              <figure class="hx-sub"><img src="{{ asset('images/web/fsl-track-2-800.jpg') }}" width="800" height="800" alt="" decoding="async" /></figure>
+              <figure class="hx-main"><img src="{{ asset('images/web/flood-1.jpg') }}" width="900" height="900" alt="" decoding="async" /></figure>
+              <figure class="hx-sub"><img src="{{ asset('images/web/linear-3.jpg') }}" width="900" height="900" alt="" decoding="async" /></figure>
               <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Exclusive FSL Importer</span>
             </div>
             <div class="hx-stage">
@@ -85,8 +85,8 @@
             </div>
             <div class="hx-stage">
               <span class="hx-num">05</span>
-              <figure class="hx-main hx-main--pack"><img src="{{ asset('images/web/wacker-gp-plus.jpg') }}" width="385" height="678" alt="" decoding="async" /></figure>
-              <figure class="hx-sub hx-sub--contain"><img src="{{ asset('images/web/sealant-1-800.jpg') }}" width="800" height="798" alt="" decoding="async" /></figure>
+              <figure class="hx-main"><img src="{{ asset('images/web/wk-lineup.jpg') }}" srcset="{{ asset('images/web/wk-lineup-800.jpg') }} 800w, {{ asset('images/web/wk-lineup.jpg') }} 1000w" sizes="(min-width: 1000px) 32vw, 70vw" width="1000" height="1290" alt="" decoding="async" /></figure>
+              <figure class="hx-sub"><img src="{{ asset('images/web/wk-lineup-2.jpg') }}" width="1000" height="1290" alt="" decoding="async" /></figure>
               <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Official WACKER® Distributor</span>
             </div>
             <div class="hx-stage">
@@ -103,10 +103,10 @@
           <div class="hx-nav-inner" role="group" aria-label="Choose a business line">
             <div class="hx-tabs">
               <button class="hx-tab" type="button" aria-current="true"><img src="{{ asset('images/web/section-benefit-800.jpg') }}" alt="" decoding="async" /><span class="hx-tab-txt"><small>01</small><span>Office Furniture</span></span><span class="hx-tab-bar" aria-hidden="true"><i></i></span></button>
-              <button class="hx-tab" type="button" aria-current="false"><img src="{{ asset('images/web/fsl-track-1-800.jpg') }}" alt="" decoding="async" /><span class="hx-tab-txt"><small>02</small><span>FSL Lighting</span></span><span class="hx-tab-bar" aria-hidden="true"><i></i></span></button>
+              <button class="hx-tab" type="button" aria-current="false"><img src="{{ asset('images/web/track-2.jpg') }}" alt="" decoding="async" /><span class="hx-tab-txt"><small>02</small><span>FSL Lighting</span></span><span class="hx-tab-bar" aria-hidden="true"><i></i></span></button>
               <button class="hx-tab" type="button" aria-current="false"><img src="{{ asset('images/web/blinds-blackout-1-800.jpg') }}" alt="" decoding="async" /><span class="hx-tab-txt"><small>03</small><span>Window Blinds</span></span><span class="hx-tab-bar" aria-hidden="true"><i></i></span></button>
               <button class="hx-tab" type="button" aria-current="false"><img src="{{ asset('images/web/carpet-office-1.jpg') }}" alt="" decoding="async" /><span class="hx-tab-txt"><small>04</small><span>Carpet Tiles</span></span><span class="hx-tab-bar" aria-hidden="true"><i></i></span></button>
-              <button class="hx-tab" type="button" aria-current="false"><img src="{{ asset('images/web/wacker-gp-plus.jpg') }}" alt="" decoding="async" /><span class="hx-tab-txt"><small>05</small><span>WACKER Sealant</span></span><span class="hx-tab-bar" aria-hidden="true"><i></i></span></button>
+              <button class="hx-tab" type="button" aria-current="false"><img src="{{ asset('images/web/wk-lineup-800.jpg') }}" alt="" decoding="async" /><span class="hx-tab-txt"><small>05</small><span>WACKER Sealant</span></span><span class="hx-tab-bar" aria-hidden="true"><i></i></span></button>
               <button class="hx-tab" type="button" aria-current="false"><img src="{{ asset('images/web/facade-1.jpg') }}" alt="" decoding="async" /><span class="hx-tab-txt"><small>06</small><span>Façade Systems</span></span><span class="hx-tab-bar" aria-hidden="true"><i></i></span></button>
             </div>
             <div class="hx-arrows">
@@ -147,12 +147,12 @@
               </div>
             </li>
             <li class="na-card reveal" style="--d:140ms">
-              <a class="na-media na-media--contain" href="{{ route('fsl-lighting') }}#smart" tabindex="-1" aria-hidden="true"><img src="{{ asset('images/web/fsl-cat-smart.jpg') }}" sizes="(min-width: 1100px) 24vw, (min-width: 640px) 46vw, 92vw" width="1200" height="750" alt="" loading="lazy" decoding="async" /><span class="na-badge">New</span></a>
+              <a class="na-media na-media--contain" href="{{ route('fsl-lighting') }}#type-magnetic" tabindex="-1" aria-hidden="true"><img src="{{ asset('images/web/magnetic-4.jpg') }}" sizes="(min-width: 1100px) 24vw, (min-width: 640px) 46vw, 92vw" width="900" height="900" alt="" loading="lazy" decoding="async" /><span class="na-badge">New</span></a>
               <div class="na-body">
                 <small>FSL Lighting</small>
-                <h3><a href="{{ route('fsl-lighting') }}#smart">FSL Smart RGB Lighting</a></h3>
-                <p>Colour-changing Ceiling Lights, Downlights and Garden Lights, controlled by remote.</p>
-                <a class="na-enquire" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'm%20interested%20in%20the%20new%20arrival%3A%20FSL%20Smart%20RGB%20Lighting." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
+                <h3><a href="{{ route('fsl-lighting') }}#type-magnetic">FSL Magnetic Track Lighting</a></h3>
+                <p>Slim magnetic-rail lights with snap-on spots and linear heads. Sleek, modern and easy to rearrange.</p>
+                <a class="na-enquire" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'm%20interested%20in%20the%20new%20arrival%3A%20FSL%20Magnetic%20Track%20Lighting." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
               </div>
             </li>
             <li class="na-card reveal" style="--d:210ms">
@@ -190,7 +190,7 @@
           </span>
         </a></li>
             <li class="reveal" style="--d:70ms"><a class="line-tile" href="{{ route('fsl-lighting') }}" data-tilt="7">
-          <span class="frame"><img src="{{ asset('images/web/fsl-track-1.jpg') }}" srcset="{{ asset('images/web/fsl-track-1-800.jpg') }} 800w, {{ asset('images/web/fsl-track-1.jpg') }} 1280w" sizes="(min-width: 900px) 31vw, 50vw" width="1280" height="1280" alt="Black adjustable LED track spotlights on a ceiling rail" loading="lazy" decoding="async" /></span>
+          <span class="frame"><img src="{{ asset('images/web/spot-1.jpg') }}" width="900" height="900" alt="Recessed white LED spotlight with adjustable gimbal" loading="lazy" decoding="async" /></span>
           <span class="glare" aria-hidden="true"></span>
           <span class="tile-text">
             <span class="tile-num">02 / 06</span>
@@ -220,12 +220,12 @@
           </span>
         </a></li>
             <li class="reveal" style="--d:70ms"><a class="line-tile" href="{{ route('silicone-sealant') }}" data-tilt="7">
-          <span class="frame"><img src="{{ asset('images/web/sealant-2.jpg') }}" srcset="{{ asset('images/web/sealant-2-800.jpg') }} 800w, {{ asset('images/web/sealant-2.jpg') }} 960w" sizes="(min-width: 1100px) 31vw, (min-width: 700px) 46vw, 50vw" width="960" height="1280" alt="Cartridge of WACKER GP general-purpose silicone sealant" loading="lazy" decoding="async" /></span>
+          <span class="frame"><img src="{{ asset('images/web/wk-lineup.jpg') }}" sizes="(min-width: 1100px) 31vw, (min-width: 700px) 46vw, 50vw" width="1000" height="1290" alt="WACKER silicone sealant cartridges" loading="lazy" decoding="async" /></span>
           <span class="glare" aria-hidden="true"></span>
           <span class="tile-text">
             <span class="tile-num">05 / 06</span>
             <span class="tile-name">WACKER Sealant</span>
-            <span class="tile-desc">Official WACKER® Distributor: GP, GS, WN, Hybrid and Façade Grades.</span>
+            <span class="tile-desc">Official WACKER® Distributor: GP, GP+, WN, Façade and Structural Glazing Grades.</span>
             <span class="tile-cta">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a></li>
@@ -244,13 +244,13 @@
             <a class="brand-card brand-card--fsl reveal" href="{{ route('fsl-lighting') }}">
               <span class="brand-card-mark" aria-hidden="true">FSL</span>
               <span class="brand-card-txt"><small>Exclusive Importer &amp; Distributor</small><strong>FSL Lighting</strong><span>Foshan Electrical and Lighting, making lights since 1958 and exporting to 120+ countries.</span></span>
-              <img src="{{ asset('images/web/fsl-t-bulb.jpg') }}" width="912" height="432" alt="" loading="lazy" decoding="async" />
+              <img src="{{ asset('images/web/fsl-type-flood.jpg') }}" width="600" height="600" alt="" loading="lazy" decoding="async" />
               <span class="brand-card-cta" aria-hidden="true"><svg class="i"><use href="#i-arrow"/></svg></span>
             </a>
             <a class="brand-card brand-card--wacker reveal" style="--d:90ms" href="{{ route('silicone-sealant') }}">
               <span class="brand-card-mark" aria-hidden="true">WACKER</span>
-              <span class="brand-card-txt"><small>Official Exclusive Distributor in Ethiopia</small><strong>WACKER® Sealants</strong><span>Silicone and Hybrid Sealants for construction, glazing, sanitary and industrial use.</span></span>
-              <img src="{{ asset('images/web/sealant-1-800.jpg') }}" width="800" height="798" alt="" loading="lazy" decoding="async" />
+              <span class="brand-card-txt"><small>Official Exclusive Distributor in Ethiopia</small><strong>WACKER® Sealants</strong><span>Silicone Sealants for construction, glazing, sanitary, food-contact and specialty use.</span></span>
+              <img src="{{ asset('images/web/wk-lineup-2-800.jpg') }}" width="800" height="1031" alt="" loading="lazy" decoding="async" />
               <span class="brand-card-cta" aria-hidden="true"><svg class="i"><use href="#i-arrow"/></svg></span>
             </a>
           </div>
@@ -275,7 +275,7 @@
           <div class="cf reveal" data-cf tabindex="0" role="region" aria-roledescription="carousel" aria-label="Product gallery. Use the left and right arrow keys to browse">
             <div class="cf-track">
               <figure class="cf-item" aria-roledescription="slide" aria-label="1 of 10"><img src="{{ asset('images/web/custom-1.jpg') }}" srcset="{{ asset('images/web/custom-1-800.jpg') }} 800w, {{ asset('images/web/custom-1.jpg') }} 1600w" sizes="(min-width: 700px) 34vw, 70vw" width="1600" height="900" alt="Executive office suite with a walnut desk, leather chair and city views" loading="lazy" decoding="async" /><figcaption><small>Office Furniture</small><strong>Executive Office Suite</strong><a class="link-arrow" href="{{ route('office-furniture') }}">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></figcaption></figure>
-              <figure class="cf-item" aria-roledescription="slide" aria-label="2 of 10"><img src="{{ asset('images/web/fsl-packaged.jpg') }}" width="894" height="798" alt="FSL LED bulb in its orange retail box" loading="lazy" decoding="async" /><figcaption><small>FSL Lighting</small><strong>FSL LED Bulbs</strong><a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></figcaption></figure>
+              <figure class="cf-item" aria-roledescription="slide" aria-label="2 of 10"><img src="{{ asset('images/web/panel-3.jpg') }}" width="900" height="900" alt="Square surface-mounted LED panel light" loading="lazy" decoding="async" /><figcaption><small>FSL Lighting</small><strong>FSL LED Panel Lights</strong><a class="link-arrow" href="{{ route('fsl-lighting') }}">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></figcaption></figure>
               <figure class="cf-item" aria-roledescription="slide" aria-label="3 of 10"><img src="{{ asset('images/web/carpet-office-3.jpg') }}" width="636" height="680" alt="Reception area laid with sand-coloured carpet tiles" loading="lazy" decoding="async" /><figcaption><small>Carpet Tiles</small><strong>Carpet Tiles in Reception</strong><a class="link-arrow" href="{{ route('carpet-tiles') }}">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></figcaption></figure>
               <figure class="cf-item" aria-roledescription="slide" aria-label="4 of 10"><img src="{{ asset('images/web/service-item-1.jpg') }}" srcset="{{ asset('images/web/service-item-1-800.jpg') }} 800w, {{ asset('images/web/service-item-1.jpg') }} 1600w" sizes="(min-width: 700px) 34vw, 70vw" width="1600" height="907" alt="Boardroom table with black leather executive chairs" loading="lazy" decoding="async" /><figcaption><small>Office Furniture</small><strong>Boardroom Table</strong><a class="link-arrow" href="{{ route('office-furniture') }}">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></figcaption></figure>
               <figure class="cf-item" aria-roledescription="slide" aria-label="5 of 10"><img src="{{ asset('images/web/facade-2.jpg') }}" width="960" height="720" alt="Curved glass curtain wall against a blue sky" loading="lazy" decoding="async" /><figcaption><small>Façade Systems</small><strong>Curtain Wall Glazing</strong><a class="link-arrow" href="{{ route('facade-systems') }}">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></figcaption></figure>
@@ -385,7 +385,7 @@
               <ul class="space-list">
                 <li><a href="{{ route('office-furniture') }}"><img src="{{ asset('images/web/resources-1-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Office Furniture</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                 <li><a href="{{ route('carpet-tiles') }}"><img src="{{ asset('images/web/carpet-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Carpet Tiles</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-                <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/light-1-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/linear-1.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                 <li><a href="{{ route('window-blinds') }}"><img src="{{ asset('images/web/blinds-roller-7-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Window Blinds</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
               </ul>
               <a class="btn btn--dark" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20help%20planning%20a%20executive%20office." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> Plan this space with us</a>
@@ -435,9 +435,9 @@
               <p class="muted">Meeting Space where comfort, power access and lighting all matter.</p>
               <ul class="space-list">
                 <li><a href="{{ route('office-furniture') }}"><img src="{{ asset('images/web/resources-1-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Office Furniture</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-                <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/light-1-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/linear-1.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                 <li><a href="{{ route('carpet-tiles') }}"><img src="{{ asset('images/web/carpet-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Carpet Tiles</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-                <li><a href="{{ route('silicone-sealant') }}"><img src="{{ asset('images/web/sealant-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>WACKER Sealant</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                <li><a href="{{ route('silicone-sealant') }}"><img src="{{ asset('images/web/wk-bead.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>WACKER Sealant</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
               </ul>
               <a class="btn btn--dark" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20help%20planning%20a%20boardroom." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> Plan this space with us</a>
             </div>
@@ -486,9 +486,9 @@
               <p class="muted">Built-in Storage, Integrated Lighting and a desk that anchors the room.</p>
               <ul class="space-list">
                 <li><a href="{{ route('office-furniture') }}"><img src="{{ asset('images/web/resources-1-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Office Furniture</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-                <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/light-1-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/linear-1.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                 <li><a href="{{ route('window-blinds') }}"><img src="{{ asset('images/web/blinds-roller-7-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Window Blinds</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-                <li><a href="{{ route('silicone-sealant') }}"><img src="{{ asset('images/web/sealant-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>WACKER Sealant</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                <li><a href="{{ route('silicone-sealant') }}"><img src="{{ asset('images/web/wk-bead.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>WACKER Sealant</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
               </ul>
               <a class="btn btn--dark" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20help%20planning%20a%20director's%20suite." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> Plan this space with us</a>
             </div>
@@ -530,8 +530,8 @@
               <p class="muted">First impressions for visitors, guests and clients waiting to be seen.</p>
               <ul class="space-list">
                 <li><a href="{{ route('office-furniture') }}"><img src="{{ asset('images/web/resources-1-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>Office Furniture</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-                <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/light-1-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-                <li><a href="{{ route('silicone-sealant') }}"><img src="{{ asset('images/web/sealant-2-800.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>WACKER Sealant</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                <li><a href="{{ route('fsl-lighting') }}"><img src="{{ asset('images/web/linear-1.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>FSL Lighting</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                <li><a href="{{ route('silicone-sealant') }}"><img src="{{ asset('images/web/wk-bead.jpg') }}" width="40" height="40" alt="" loading="lazy" decoding="async" /><span>WACKER Sealant</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
               </ul>
               <a class="btn btn--dark" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20help%20planning%20a%20reception%20%26%20lounge." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> Plan this space with us</a>
             </div>

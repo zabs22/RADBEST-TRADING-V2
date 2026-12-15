@@ -17,16 +17,19 @@
             </div>
             <h1 class="display split">WACKER® Sealants for <em>Every Joint.</em></h1>
             <p class="lead reveal" style="--d:200ms">Silicone and polymer-based sealing and bonding products for construction, glazing, sanitary work and industrial applications, from the official exclusive WACKER distributor in Ethiopia.</p>
-            <div class="p-hero-chips reveal" style="--d:260ms"><a class="chip" href="#grades">GP · General Purpose</a><a class="chip" href="#grades">GS · Sanitary</a><a class="chip" href="#grades">WN · Weather seal</a><a class="chip" href="#grades">HS / HA · Hybrid</a></div>
+            <div class="p-hero-chips reveal" style="--d:260ms"><a class="chip" href="#grades">GP · General Purpose</a><a class="chip" href="#grades">GP+ · Sanitary</a><a class="chip" href="#grades">WN · Weatherseal</a><a class="chip" href="#grades">405 · Façade</a><a class="chip" href="#grades">SG79 · Structural</a></div>
           </div>
           <div class="p-stage" data-stage data-gallery data-rx="4" data-ry="-9">
             <div class="p-stage-scene" data-scene>
               <div class="p-stage-main" style="--ratio:4 / 5">
-                <div class="frame"><img src="{{ asset('images/web/sealant-2.jpg') }}" srcset="{{ asset('images/web/sealant-2-800.jpg') }} 800w, {{ asset('images/web/sealant-2.jpg') }} 960w" sizes="(min-width: 1000px) 46vw, 92vw" width="960" height="1280" alt="Cartridge of WACKER GP general-purpose silicone sealant" fetchpriority="high" decoding="async" /></div>
+                <div class="frame"><img src="{{ asset('images/web/wk-lineup.jpg') }}" srcset="{{ asset('images/web/wk-lineup-800.jpg') }} 800w, {{ asset('images/web/wk-lineup.jpg') }} 1000w" sizes="(min-width: 1000px) 46vw, 92vw" width="1000" height="1290" alt="WACKER GP, GP+, GP-N and WN silicone sealant cartridges in a row" fetchpriority="high" decoding="async" /></div>
               </div>
               <div class="p-thumbs" role="group" aria-label="WACKER sealant photos">
-                <button type="button" aria-pressed="true" data-src="{{ asset('images/web/sealant-2.jpg') }}" data-srcset="{{ asset('images/web/sealant-2-800.jpg') }} 800w, {{ asset('images/web/sealant-2.jpg') }} 960w" data-alt="Cartridge of WACKER GP general-purpose silicone sealant"><img src="{{ asset('images/web/sealant-2-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 1 of 2</span></button>
-                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/sealant-1.jpg') }}" data-srcset="{{ asset('images/web/sealant-1-800.jpg') }} 800w, {{ asset('images/web/sealant-1.jpg') }} 1080w" data-alt="WACKER GP general-purpose silicone sealant cartridge, made in Germany"><img src="{{ asset('images/web/sealant-1-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 2 of 2</span></button>
+                <button type="button" aria-pressed="true" data-src="{{ asset('images/web/wk-lineup.jpg') }}" data-srcset="{{ asset('images/web/wk-lineup-800.jpg') }} 800w, {{ asset('images/web/wk-lineup.jpg') }} 1000w" data-alt="WACKER GP, GP+, GP-N and WN silicone sealant cartridges in a row"><img src="{{ asset('images/web/wk-lineup-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 1 of 5</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/wk-bead.jpg') }}" data-srcset="{{ asset('images/web/wk-bead.jpg') }} 831w" data-alt="Bead of silicone sealant being applied along a joint"><img src="{{ asset('images/web/wk-bead.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 2 of 5</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/wk-skyline.jpg') }}" data-srcset="{{ asset('images/web/wk-skyline.jpg') }} 831w" data-alt="Glass towers along a city skyline, typical of WACKER sealant projects"><img src="{{ asset('images/web/wk-skyline.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 3 of 5</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/wk-facade.jpg') }}" data-srcset="{{ asset('images/web/wk-facade.jpg') }} 829w" data-alt="Curved stone and glass building façade seen from below"><img src="{{ asset('images/web/wk-facade.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 4 of 5</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/wk-lineup-2.jpg') }}" data-srcset="{{ asset('images/web/wk-lineup-2-800.jpg') }} 800w, {{ asset('images/web/wk-lineup-2.jpg') }} 1000w" data-alt="WACKER 130, GM, 405 and 460 silicone sealant cartridges in a row"><img src="{{ asset('images/web/wk-lineup-2-800.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 5 of 5</span></button>
               </div>
               <div class="p-stage-tag brand-tag--wacker"><small>Official exclusive distributor</small><strong>WACKER® in Ethiopia</strong></div>
             </div>
@@ -40,72 +43,86 @@
         </div>
       </nav>
 
+      @php
+        $wkProducts = [
+          'gp'      => ['GP', 'General Purpose', 'Acetoxy', '280 ml cartridge', 'Transparent, white, black, grey, beige, bronze, champagne, brown, red, aluminium', 'Quick skin-over; sticks to glass, ceramic tiles, many plastics and most paints.'],
+          'gp-n'    => ['GP-N', 'General Purpose Neutral', 'Oxime', '270 ml cartridge', 'Transparent, white, black, grey, bronze, brown', 'Internal connection and expansion joints; suits alkaline substrates like concrete and mortar.'],
+          'gp-plus' => ['GP+', 'General Sanitary', 'Acetoxy', '280 ml cartridge', 'Transparent, white, black, beige, brown', 'Anti-fungal formula for high-humidity areas where mildew resistance is a must.'],
+          'vs'      => ['VS', 'Acrylic Sealant', 'Water-based acrylic', '270 ml cartridge', 'White', 'Paintable once dry; for internal cracks and joints with little or no movement.'],
+          '130'     => ['130', 'Glass & Glazing', 'Acetoxy', '310 ml cartridge', 'Transparent, white, black, grey', 'Developed for glass construction and the window manufacturing industry.'],
+          'gm'      => ['GM', 'Glazing & Metal', 'Alkoxy (neutral)', '300 ml cartridge · 600 ml sausage', 'Transparent, white, black, brown', 'For glazing and metal that cannot tolerate acetoxy curing; low-stress joints.'],
+          'cs'      => ['CS', 'Construction Seal', 'Alkoxy (neutral)', '300 ml cartridge · 600 ml sausage', 'White, black, grey, ivory', 'Seals glazing-to-frame and general construction joints; almost odourless, matte finish.'],
+          '405'     => ['405', 'Façade Sealant', 'Alkoxy (neutral)', '310 ml cartridge · 600 ml sausage', 'White, black, grey, brown', 'Frames, transoms, mullions and perimeter joints; ±50% movement capability.'],
+          'wn'      => ['WN', 'Weatherseal Neutral', 'Oxime (neutral)', '300 ml cartridge · 600 ml sausage', 'Transparent, white, black, grey, dark grey, beige, bronze, champagne, brown, kaki', 'Outstanding weather resistance for exterior and curtain-wall joints; ±50% movement.'],
+          '465'     => ['465', 'Façade Fire Retardant', 'Alkoxy (neutral)', '310 ml cartridge', 'White, black, grey', 'Flame-retardant joint sealing with fire resistance of E/EI 240 (4 h).'],
+          'sg79'    => ['SG79', 'Structural Glazing', 'Alkoxy (neutral)', '600 ml sausage', 'Black', 'High-strength, UV-stable; certified to ASTM C1184 for structural glazing.'],
+          '120'     => ['120', 'Food Contact', 'Acetoxy', '310 ml cartridge', 'Transparent, white', 'Suitable for food contact (FDA 21 CFR 177.1210 and 177.2600); NSF/ANSI 51 listed.'],
+          '121'     => ['121', 'Aquarium', 'Acetoxy', '310 ml cartridge', 'Transparent, black', 'High-viscosity paste for assembling aquariums to DIN 32 622 (bond line 1 mm or more).'],
+          '460'     => ['460', 'Natural Stone', null, '310 ml cartridge', 'Transparent, white, black, grey, beige', 'Non-staining and mold retardant on marble, granite, sandstone and quartzite.'],
+        ];
+        $wkCats = [
+          'general'    => ['General Purpose', 'Everyday sealing and bonding for DIY and general industrial work.', 'wk-app-gp', ['gp', 'gp-n']],
+          'sanitary'   => ['Sanitary & Wet Areas', 'Anti-fungal sealing for bathrooms, showers and other humid rooms.', 'wk-app-gp-plus', ['gp-plus']],
+          'paintable'  => ['Paintable & Crack Repair', 'Water-based acrylic for internal cracks and joints you want to paint over.', 'wk-app-vs', ['vs']],
+          'glazing'    => ['Glass & Glazing', 'Sealing and bonding where glass meets frames and metal, including window manufacturing.', 'wk-app-gp-n', ['130', 'gm']],
+          'facade'     => ['Façade & Construction', 'Neutral-cure sealants for expansion joints, curtain walls and perimeter sealing.', 'wk-app-405', ['cs', '405', 'wn']],
+          'fire'       => ['Fire Retardant', 'Façade sealing for joints that carry a fire-resistance requirement.', 'wk-facade', ['465']],
+          'structural' => ['Structural Glazing', 'A high-strength black sealant that bonds glass to the building structure.', 'wk-app-sg79', ['sg79']],
+          'food'       => ['Food Contact', 'For commercial kitchens and food-handling areas that need food-safe joints.', 'wk-app-120', ['120']],
+          'aquarium'   => ['Aquarium', 'Rapid-strength sealant for joints under high mechanical load, such as aquarium tanks.', 'wk-app-121', ['121']],
+          'stone'      => ['Natural Stone', 'Sealing marble, granite, sandstone and quartzite without staining the edges.', 'wk-app-460', ['460']],
+        ];
+        $wkCount = collect($wkCats)->sum(fn ($c) => count($c[3]));
+      @endphp
       <section id="grades" class="section">
-        <div class="wrap">
+        <div class="wrap wrap--wide">
           <div class="section-head section-head--split">
             <div>
-              <p class="eyebrow reveal">WACKER® sealant grades</p>
-              <h2 class="h2 split">The Right Grade <em>for the Job</em></h2>
+              <p class="eyebrow reveal">WACKER® sealant range</p>
+              <h2 class="h2 split">The Right Sealant <em>for the Job</em></h2>
             </div>
-            <p class="lead reveal">Choose what you are sealing and we will highlight the grade that fits. Not sure? Send us a photo of the joint on WhatsApp.</p>
+            <p class="lead reveal">{{ count($wkCats) }} categories, {{ $wkCount }} products. Pick what you are sealing and we will highlight the grade that fits. Not sure? Send us a photo of the joint on WhatsApp.</p>
           </div>
           <div class="finder" data-finder>
             <div class="finder-chips reveal" role="group" aria-label="What are you sealing?">
-              <button type="button" aria-pressed="true" data-match="all">All grades</button>
-              <button type="button" aria-pressed="false" data-match="gp">General sealing &amp; bonding</button>
-              <button type="button" aria-pressed="false" data-match="gs">Bathrooms &amp; wet areas</button>
-              <button type="button" aria-pressed="false" data-match="wn sp">Exterior joints &amp; curtain walls</button>
-              <button type="button" aria-pressed="false" data-match="hs">Mirrors, trim &amp; paintable</button>
-              <button type="button" aria-pressed="false" data-match="sp">Fire &amp; water-repellent</button>
+              <button type="button" aria-pressed="true" data-match="all">All categories</button>
+              @foreach ($wkCats as $ck => $c)
+              <button type="button" aria-pressed="false" data-match="{{ $ck }}">{{ $c[0] }}</button>
+              @endforeach
             </div>
-            <ul class="grades">
-              <li class="grade reveal" data-grade="gp" style="--d:0ms">
-                <div class="grade-head"><span class="grade-code">GP</span><div><h3>WACKER® GP</h3><small>General Purpose · acetoxy silicone</small></div></div>
-                <p>A one-part acetoxy silicone sealant for general sealing and bonding, for DIY and commercial work.</p>
-                <dl class="grade-dl">
-                  <div><dt>Use on</dt><dd>Glass, tiles, ceramics and painted wood</dd></div>
-                  <div><dt>Note</dt><dd>Releases acetic acid while curing, so ventilate the area</dd></div>
-                  <div class="is-warn"><dt>Not for</dt><dd>Natural stone, marble, concrete or aquariums</dd></div>
-                </dl>
-                <a class="grade-cta" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%20WACKER%20GP.%0AQuantity%3A" target="_blank" rel="noopener">Enquire about GP <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <ul class="wcats">
+              @foreach ($wkCats as $ck => $c)
+              <li class="wcat reveal" id="cat-{{ $ck }}" data-grade="{{ $ck }}" style="--d:{{ ($loop->index % 2) * 70 }}ms">
+                <div class="wcat-media">
+                  <img class="wcat-photo" src="{{ asset('images/web/'.$c[2].'.jpg') }}" alt="" loading="lazy" decoding="async" />
+                  <span class="wcat-num">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
+                  <span class="wcat-packs">
+                    @foreach ($c[3] as $pk)
+                    <img class="{{ $pk === 'sg79' ? 'is-wide' : '' }}" src="{{ asset('images/web/wk-prod-'.$pk.'.webp') }}" alt="WACKER {{ $wkProducts[$pk][0] }} sealant" loading="lazy" decoding="async" />
+                    @endforeach
+                  </span>
+                </div>
+                <div class="wcat-body">
+                  <h3>{{ $c[0] }}</h3>
+                  <p class="wcat-blurb">{{ $c[1] }}</p>
+                  <ul class="wprods">
+                    @foreach ($c[3] as $pk)
+                    @php $pr = $wkProducts[$pk]; @endphp
+                    <li class="wprod">
+                      <div class="wprod-head"><span class="grade-code">{{ $pr[0] }}</span><div><h4>WACKER® {{ $pr[0] }}</h4><small>{{ $pr[1] }}@if ($pr[2]) · {{ $pr[2] }}@endif</small></div></div>
+                      <p>{{ $pr[5] }}</p>
+                      <dl class="wprod-dl">
+                        <div><dt>Packaging</dt><dd>{{ $pr[3] }}</dd></div>
+                        <div><dt>Colours</dt><dd>{{ $pr[4] }}</dd></div>
+                      </dl>
+                    </li>
+                    @endforeach
+                  </ul>
+                  @php $wkNames = collect($c[3])->map(fn ($k) => 'WACKER '.$wkProducts[$k][0])->implode(', '); @endphp
+                  <a class="grade-cta" href="https://wa.me/{{ config('radbest.wa') }}?text={{ rawurlencode("Hello RAD Best, I'd like a quote for ".$wkNames." (".$c[0].").\nQuantity:") }}" target="_blank" rel="noopener">Enquire about {{ $c[0] }} <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </div>
               </li>
-              <li class="grade reveal" data-grade="gs" style="--d:70ms">
-                <div class="grade-head"><span class="grade-code">GS</span><div><h3>WACKER® GS</h3><small>General Sanitary · antifungal acetoxy</small></div></div>
-                <p>An antifungal acetoxy silicone sealant for high-humidity and wet areas.</p>
-                <dl class="grade-dl">
-                  <div><dt>Use in</dt><dd>Bathrooms, showers, sinks and toilets</dd></div>
-                  <div><dt>Why</dt><dd>Antifungal formula for wet, humid conditions</dd></div>
-                </dl>
-                <a class="grade-cta" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%20WACKER%20GS.%0AQuantity%3A" target="_blank" rel="noopener">Enquire about GS <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </li>
-              <li class="grade reveal" data-grade="wn" style="--d:140ms">
-                <div class="grade-head"><span class="grade-code">WN</span><div><h3>WACKER® WN</h3><small>Weather seal Neutral · neutral cure</small></div></div>
-                <p>A neutral-cure silicone sealant for exterior and interior joints exposed to the weather.</p>
-                <dl class="grade-dl">
-                  <div><dt>Use on</dt><dd>Curtain walls, expansion joints and weather-exposed surfaces</dd></div>
-                  <div><dt>Where</dt><dd>Exterior and interior joints</dd></div>
-                </dl>
-                <a class="grade-cta" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%20WACKER%20WN.%0AQuantity%3A" target="_blank" rel="noopener">Enquire about WN <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </li>
-              <li class="grade reveal" data-grade="hs" style="--d:0ms">
-                <div class="grade-head"><span class="grade-code">HS<i>/</i>HA</span><div><h3>WACKER® HS / HA</h3><small>Hybrid sealants &amp; adhesives</small></div></div>
-                <p>Hybrid sealants and adhesives for bonding and sealing in one step.</p>
-                <dl class="grade-dl">
-                  <div><dt>Use for</dt><dd>Mirrors, trim and mounting components</dd></div>
-                  <div><dt>Plus</dt><dd>Can be painted over</dd></div>
-                </dl>
-                <a class="grade-cta" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%20WACKER%20HS%20%2F%20HA%20hybrid%20sealant.%0AQuantity%3A" target="_blank" rel="noopener">Enquire about HS / HA <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </li>
-              <li class="grade grade--wide reveal" data-grade="sp" style="--d:70ms">
-                <div class="grade-head"><span class="grade-code">SP</span><div><h3>Specialty &amp; Façade Grades</h3><small>Tailored solutions</small></div></div>
-                <p>Options tailored for façade glazing, fire-retardant requirements, and water-repellent treatment of porous masonry and concrete.</p>
-                <dl class="grade-dl">
-                  <div><dt>Façade glazing</dt><dd>Grades for glazing on building façades</dd></div>
-                  <div><dt>Fire-retardant</dt><dd>For joints with fire requirements</dd></div>
-                  <div><dt>Water-repellent</dt><dd>Treatment for porous masonry and concrete</dd></div>
-                </dl>
-                <a class="grade-cta" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I%20need%20advice%20on%20a%20WACKER%20specialty%20or%20fa%C3%A7ade%20grade.%0AApplication%3A" target="_blank" rel="noopener">Ask for advice <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </li>
+              @endforeach
             </ul>
           </div>
         </div>
@@ -118,11 +135,13 @@
               <p class="eyebrow reveal">Where it's used</p>
               <h2 class="h2 split">From Bathrooms to <em>Curtain Walls</em></h2>
               <ul class="apps-list reveal">
-                <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Construction</li>
+                <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Bathrooms &amp; sanitary</li>
                 <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Glazing &amp; curtain walls</li>
-                <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Sanitary work</li>
+                <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Façades</li>
                 <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Expansion joints</li>
-                <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Industrial applications</li>
+                <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Commercial kitchens</li>
+                <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Aquariums</li>
+                <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Natural stone</li>
               </ul>
               <a class="link-arrow reveal" href="{{ route('facade-systems') }}">Pair with our aluminium &amp; glass façade systems <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
@@ -163,7 +182,7 @@
           </span>
         </a></li>
             <li class="reveal" style="--d:70ms"><a class="line-tile" href="{{ route('fsl-lighting') }}" data-tilt="7">
-          <span class="frame"><img src="{{ asset('images/web/fsl-track-1.jpg') }}" srcset="{{ asset('images/web/fsl-track-1-800.jpg') }} 800w, {{ asset('images/web/fsl-track-1.jpg') }} 1280w" sizes="(min-width: 900px) 31vw, 50vw" width="1280" height="1280" alt="Black adjustable LED track spotlights on a ceiling rail" loading="lazy" decoding="async" /></span>
+          <span class="frame"><img src="{{ asset('images/web/spot-1.jpg') }}" sizes="(min-width: 900px) 31vw, 50vw" width="900" height="900" alt="FSL recessed LED spotlight" loading="lazy" decoding="async" /></span>
           <span class="glare" aria-hidden="true"></span>
           <span class="tile-text">
             <span class="tile-num">02 / 06</span>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Illuminated EXIT sign with directional arrows">
+<rect width="600" height="600" fill="#fff"/>
+<ellipse cx="300" cy="300" rx="290" ry="170" fill="#16a34a" opacity=".08"/>
+<rect x="60" y="205" width="480" height="190" rx="18" fill="#f4f6f5" stroke="#aab3ae" stroke-width="4"/>
+<rect x="76" y="221" width="448" height="158" rx="10" fill="#15803d"/>
+<g fill="#fff" font-family="system-ui,Arial,sans-serif" font-weight="800" text-anchor="middle"><text x="300" y="327" font-size="92" letter-spacing="6">EXIT</text></g>
+<path d="M118 300h56M148 272l-30 28 30 28" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482 300h-56M452 272l30 28-30 28" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 205V120M240 120h120" stroke="#9aa1a6" stroke-width="5" stroke-linecap="round"/>
+<text x="300" y="460" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#15803d" letter-spacing="2">LEFT · RIGHT · BOTH DIRECTIONS</text>
+</svg>

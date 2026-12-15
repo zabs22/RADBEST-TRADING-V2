@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Twin-head LED emergency light with charging indicator">
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3e7ea"/></linearGradient>
+<radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="600" fill="#fff"/>
+<path d="M170 250 40 440M170 250 120 480M430 250 560 440M430 250 480 480" stroke="#ffe9a8" stroke-width="40" stroke-linecap="round" opacity=".35"/>
+<ellipse cx="110" cy="235" rx="70" ry="70" fill="url(#l)"/><ellipse cx="490" cy="235" rx="70" ry="70" fill="url(#l)"/>
+<rect x="150" y="240" width="300" height="150" rx="22" fill="url(#b)" stroke="#aab1b5" stroke-width="4"/>
+<rect x="175" y="268" width="120" height="24" rx="6" fill="#dfe4e7"/>
+<circle cx="345" cy="280" r="9" fill="#dc2626"/><circle cx="378" cy="280" r="9" fill="#16a34a"/>
+<text x="300" y="352" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#6b7378" letter-spacing="3">EMERGENCY</text>
+<g transform="rotate(-35 150 255)"><rect x="82" y="205" width="86" height="56" rx="14" fill="#2a2f33"/><circle cx="96" cy="233" r="19" fill="#fff6d8"/></g>
+<g transform="rotate(35 450 255)"><rect x="432" y="205" width="86" height="56" rx="14" fill="#2a2f33"/><circle cx="504" cy="233" r="19" fill="#fff6d8"/></g>
+<text x="300" y="470" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#356a79" letter-spacing="2">LIGHTS UP WHEN POWER FAILS</text>
+</svg>

@@ -29,6 +29,28 @@
     });
   });
 
+  /* ---------- FSL types: thumbnails / arrows swap the card photo ---------- */
+  $$("[data-fgal]").forEach(function (fig) {
+    var img = $(":scope > img", fig), btns = $$(".fsl-thumbs button", fig), count = $(".fsl-count", fig);
+    var cur = 0, wrap = $(".fsl-thumbs", fig);
+    function go(i) {
+      i = (i + btns.length) % btns.length;
+      if (i === cur) return;
+      cur = i;
+      btns.forEach(function (x, k) { x.setAttribute("aria-pressed", k === i ? "true" : "false"); });
+      var b = btns[i];
+      if (count) count.textContent = (i + 1) + " / " + btns.length;
+      if (wrap && wrap.scrollWidth > wrap.clientWidth) wrap.scrollTo({ left: b.offsetLeft - (wrap.clientWidth - b.offsetWidth) / 2, behavior: reduceMotion ? "auto" : "smooth" });
+      var swap = function () { img.src = b.getAttribute("data-src"); img.alt = b.getAttribute("data-alt") || ""; img.classList.remove("is-swapping"); };
+      if (reduceMotion) return swap();
+      img.classList.add("is-swapping"); setTimeout(swap, 220);
+    }
+    btns.forEach(function (b, i) { b.addEventListener("click", function () { go(i); }); });
+    var pv = $(".fsl-nav--prev", fig), nx = $(".fsl-nav--next", fig);
+    if (pv) pv.addEventListener("click", function () { go(cur - 1); });
+    if (nx) nx.addEventListener("click", function () { go(cur + 1); });
+  });
+
   /* ---------- Window blinds: filter the gallery by category ---------- */
   $$("[data-bcat]").forEach(function (root) {
     var tabs = $$(".bcat-tab", root), items = $$(".bcat-grid li", root),

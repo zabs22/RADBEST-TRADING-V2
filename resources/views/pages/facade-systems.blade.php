@@ -153,7 +153,7 @@
           </span>
         </a></li>
             <li class="reveal" style="--d:70ms"><a class="line-tile" href="{{ route('fsl-lighting') }}" data-tilt="7">
-          <span class="frame"><img src="{{ asset('images/web/fsl-track-1.jpg') }}" srcset="{{ asset('images/web/fsl-track-1-800.jpg') }} 800w, {{ asset('images/web/fsl-track-1.jpg') }} 1280w" sizes="(min-width: 900px) 31vw, 50vw" width="1280" height="1280" alt="Black adjustable LED track spotlights on a ceiling rail" loading="lazy" decoding="async" /></span>
+          <span class="frame"><img src="{{ asset('images/web/spot-1.jpg') }}" sizes="(min-width: 900px) 31vw, 50vw" width="900" height="900" alt="FSL recessed LED spotlight" loading="lazy" decoding="async" /></span>
           <span class="glare" aria-hidden="true"></span>
           <span class="tile-text">
             <span class="tile-num">02 / 06</span>
@@ -183,12 +183,12 @@
           </span>
         </a></li>
             <li class="reveal" style="--d:280ms"><a class="line-tile" href="{{ route('silicone-sealant') }}" data-tilt="7">
-          <span class="frame"><img src="{{ asset('images/web/sealant-2.jpg') }}" srcset="{{ asset('images/web/sealant-2-800.jpg') }} 800w, {{ asset('images/web/sealant-2.jpg') }} 960w" sizes="(min-width: 900px) 19vw, 50vw" width="960" height="1280" alt="Cartridge of WACKER GP general-purpose silicone sealant" loading="lazy" decoding="async" /></span>
+          <span class="frame"><img src="{{ asset('images/web/wk-lineup.jpg') }}" sizes="(min-width: 900px) 19vw, 50vw" width="1000" height="1290" alt="WACKER silicone sealant cartridges" loading="lazy" decoding="async" /></span>
           <span class="glare" aria-hidden="true"></span>
           <span class="tile-text">
             <span class="tile-num">05 / 06</span>
             <span class="tile-name">WACKER Sealant</span>
-            <span class="tile-desc">Official WACKER® distributor: GP, GS, WN, hybrid and façade grades.</span>
+            <span class="tile-desc">Official WACKER® distributor: GP, GP+, WN, façade and structural glazing grades.</span>
             <span class="tile-cta">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a></li>

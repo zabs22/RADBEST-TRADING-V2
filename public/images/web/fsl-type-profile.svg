@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Aluminium LED profile with diffuser, cross-section and installed length">
+<rect width="600" height="600" fill="#fff"/>
+<text x="300" y="70" fill="#356a79" font-family="system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="2">CROSS-SECTION</text>
+<g transform="translate(300 190)">
+<path d="M-130 -64 Q-130 -78 -116 -78H116Q130 -78 130 -64L150 72H-150Z" fill="#d5dade" stroke="#7f878c" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-104 -50H104L124 54H-124Z" fill="#f6f8f9" stroke="#aab1b5" stroke-width="2"/>
+<path d="M-112 -38 Q0 -62 112 -38" fill="none" stroke="#b9c0c4" stroke-width="2"/>
+<rect x="-80" y="30" width="160" height="14" rx="3" fill="#356a79"/>
+<rect x="-72" y="34" width="144" height="5" rx="2.5" fill="#fff6d8"/>
+<path d="M-60 30 L-100 -30 M60 30 L100 -30" stroke="#ffe9a8" stroke-width="2" stroke-dasharray="4 5" opacity=".9"/>
+<path d="M-150 72H150" stroke="#6b7378" stroke-width="4"/>
+</g>
+<text x="300" y="330" fill="#6b7378" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">Diffuser · LED strip · Aluminium channel</text>
+<text x="300" y="398" fill="#356a79" font-family="system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="2">INSTALLED LENGTH</text>
+<rect x="60" y="430" width="480" height="40" rx="6" fill="#dfe4e7" stroke="#7f878c" stroke-width="3"/>
+<rect x="72" y="443" width="456" height="14" rx="7" fill="#fff6d8"/>
+<rect x="72" y="443" width="456" height="6" rx="3" fill="#fff"/>
+<path d="M72 470h456l40 60H32z" fill="#ffe9a8" opacity=".22"/>
+</svg>

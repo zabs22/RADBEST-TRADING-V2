@@ -22,13 +22,15 @@
           <div class="p-stage" data-stage data-gallery data-rx="4" data-ry="-9">
             <div class="p-stage-scene" data-scene>
               <div class="p-stage-main" style="--ratio:1 / 1">
-                <div class="frame"><img src="{{ asset('images/web/fsl-auto-h7-led.jpg') }}" width="600" height="600" alt="FSL H7 LED headlight bulb with finned heat sink" fetchpriority="high" decoding="async" /></div>
+                <div class="frame"><img src="{{ asset('images/web/spot-1.jpg') }}" width="900" height="900" alt="Recessed white LED spotlight with adjustable gimbal" fetchpriority="high" decoding="async" /></div>
               </div>
               <div class="p-thumbs" role="group" aria-label="FSL Lighting photos">
-                <button type="button" aria-pressed="true" data-src="{{ asset('images/web/fsl-auto-h7-led.jpg') }}" data-srcset="" data-alt="FSL H7 LED headlight bulb with finned heat sink"><img src="{{ asset('images/web/fsl-auto-h7-led.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 1 of 3</span></button>
-                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/fsl-auto-h4-led.jpg') }}" data-srcset="" data-alt="FSL H4 LED headlight bulb"><img src="{{ asset('images/web/fsl-auto-h4-led.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 2 of 3</span></button>
-                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/fsl-auto-h4-halogen.jpg') }}" data-srcset="" data-alt="FSL H4 halogen headlight bulb"><img src="{{ asset('images/web/fsl-auto-h4-halogen.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 3 of 3</span></button>
-              </div>
+                <button type="button" aria-pressed="true" data-src="{{ asset('images/web/spot-1.jpg') }}" data-srcset="" data-alt="Recessed white LED spotlight with adjustable gimbal"><img src="{{ asset('images/web/spot-1.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 1 of 6</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/track-1.jpg') }}" data-srcset="" data-alt="Black LED track light on a rail adapter"><img src="{{ asset('images/web/track-1.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 2 of 6</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/flood-1.jpg') }}" data-srcset="" data-alt="FSL 10W IP66 LED floodlight"><img src="{{ asset('images/web/flood-1.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 3 of 6</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/panel-3.jpg') }}" data-srcset="" data-alt="Square surface-mounted LED panel light"><img src="{{ asset('images/web/panel-3.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 4 of 6</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/linear-1.jpg') }}" data-srcset="" data-alt="Linear LED light with ribbed lens and black body"><img src="{{ asset('images/web/linear-1.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 5 of 6</span></button>
+                <button type="button" aria-pressed="false" data-src="{{ asset('images/web/exit-2.jpg') }}" data-srcset="" data-alt="Illuminated EXIT sign with running figure and arrow"><img src="{{ asset('images/web/exit-2.jpg') }}" width="96" height="96" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo 6 of 6</span></button></div>
               <div class="p-stage-tag fsl-tag"><small>Exclusive importer</small><strong>FSL Lighting</strong></div>
             </div>
           </div>
@@ -37,7 +39,7 @@
 
       <nav class="subnav" aria-label="On this page">
         <div class="wrap wrap--wide">
-          <ul><li><a href="#about">About FSL</a></li><li><a href="#lines">Product lines</a></li><li><a href="#range">Featured products</a></li><li><a href="#kelvin">Colour temperature</a></li><li><a href="#process">How we work</a></li><li><a href="#more">Other lines</a></li></ul>
+          <ul><li><a href="#about">About FSL</a></li><li><a href="#lines">Product lines</a></li><li><a href="#types">Light types</a></li><li><a href="#kelvin">Colour temperature</a></li><li><a href="#process">How we work</a></li><li><a href="#more">Other lines</a></li></ul>
         </div>
       </nav>
 
@@ -108,52 +110,60 @@
         </div>
       </section>
 
-      <section class="section" id="range">
+      @php
+        $fslTypes = [
+          ['id' => 'spot', 'name' => 'Spot Light', 'img' => 'spot-1.jpg', 'alt' => 'Recessed white LED spotlight with adjustable gimbal and COB reflector', 'gallery' => [['spot-1.jpg', 'Recessed white LED spotlight with adjustable gimbal and COB reflector'], ['spot-2.jpg', 'Round white LED spotlight seen from the front with orange mounting clips'], ['spot-3.jpg', 'Slim white LED spotlight from behind showing spring mounting clips'], ['spot-4.jpg', 'Deep-set anti-glare LED spotlight with black reflector'], ['spot-5.jpg', 'Pair of dark anti-glare LED spotlights, front and rear view']], 'desc' => 'Recessed, directional downlights that put light exactly where you need it: displays, feature walls, hotels, shops and homes.', 'tags' => ['Recessed', 'Tiltable head', 'Warm to cool white']],
+          ['id' => 'panel', 'name' => 'Panel Light', 'img' => 'panel-3.jpg', 'alt' => 'Square surface-mounted white LED panel light', 'gallery' => [['panel-3.jpg', 'Square surface-mounted white LED panel light'], ['panel-2.jpg', 'Slim rectangular recessed LED panel light'], ['panel-1.jpg', 'Front of a 600 by 600 white LED panel with even diffused light'], ['panel-4.jpg', 'Back of a square LED panel showing driver box and mounting screws'], ['panel-5.jpg', 'Close-up of a panel corner showing the aluminium frame and screws']], 'desc' => 'Slim, even and glare-free panels for offices, classrooms, clinics and corridors, in recessed or surface-mounted formats.', 'tags' => ['Recessed / surface', 'Square & rectangular', 'Office-ready']],
+          ['id' => 'linear', 'name' => 'Linear Light', 'img' => 'linear-1.jpg', 'alt' => 'Linear LED light with ribbed prismatic lens and black aluminium body', 'gallery' => [['linear-1.jpg', 'Linear LED light with ribbed prismatic lens and black aluminium body'], ['linear-3.jpg', 'Suspended linear light hanging from a steel cable, lens visible from below'], ['linear-2.jpg', 'Black aluminium linear light housing with end-cap screws'], ['linear-4.jpg', 'Linear light hanger bracket and steel suspension cable'], ['linear-5.jpg', 'Close-up of a linear light cable grip fixed to the black housing'], ['linear-6.jpg', 'Magnetic-rail linear light with diffused lens and rotating connector end'], ['linear-7.jpg', 'Linear light with opal diffuser and rotating three-pin connector, rendered view'], ['linear-8.jpg', 'Black linear light with opal diffuser and end connector']], 'desc' => 'Continuous lines of light for open-plan offices, retail aisles, corridors and modern interiors, suspended, surface-mounted or recessed.', 'tags' => ['Suspended', 'Surface', 'Continuous runs']],
+          ['id' => 'profiles', 'name' => 'Aluminium Profiles', 'img' => 'profile-2.jpg', 'alt' => 'Flat aluminium LED strip profile with frosted diffuser cover', 'gallery' => [['profile-2.jpg', 'Flat aluminium LED strip profile with frosted diffuser cover'], ['profile-1.jpg', 'Slim aluminium channel with curved diffuser, end view showing the strip bed'], ['profile-3.jpg', 'Deep recessed aluminium LED profile with flanged edge and diffuser']], 'desc' => 'Aluminium channels with diffusers for LED strips: clean cove, shelf, cabinet and ceiling lines that also keep the LEDs cool.', 'tags' => ['LED strip channel', 'Diffuser included', 'Cuts to length']],
+          ['id' => 'track', 'name' => 'Track Lights', 'img' => 'track-2.jpg', 'alt' => 'White LED track light with COB reflector on a track adapter', 'gallery' => [['track-2.jpg', 'White LED track light with COB reflector on a track adapter'], ['track-1.jpg', 'Black LED track light with COB reflector on a track adapter']], 'desc' => 'Movable spots on a ceiling track. Slide, rotate and re-aim as displays change, ideal for shops, galleries, showrooms and restaurants.', 'tags' => ['Rail mounted', 'Re-aimable', 'Retail favourite']],
+          ['id' => 'flood', 'name' => 'Flood Light', 'img' => 'flood-1.jpg', 'alt' => 'FSL 10W IP66 LED floodlight with adjustable bracket', 'gallery' => [['flood-1.jpg', 'FSL 10W IP66 LED floodlight with adjustable bracket'], ['flood-2.jpg', 'Slim black LED floodlight with SMD LED array'], ['flood-3.jpg', 'Black LED floodlight with 28-LED array and mounting bracket'], ['flood-4.jpg', 'RGB colour-changing LED floodlight with remote control'], ['fsl-type-flood.jpg', 'FSL 30W IP65 LED floodlight'], ['flood-5.jpg', 'High-power three-module LED stadium floodlight, front view'], ['flood-6.jpg', 'Back of a three-module stadium floodlight showing heat sinks, drivers and junction box'], ['flood-7.jpg', 'Range of modular stadium floodlights from one to five modules']], 'desc' => 'Weatherproof floodlights for façades, signage, compounds, car parks and sports grounds, from slim 10W units and RGB colour-changing models to modular high-power stadium lights.', 'tags' => ['IP65 / IP66 outdoor', '10W and up', 'RGB & stadium']],
+          ['id' => 'exit', 'name' => 'Exit Lights with Directional Arrows', 'img' => 'exit-1.jpg', 'alt' => 'Green EXIT sign with left and right directional arrows', 'gallery' => [['exit-1.jpg', 'Green EXIT sign with left and right directional arrows'], ['exit-2.jpg', 'EXIT sign with running figure and right arrow'], ['exit-3.jpg', 'Green EXIT sign without arrows'], ['exit-4.jpg', 'Green floor indicator sign showing 1F']], 'desc' => 'Illuminated EXIT signs with left, right or both-way arrows that mark escape routes in offices, malls, hotels, schools and stairwells.', 'tags' => ['Directional arrows', 'Running-man signs', 'Floor indicators']],
+          ['id' => 'emergency', 'name' => 'Emergency Lights', 'img' => 'emergency-2.jpg', 'alt' => 'Twin-head emergency light with automatic test panel', 'gallery' => [['emergency-2.jpg', 'Twin-head emergency light with automatic test panel'], ['emergency-3.jpg', 'Compact twin-head LED emergency light'], ['emergency-4.jpg', 'Surface-mounted emergency bulkhead light with ribbed diffuser'], ['emergency-1.jpg', 'Blade-style emergency exit sign with running figure and arrow']], 'desc' => 'Battery-backed lights that switch on automatically when mains power fails, keeping corridors, stairs and plant rooms safely lit.', 'tags' => ['Battery backup', 'Auto switch-on', 'Twin-head & bulkhead']],
+          ['id' => 'magnetic', 'name' => 'Magnetic Lights', 'img' => 'magnetic-1.jpg', 'alt' => 'Black magnetic linear light with opal diffuser', 'gallery' => [['magnetic-1.jpg', 'Black magnetic linear light with opal diffuser'], ['magnetic-2.jpg', 'Slim oval magnetic light with opal diffuser'], ['magnetic-3.jpg', 'Clip-on magnetic light head with diffuser'], ['magnetic-4.jpg', 'Magnetic surface light with six spot lenses'], ['magnetic-5.jpg', 'Clip-on magnetic light head with six spot lenses'], ['magnetic-6.jpg', 'Magnetic grille light with twelve recessed lenses'], ['magnetic-7.jpg', 'Angled magnetic linear spot light with twelve lenses'], ['magnetic-8.jpg', 'Magnetic track spot with swivel head'], ['magnetic-9.jpg', 'Black magnetic spotlight with adjustable cylinder head'], ['magnetic-10.jpg', 'Magnetic pendant light on a rail clip'], ['magnetic-11.jpg', 'Black magnetic rail profile'], ['magnetic-12.jpg', 'White magnetic rail profile'], ['magnetic-13.jpg', 'Recessed magnetic rail profile'], ['magnetic-14.jpg', 'Straight magnetic rail connector'], ['magnetic-15.jpg', 'L-shaped magnetic rail connector'], ['magnetic-16.jpg', 'T-shaped magnetic rail connector'], ['magnetic-17.jpg', 'Curved magnetic rail connector'], ['magnetic-18.jpg', 'Vertical corner magnetic rail connector'], ['magnetic-19.jpg', 'L connector for recessed rail with dimensions'], ['magnetic-20.jpg', 'Recessed rail junction connector with dimensions'], ['magnetic-21.jpg', 'Recessed T connector for magnetic rail'], ['magnetic-22.jpg', 'Flexible magnetic rail connector'], ['magnetic-23.jpg', 'Magnetic rail end caps'], ['magnetic-24.jpg', 'Rail mounting plates'], ['magnetic-25.jpg', 'Magnetic rail power feed unit']], 'desc' => 'Slim magnetic-rail systems where spots and lights snap on anywhere along the track. Sleek, modern and easy to rearrange.', 'tags' => ['Magnetic rail', 'Snap-on heads', 'Rails & connectors']],
+        ];
+      @endphp
+      <section class="section" id="types">
         <div class="wrap">
           <div class="range-head">
             <div>
-              <p class="eyebrow reveal">Featured products</p>
-              <h2 class="h2 split" style="margin-top:12px">Popular FSL <em>Fittings</em></h2>
+              <p class="eyebrow reveal">Browse by type</p>
+              <h2 class="h2 split" style="margin-top:12px">FSL Lighting <em>by Category</em></h2>
             </div>
-            <p class="lead reveal">A few of the FSL products our clients order most. Ask us for current wattages, availability and carton prices.</p>
+            <p class="lead reveal">Nine families of fittings, from recessed spots to emergency and exit lighting. Tell us the space and quantity and we'll match the right fitting, wattage and colour temperature.</p>
           </div>
-          <ul class="fsl-range">
-            <li class="fsl-card reveal" style="--d:0ms">
-              <figure class="fsl-card-media is-cover"><img src="{{ asset('images/web/fsl-packaged.jpg') }}" width="894" height="798" alt="Boxed FSL 7W LED A-bulb on a store shelf" loading="lazy" decoding="async" /><span class="fsl-card-num">01</span></figure>
-              <div class="fsl-card-body">
-                <h3>LED A-Bulb</h3>
-                <p>The everyday bulb for offices, homes, shops and hotels, supplied in FSL retail boxes.</p>
-                <ul class="fsl-specs"><li>3W – 24W</li><li>E27 base</li><li>3 colour temperatures</li></ul>
-                <div class="item-actions">
-                  <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20FSL%20LED%20A-Bulb.%0AWattage%3A%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about FSL LED A-Bulb on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
-                  <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20FSL%20LED%20A-Bulb" aria-label="Email about FSL LED A-Bulb"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+          <div class="fsl-typebar reveal" role="group" aria-label="Jump to a lighting type">
+            @foreach ($fslTypes as $t)
+              <a class="chip" href="#type-{{ $t['id'] }}">{{ $t['name'] }}</a>
+            @endforeach
+          </div>
+          <ul class="fsl-range fsl-types">
+            @foreach ($fslTypes as $n => $t)
+              @php $q = rawurlencode('FSL ' . $t['name']); @endphp
+              <li class="fsl-card reveal" id="type-{{ $t['id'] }}" style="--d:{{ ($n % 3) * 80 }}ms">
+                <figure class="fsl-card-media {{ !empty($t['art']) ? 'is-art' : '' }} {{ !empty($t['gallery']) ? 'has-thumbs' : '' }}" @if (!empty($t['gallery'])) data-fgal @endif><img src="{{ asset('images/web/' . $t['img']) }}" width="600" height="600" alt="{{ $t['alt'] }}" loading="lazy" decoding="async" /><span class="fsl-card-num">{{ str_pad($n + 1, 2, '0', STR_PAD_LEFT) }}</span>
+                  @if (!empty($t['gallery']))
+                    <button type="button" class="fsl-nav fsl-nav--prev" aria-label="Previous photo"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+                    <button type="button" class="fsl-nav fsl-nav--next" aria-label="Next photo"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+                    <span class="fsl-count" aria-live="polite">1 / {{ count($t['gallery']) }}</span>
+                    <span class="fsl-thumbs" role="group" aria-label="{{ $t['name'] }} photos">
+                      @foreach ($t['gallery'] as $gi => $g)
+                        <button type="button" aria-pressed="{{ $gi === 0 ? 'true' : 'false' }}" data-src="{{ asset('images/web/' . $g[0]) }}" data-alt="{{ $g[1] }}"><img src="{{ asset('images/web/' . $g[0]) }}" width="56" height="56" alt="" loading="lazy" decoding="async" /><span class="visually-hidden">Show photo {{ $gi + 1 }} of {{ count($t['gallery']) }}</span></button>
+                      @endforeach
+                    </span>
+                  @endif
+                </figure>
+                <div class="fsl-card-body">
+                  <h3>{{ $t['name'] }}</h3>
+                  <p>{{ $t['desc'] }}</p>
+                  <ul class="fsl-specs">@foreach ($t['tags'] as $tag)<li>{{ $tag }}</li>@endforeach</ul>
+                  <div class="item-actions">
+                    <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20{{ $q }}.%0AWattage%3A%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about {{ $t['name'] }} on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+                    <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20{{ $q }}" aria-label="Email about {{ $t['name'] }}"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+                  </div>
                 </div>
-              </div>
-            </li>
-            <li class="fsl-card reveal" style="--d:80ms">
-              <figure class="fsl-card-media"><img src="{{ asset('images/web/fsl-t-bulb.jpg') }}" width="912" height="432" alt="FSL LED T-bulbs in 4W, 8W, 12W, 16/20W and 25/30W" loading="lazy" decoding="async" /><span class="fsl-card-num">02</span></figure>
-              <div class="fsl-card-body">
-                <h3>High-Power LED T-Bulb</h3>
-                <p>Column-shaped bulbs with high light output for warehouses, workshops, shops and large rooms.</p>
-                <ul class="fsl-specs"><li>4W – 30W</li><li>E27 base</li></ul>
-                <div class="item-actions">
-                  <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20FSL%20LED%20T-Bulb.%0AWattage%3A%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about FSL LED T-Bulb on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
-                  <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20FSL%20LED%20T-Bulb" aria-label="Email about FSL LED T-Bulb"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
-                </div>
-              </div>
-            </li>
-            <li class="fsl-card reveal" style="--d:160ms">
-              <figure class="fsl-card-media"><img src="{{ asset('images/web/fsl-floodlight.jpg') }}" width="720" height="720" alt="FSL slim LED floodlight with adjustable mounting bracket" loading="lazy" decoding="async" /><span class="fsl-card-num">03</span></figure>
-              <div class="fsl-card-body">
-                <h3>LED Floodlight</h3>
-                <p>Floodlights for façades, signage, car parks, compounds and sites, including solar models.</p>
-                <ul class="fsl-specs"><li>10W – 400W</li><li>Solar models</li><li>Outdoor use</li></ul>
-                <div class="item-actions">
-                  <a class="is-primary" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quote%20for%3A%20FSL%20LED%20Floodlight.%0AWattage%3A%0AQuantity%3A%0ADelivery%20location%3A" target="_blank" rel="noopener" aria-label="Enquire about FSL LED Floodlight on WhatsApp"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enquire</a>
-                  <a href="mailto:{{ config('radbest.email') }}?subject=Quote%20request%3A%20FSL%20LED%20Floodlight" aria-label="Email about FSL LED Floodlight"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
-                </div>
-              </div>
-            </li>
+              </li>
+            @endforeach
           </ul>
         </div>
       </section>
@@ -260,12 +270,12 @@
           </span>
         </a></li>
             <li class="reveal" style="--d:210ms"><a class="line-tile" href="{{ route('silicone-sealant') }}" data-tilt="7">
-          <span class="frame"><img src="{{ asset('images/web/sealant-2.jpg') }}" srcset="{{ asset('images/web/sealant-2-800.jpg') }} 800w, {{ asset('images/web/sealant-2.jpg') }} 960w" sizes="(min-width: 900px) 19vw, 50vw" width="960" height="1280" alt="Cartridge of WACKER GP general-purpose silicone sealant" loading="lazy" decoding="async" /></span>
+          <span class="frame"><img src="{{ asset('images/web/wk-lineup.jpg') }}" sizes="(min-width: 900px) 19vw, 50vw" width="1000" height="1290" alt="WACKER silicone sealant cartridges" loading="lazy" decoding="async" /></span>
           <span class="glare" aria-hidden="true"></span>
           <span class="tile-text">
             <span class="tile-num">05 / 06</span>
             <span class="tile-name">WACKER Sealant</span>
-            <span class="tile-desc">Official WACKER® distributor: GP, GS, WN, hybrid and façade grades.</span>
+            <span class="tile-desc">Official WACKER® distributor: GP, GP+, WN, façade and structural glazing grades.</span>
             <span class="tile-cta">Explore <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a></li>

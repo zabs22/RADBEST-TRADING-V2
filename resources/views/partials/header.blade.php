@@ -17,7 +17,7 @@
               </div>
               <div class="mega-card">
                 <a href="{{ route('fsl-lighting') }}"@if (($key ?? '') === 'fsl-lighting') aria-current="page"@endif>
-                  <span class="frame zoom"><img src="{{ asset('images/web/fsl-track-1-800.jpg') }}" width="800" height="800" alt="" loading="lazy" decoding="async" /></span>
+                  <span class="frame zoom"><img src="{{ asset('images/web/track-1.jpg') }}" width="800" height="800" alt="" loading="lazy" decoding="async" /></span>
                   <strong>FSL Lighting <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></strong>
                 </a>
                 <small>Exclusive importer of FSL light fittings.</small>
@@ -38,7 +38,7 @@
               </div>
               <div class="mega-card">
                 <a href="{{ route('silicone-sealant') }}"@if (($key ?? '') === 'silicone-sealant') aria-current="page"@endif>
-                  <span class="frame zoom"><img src="{{ asset('images/web/sealant-2-800.jpg') }}" width="960" height="1280" alt="" loading="lazy" decoding="async" /></span>
+                  <span class="frame zoom"><img src="{{ asset('images/web/wk-bead.jpg') }}" width="831" height="1173" alt="" loading="lazy" decoding="async" /></span>
                   <strong>WACKER Sealant <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></strong>
                 </a>
                 <small>Official exclusive WACKER® distributor in Ethiopia.</small>
