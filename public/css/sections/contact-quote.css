@@ -109,3 +109,4 @@
   .form-actions .btn { flex: 1 1 100%; }
 }
 
+.channel-cards .channel-card:last-child:nth-child(odd) { grid-column: 1 / -1; }

@@ -653,6 +653,7 @@
               <p class="lead reveal">Call, message or visit, whichever is easiest. Tell us about your space and we will recommend the right products from all six lines.</p>
               <div class="channel-cards reveal">
                 <a class="channel-card" href="tel:{{ config('radbest.phone_tel') }}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><small>Call</small><strong>{{ config('radbest.phone_display') }}</strong></a>
+                <a class="channel-card" href="tel:{{ config('radbest.phone2_tel') }}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><small>Call (secondary)</small><strong>{{ config('radbest.phone2_display') }}</strong></a>
                 <a class="channel-card" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg><small>WhatsApp</small><strong>Chat with sales</strong></a>
                 <a class="channel-card" href="{{ config('radbest.telegram') }}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-telegram"/></svg><small>Telegram</small><strong>@radbesttradingplc</strong></a>
                 <a class="channel-card" href="mailto:{{ config('radbest.email') }}"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><small>Email</small><strong>{{ config('radbest.email') }}</strong></a>

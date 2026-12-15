@@ -64,6 +64,7 @@
               <h2 class="h4">Prefer to Talk?</h2>
               <div class="channel-cards">
                 <a class="channel-card" href="tel:{{ config('radbest.phone_tel') }}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><small>Call</small><strong>{{ config('radbest.phone_display') }}</strong></a>
+                <a class="channel-card" href="tel:{{ config('radbest.phone2_tel') }}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><small>Call (secondary)</small><strong>{{ config('radbest.phone2_display') }}</strong></a>
                 <a class="channel-card" href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I'd%20like%20a%20quotation." target="_blank" rel="noopener"><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg><small>WhatsApp</small><strong>Chat with sales</strong></a>
                 <a class="channel-card" href="{{ config('radbest.telegram') }}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-telegram"/></svg><small>Telegram</small><strong>Message us</strong></a>
                 <a class="channel-card" href="mailto:{{ config('radbest.email') }}?subject=Enquiry%20from%20the%20website"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><small>Email</small><strong>Send an email</strong></a>

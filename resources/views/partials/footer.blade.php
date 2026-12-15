@@ -34,6 +34,7 @@
             <ul class="footer-contact">
               <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><a href="{{ config('radbest.map_link') }}" target="_blank" rel="noopener">{{ config('radbest.address') }}</a></li>
               <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:{{ config('radbest.phone_tel') }}">{{ config('radbest.phone_display') }}</a></li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:{{ config('radbest.phone2_tel') }}">{{ config('radbest.phone2_display') }}</a></li>
               <li><svg class="i i--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg><a href="https://wa.me/{{ config('radbest.wa') }}?text=Hello%20RAD%20Best%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp {{ config('radbest.phone_display') }}</a></li>
               <li><svg class="i" aria-hidden="true"><use href="#i-telegram"/></svg><a href="{{ config('radbest.telegram') }}" target="_blank" rel="noopener">Telegram @radbesttradingplc</a></li>
               <li><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:{{ config('radbest.email') }}">{{ config('radbest.email') }}</a></li>
