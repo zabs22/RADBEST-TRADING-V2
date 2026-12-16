@@ -36,6 +36,8 @@
           <div class="drawer-contact">
             <strong>Showroom</strong>
             <span>{{ config('radbest.address') }}</span>
+            <a href="tel:{{ config('radbest.phone_tel') }}">{{ config('radbest.phone_display') }}</a>
+            <a href="tel:{{ config('radbest.phone2_tel') }}">{{ config('radbest.phone2_display') }}</a>
             <a href="mailto:{{ config('radbest.email') }}">{{ config('radbest.email') }}</a>
           </div>
           <ul class="social">
