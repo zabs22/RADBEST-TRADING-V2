@@ -8,7 +8,6 @@ return [
     'home' => [
         'title' => 'RAD Best Trading | Office Furniture, Lighting & Fit-Out Supplier in Addis Ababa',
         'description' => 'B2B supplier of office furniture, FSL lighting, window blinds, carpet tiles, WACKER sealants and aluminium & glass façade systems for offices, banks, hotels, schools, developers and contractors in Addis Ababa.',
-        'canonical' => '',
         'body' => 'home',
         'main_class' => null,
         'wa_text' => 'Hello RAD Best, I have an enquiry.',
@@ -23,7 +22,6 @@ return [
     'office-furniture' => [
         'title' => 'Office Furniture Supplier in Addis Ababa | RAD Best Trading',
         'description' => 'Executive desks, office chairs, workstations, conference tables, commercial seating and custom fit-out furniture for offices, banks, hotels and schools in Addis Ababa.',
-        'canonical' => 'office-furniture.html',
         'body' => 'office',
         'main_class' => null,
         'wa_text' => 'Hello RAD Best, I\'d like a quote for office furniture.',
@@ -38,7 +36,6 @@ return [
     'carpet-tiles' => [
         'title' => 'Nylon Carpet Tiles 500 × 500 mm in Addis Ababa | RAD Best Trading',
         'description' => '100% nylon modular carpet tiles, 500 × 500 mm, with waterproof PVC backing. Nine colourways and four laying patterns for offices, boardrooms and hospitality spaces in Addis Ababa.',
-        'canonical' => 'carpet-tiles.html',
         'body' => 'carpet',
         'main_class' => 'pg-carpet',
         'wa_text' => 'Hello RAD Best, I\'d like a quote for carpet tiles.',
@@ -53,7 +50,6 @@ return [
     'fsl-lighting' => [
         'title' => 'FSL Lighting, Exclusive Importer in Ethiopia | RAD Best Trading',
         'description' => 'RAD Best Trading is the exclusive importer and distributor of FSL (Foshan Electrical and Lighting): spot, panel, linear, track, flood, exit, emergency and magnetic lighting in Addis Ababa.',
-        'canonical' => 'fsl-lighting.html',
         'body' => 'fsl',
         'main_class' => 'fsl',
         'wa_text' => 'Hello RAD Best, I\'d like a quote for FSL lighting.',
@@ -68,7 +64,6 @@ return [
     'silicone-sealant' => [
         'title' => 'WACKER® Sealants, Official Distributor in Ethiopia | RAD Best Trading',
         'description' => 'Official exclusive distributor of WACKER® sealants in Ethiopia: GP general purpose, GP+ sanitary, WN weatherseal, 405 façade, 465 fire retardant, SG79 structural glazing and specialty grades.',
-        'canonical' => 'silicone-sealant.html',
         'body' => 'sealant',
         'main_class' => 'pg-wacker',
         'wa_text' => 'Hello RAD Best, I\'d like a quote for WACKER sealants.',
@@ -83,7 +78,6 @@ return [
     'facade-systems' => [
         'title' => 'Aluminium & Glass Façade Systems in Addis Ababa | RAD Best Trading',
         'description' => 'Architectural façade solutions in aluminium and glass: curtain walls, windows and doors, cladding, shopfronts and glass partitions for commercial buildings in Addis Ababa.',
-        'canonical' => 'facade-systems.html',
         'body' => 'facade',
         'main_class' => 'pg-facade',
         'wa_text' => 'Hello RAD Best, I\'d like to discuss a façade project.',
@@ -98,7 +92,6 @@ return [
     'window-blinds' => [
         'title' => 'Window Blinds Supplier in Addis Ababa | RAD Best Trading',
         'description' => 'Roller, zebra, venetian, vertical, roman and blackout blinds for offices, meeting rooms, hotels and schools in Addis Ababa.',
-        'canonical' => 'window-blinds.html',
         'body' => 'blinds',
         'main_class' => null,
         'wa_text' => 'Hello RAD Best, I\'d like a quote for window blinds.',
@@ -113,7 +106,6 @@ return [
     'request-quote' => [
         'title' => 'Contact Us | RAD Best Trading, Addis Ababa',
         'description' => 'Contact RAD Best Trading about office furniture, FSL lighting, window blinds, carpet tiles, WACKER sealants or aluminium & glass façade systems in Addis Ababa.',
-        'canonical' => 'request-quote.html',
         'body' => 'quote',
         'main_class' => null,
         'wa_text' => 'Hello RAD Best, I\'d like a quotation.',

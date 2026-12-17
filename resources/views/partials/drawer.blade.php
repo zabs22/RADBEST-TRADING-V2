@@ -3,7 +3,7 @@
       <div class="drawer-backdrop" data-drawer-close></div>
       <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
         <div class="drawer-head">
-          <img src="{{ asset('images/logo/logo@2x.png') }}" width="192" height="40" alt="RAD Best Trading" />
+          <img src="{{ asset('images/logo/logo@2x.png') }}" width="192" height="40" alt="RAD Best Trading" loading="lazy" />
           <button class="drawer-close" type="button" data-drawer-close><svg class="i" aria-hidden="true"><use href="#i-close"/></svg><span class="visually-hidden">Close menu</span></button>
         </div>
         <div class="drawer-body">

@@ -61,38 +61,38 @@
           <div class="hx-stages" aria-hidden="true">
             <div class="hx-stage is-active">
               <span class="hx-num">01</span>
-              <figure class="hx-main"><img src="{{ asset('images/web/section-benefit.jpg') }}" srcset="{{ asset('images/web/section-benefit-800.jpg') }} 800w, {{ asset('images/web/section-benefit.jpg') }} 1081w" sizes="(min-width: 1000px) 32vw, 70vw" width="1081" height="1396" alt="" fetchpriority="high" decoding="async" /></figure>
-              <figure class="hx-sub"><img src="{{ asset('images/web/resources-1-4-800.jpg') }}" width="800" height="1000" alt="" decoding="async" /></figure>
+              <figure class="hx-main"><img src="{{ asset('images/web/section-benefit.jpg') }}" srcset="{{ asset('images/web/section-benefit-800.jpg') }} 800w, {{ asset('images/web/section-benefit.jpg') }} 1081w" sizes="(min-width: 1000px) 32vw, 70vw" width="1081" height="1396" alt="Modern office fitted out with executive desks and chairs" fetchpriority="high" decoding="async" /></figure>
+              <figure class="hx-sub"><img src="{{ asset('images/web/resources-1-4-800.jpg') }}" width="800" height="1000" alt="Meeting room with high-back leather chairs" decoding="async" /></figure>
               <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Executive · Workstation · Boardroom</span>
             </div>
             <div class="hx-stage">
               <span class="hx-num">02</span>
-              <figure class="hx-main"><img src="{{ asset('images/web/flood-1.jpg') }}" width="900" height="900" alt="" decoding="async" /></figure>
-              <figure class="hx-sub"><img src="{{ asset('images/web/linear-3.jpg') }}" width="900" height="900" alt="" decoding="async" /></figure>
+              <figure class="hx-main"><img src="{{ asset('images/web/flood-1.jpg') }}" width="900" height="900" alt="FSL 10W IP66 LED floodlight" decoding="async" /></figure>
+              <figure class="hx-sub"><img src="{{ asset('images/web/linear-3.jpg') }}" width="900" height="900" alt="Suspended black linear LED light" decoding="async" /></figure>
               <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Exclusive FSL Importer</span>
             </div>
             <div class="hx-stage">
               <span class="hx-num">03</span>
-              <figure class="hx-main"><img src="{{ asset('images/web/blinds-blackout-1.jpg') }}" srcset="{{ asset('images/web/blinds-blackout-1-800.jpg') }} 800w, {{ asset('images/web/blinds-blackout-1.jpg') }} 995w" sizes="(min-width: 1000px) 32vw, 70vw" width="995" height="1280" alt="" decoding="async" /></figure>
-              <figure class="hx-sub"><img src="{{ asset('images/web/blinds-zebra-3-800.jpg') }}" width="800" height="1057" alt="" decoding="async" /></figure>
+              <figure class="hx-main"><img src="{{ asset('images/web/blinds-blackout-1.jpg') }}" srcset="{{ asset('images/web/blinds-blackout-1-800.jpg') }} 800w, {{ asset('images/web/blinds-blackout-1.jpg') }} 995w" sizes="(min-width: 1000px) 32vw, 70vw" width="995" height="1280" alt="Grey blackout window blind in a bedroom" decoding="async" /></figure>
+              <figure class="hx-sub"><img src="{{ asset('images/web/blinds-zebra-3-800.jpg') }}" width="800" height="1057" alt="Zebra window blinds in a meeting room" decoding="async" /></figure>
               <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Roller · Zebra · Blackout</span>
             </div>
             <div class="hx-stage">
               <span class="hx-num">04</span>
-              <figure class="hx-main"><img src="{{ asset('images/web/carpet-office-1.jpg') }}" width="727" height="830" alt="" decoding="async" /></figure>
-              <figure class="hx-sub"><img src="{{ asset('images/web/carpet-office-2.jpg') }}" width="496" height="643" alt="" decoding="async" /></figure>
+              <figure class="hx-main"><img src="{{ asset('images/web/carpet-office-1.jpg') }}" width="727" height="830" alt="Nylon carpet tiles laid in an open-plan office" decoding="async" /></figure>
+              <figure class="hx-sub"><img src="{{ asset('images/web/carpet-office-2.jpg') }}" width="496" height="643" alt="Carpet tile colourways laid in a pattern" decoding="async" /></figure>
               <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>100% Nylon · 500 × 500 mm</span>
             </div>
             <div class="hx-stage">
               <span class="hx-num">05</span>
-              <figure class="hx-main"><img src="{{ asset('images/web/wk-lineup.jpg') }}" srcset="{{ asset('images/web/wk-lineup-800.jpg') }} 800w, {{ asset('images/web/wk-lineup.jpg') }} 1000w" sizes="(min-width: 1000px) 32vw, 70vw" width="1000" height="1290" alt="" decoding="async" /></figure>
-              <figure class="hx-sub"><img src="{{ asset('images/web/wk-lineup-2.jpg') }}" width="1000" height="1290" alt="" decoding="async" /></figure>
+              <figure class="hx-main"><img src="{{ asset('images/web/wk-lineup.jpg') }}" srcset="{{ asset('images/web/wk-lineup-800.jpg') }} 800w, {{ asset('images/web/wk-lineup.jpg') }} 1000w" sizes="(min-width: 1000px) 32vw, 70vw" width="1000" height="1290" alt="WACKER silicone sealant cartridges" decoding="async" /></figure>
+              <figure class="hx-sub"><img src="{{ asset('images/web/wk-lineup-2.jpg') }}" width="1000" height="1290" alt="WACKER sealant cartridges for glazing and façades" decoding="async" /></figure>
               <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Official WACKER® Distributor</span>
             </div>
             <div class="hx-stage">
               <span class="hx-num">06</span>
-              <figure class="hx-main"><img src="{{ asset('images/web/facade-1.jpg') }}" width="960" height="720" alt="" decoding="async" /></figure>
-              <figure class="hx-sub"><img src="{{ asset('images/web/facade-3.jpg') }}" width="960" height="720" alt="" decoding="async" /></figure>
+              <figure class="hx-main"><img src="{{ asset('images/web/facade-1.jpg') }}" width="960" height="720" alt="Aluminium and glass façade on a commercial building" decoding="async" /></figure>
+              <figure class="hx-sub"><img src="{{ asset('images/web/facade-3.jpg') }}" width="960" height="720" alt="Glass curtain wall detail" decoding="async" /></figure>
               <span class="hx-tag"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Curtain Walls · Windows · Doors</span>
             </div>
           </div>

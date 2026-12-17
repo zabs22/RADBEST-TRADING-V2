@@ -13,6 +13,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         // Render terminates HTTPS at its proxy; trust it so asset() and route() URLs are https://
         $middleware->trustProxies(at: '*');
+        $middleware->prepend(\App\Http\Middleware\NoTrailingSlash::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //

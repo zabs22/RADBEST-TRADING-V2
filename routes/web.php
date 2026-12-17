@@ -10,6 +10,9 @@ foreach (['office-furniture', 'fsl-lighting', 'window-blinds', 'carpet-tiles', '
     Route::get("/$slug", [PageController::class, 'show'])->defaults('key', $slug)->name($slug);
 }
 
+/* ---- SEO ---- */
+Route::get('/sitemap.xml', \App\Http\Controllers\SitemapController::class)->name('sitemap');
+
 /* ---- Retired draft-1 URLs ---- */
 Route::redirect('/commercial-furniture', '/office-furniture#commercial', 301);
 Route::redirect('/custom-furniture', '/office-furniture#custom', 301);

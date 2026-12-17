@@ -1,2 +1,13 @@
+# RAD Best Trading: public pages are open to all crawlers.
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+Disallow: /password
+Disallow: /dashboard
+Disallow: /api/
+Disallow: /storage/
+Disallow: /up
+
+Sitemap: https://www.radbesttrading.com/sitemap.xml

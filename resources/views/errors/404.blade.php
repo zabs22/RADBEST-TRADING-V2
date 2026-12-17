@@ -3,7 +3,7 @@
     'page' => [
         'title' => 'Page not found | RAD Best Trading',
         'description' => 'The page you are looking for could not be found.',
-        'canonical' => '',
+        'noindex' => true,
         'body' => 'notfound',
         'main_class' => 'moved',
         'wa_text' => 'Hello RAD Best, I have an enquiry.',

@@ -1,12 +1,6 @@
 <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{{ $page['title'] }}</title>
-    <meta name="description" content="{{ $page['description'] }}" />
-    <link rel="canonical" href="{{ config('radbest.site') }}{{ $page['canonical'] }}" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="{{ $page['title'] }}" />
-    <meta property="og:description" content="{{ $page['description'] }}" />
-    <meta property="og:url" content="{{ config('radbest.site') }}{{ $page['canonical'] }}" />
+    @include('partials.seo')
     <meta name="theme-color" content="#16191b" />
     <script>document.documentElement.classList.add("js");</script>
     <script>window.RADBEST = { routes: @json(\App\Support\Url::routeMap()) };</script>
